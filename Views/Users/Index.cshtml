@@ -1,0 +1,52 @@
+﻿@model IEnumerable<ProjectPRN222.Models.User>
+
+@{
+    ViewData["Title"] = "User Management";
+}
+
+<h1 class="mb-4 text-primary">👥 User List</h1>
+
+<p>
+    <a asp-action="Create" class="btn btn-success mb-3">
+        ➕ Create New User
+    </a>
+</p>
+
+<table class="table table-hover table-bordered align-middle shadow-sm">
+    <thead class="table-primary text-center">
+        <tr>
+            <th>@Html.DisplayNameFor(model => model.FullName)</th>
+            <th>@Html.DisplayNameFor(model => model.Email)</th>
+            <th>@Html.DisplayNameFor(model => model.Phone)</th>
+            <th>@Html.DisplayNameFor(model => model.Address)</th>
+            <th>@Html.DisplayNameFor(model => model.CreatedAt)</th>
+            <th>@Html.DisplayNameFor(model => model.Role)</th>
+            <th style="width: 180px;">Actions</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td>@item.FullName</td>
+                <td>@item.Email</td>
+                <td>@(string.IsNullOrEmpty(item.Phone) ? "—" : item.Phone)</td>
+                <td>@(string.IsNullOrEmpty(item.Address) ? "—" : item.Address)</td>
+                <td>@item.CreatedAt.ToString("dd/MM/yyyy")</td>
+                <td>@item.Role?.RoleName ?? "No Role"</td>
+                <td class="text-center">
+                    <a asp-action="Edit" asp-route-id="@item.UserID" class="btn btn-sm btn-warning me-1">
+                        ✏️ Edit
+                    </a>
+                    <a asp-action="Details" asp-route-id="@item.UserID" class="btn btn-sm btn-info text-white me-1">
+                        🔍 Details
+                    </a>
+                    <a asp-action="Delete" asp-route-id="@item.UserID" class="btn btn-sm btn-danger"
+                       onclick="return confirm('Are you sure you want to delete this user?');">
+                        🗑️ Delete
+                    </a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

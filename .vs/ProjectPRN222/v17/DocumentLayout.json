@@ -1,0 +1,559 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F56D53C0-7667-4394-9C66-7FE7BD47DAAD}|ProjectPRN222.csproj|c:\\users\\vuatr\\desktop\\prn222\\projectprn222\\projectprn222.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{F56D53C0-7667-4394-9C66-7FE7BD47DAAD}|ProjectPRN222.csproj|solutionrelative:projectprn222.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F56D53C0-7667-4394-9C66-7FE7BD47DAAD}|ProjectPRN222.csproj|c:\\users\\vuatr\\desktop\\prn222\\projectprn222\\data\\librarycontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F56D53C0-7667-4394-9C66-7FE7BD47DAAD}|ProjectPRN222.csproj|solutionrelative:data\\librarycontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F56D53C0-7667-4394-9C66-7FE7BD47DAAD}|ProjectPRN222.csproj|c:\\users\\vuatr\\desktop\\prn222\\projectprn222\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F56D53C0-7667-4394-9C66-7FE7BD47DAAD}|ProjectPRN222.csproj|solutionrelative:models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F56D53C0-7667-4394-9C66-7FE7BD47DAAD}|ProjectPRN222.csproj|c:\\users\\vuatr\\desktop\\prn222\\projectprn222\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F56D53C0-7667-4394-9C66-7FE7BD47DAAD}|ProjectPRN222.csproj|solutionrelative:controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F56D53C0-7667-4394-9C66-7FE7BD47DAAD}|ProjectPRN222.csproj|c:\\users\\vuatr\\desktop\\prn222\\projectprn222\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{F56D53C0-7667-4394-9C66-7FE7BD47DAAD}|ProjectPRN222.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F56D53C0-7667-4394-9C66-7FE7BD47DAAD}|ProjectPRN222.csproj|c:\\users\\vuatr\\desktop\\prn222\\projectprn222\\views\\users\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F56D53C0-7667-4394-9C66-7FE7BD47DAAD}|ProjectPRN222.csproj|solutionrelative:views\\users\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F56D53C0-7667-4394-9C66-7FE7BD47DAAD}|ProjectPRN222.csproj|c:\\users\\vuatr\\desktop\\prn222\\projectprn222\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F56D53C0-7667-4394-9C66-7FE7BD47DAAD}|ProjectPRN222.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F56D53C0-7667-4394-9C66-7FE7BD47DAAD}|ProjectPRN222.csproj|c:\\users\\vuatr\\desktop\\prn222\\projectprn222\\views\\shared\\_homeemployeelayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F56D53C0-7667-4394-9C66-7FE7BD47DAAD}|ProjectPRN222.csproj|solutionrelative:views\\shared\\_homeemployeelayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F56D53C0-7667-4394-9C66-7FE7BD47DAAD}|ProjectPRN222.csproj|c:\\users\\vuatr\\desktop\\prn222\\projectprn222\\views\\home\\view.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F56D53C0-7667-4394-9C66-7FE7BD47DAAD}|ProjectPRN222.csproj|solutionrelative:views\\home\\view.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F56D53C0-7667-4394-9C66-7FE7BD47DAAD}|ProjectPRN222.csproj|c:\\users\\vuatr\\desktop\\prn222\\projectprn222\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F56D53C0-7667-4394-9C66-7FE7BD47DAAD}|ProjectPRN222.csproj|solutionrelative:views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F56D53C0-7667-4394-9C66-7FE7BD47DAAD}|ProjectPRN222.csproj|c:\\users\\vuatr\\desktop\\prn222\\projectprn222\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F56D53C0-7667-4394-9C66-7FE7BD47DAAD}|ProjectPRN222.csproj|solutionrelative:views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F56D53C0-7667-4394-9C66-7FE7BD47DAAD}|ProjectPRN222.csproj|c:\\users\\vuatr\\desktop\\prn222\\projectprn222\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F56D53C0-7667-4394-9C66-7FE7BD47DAAD}|ProjectPRN222.csproj|solutionrelative:views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F56D53C0-7667-4394-9C66-7FE7BD47DAAD}|ProjectPRN222.csproj|c:\\users\\vuatr\\desktop\\prn222\\projectprn222\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F56D53C0-7667-4394-9C66-7FE7BD47DAAD}|ProjectPRN222.csproj|solutionrelative:controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F56D53C0-7667-4394-9C66-7FE7BD47DAAD}|ProjectPRN222.csproj|c:\\users\\vuatr\\desktop\\prn222\\projectprn222\\wwwroot\\css\\bootstrap.min.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{F56D53C0-7667-4394-9C66-7FE7BD47DAAD}|ProjectPRN222.csproj|solutionrelative:wwwroot\\css\\bootstrap.min.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F56D53C0-7667-4394-9C66-7FE7BD47DAAD}|ProjectPRN222.csproj|c:\\users\\vuatr\\desktop\\prn222\\projectprn222\\wwwroot\\css\\bootstrap-icons.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{F56D53C0-7667-4394-9C66-7FE7BD47DAAD}|ProjectPRN222.csproj|solutionrelative:wwwroot\\css\\bootstrap-icons.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F56D53C0-7667-4394-9C66-7FE7BD47DAAD}|ProjectPRN222.csproj|c:\\users\\vuatr\\desktop\\prn222\\projectprn222\\views\\users\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F56D53C0-7667-4394-9C66-7FE7BD47DAAD}|ProjectPRN222.csproj|solutionrelative:views\\users\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F56D53C0-7667-4394-9C66-7FE7BD47DAAD}|ProjectPRN222.csproj|c:\\users\\vuatr\\desktop\\prn222\\projectprn222\\views\\users\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F56D53C0-7667-4394-9C66-7FE7BD47DAAD}|ProjectPRN222.csproj|solutionrelative:views\\users\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F56D53C0-7667-4394-9C66-7FE7BD47DAAD}|ProjectPRN222.csproj|c:\\users\\vuatr\\desktop\\prn222\\projectprn222\\models\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F56D53C0-7667-4394-9C66-7FE7BD47DAAD}|ProjectPRN222.csproj|solutionrelative:models\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F56D53C0-7667-4394-9C66-7FE7BD47DAAD}|ProjectPRN222.csproj|c:\\users\\vuatr\\desktop\\prn222\\projectprn222\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F56D53C0-7667-4394-9C66-7FE7BD47DAAD}|ProjectPRN222.csproj|solutionrelative:models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F56D53C0-7667-4394-9C66-7FE7BD47DAAD}|ProjectPRN222.csproj|c:\\users\\vuatr\\desktop\\prn222\\projectprn222\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F56D53C0-7667-4394-9C66-7FE7BD47DAAD}|ProjectPRN222.csproj|solutionrelative:models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F56D53C0-7667-4394-9C66-7FE7BD47DAAD}|ProjectPRN222.csproj|c:\\users\\vuatr\\desktop\\prn222\\projectprn222\\models\\cartitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F56D53C0-7667-4394-9C66-7FE7BD47DAAD}|ProjectPRN222.csproj|solutionrelative:models\\cartitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F56D53C0-7667-4394-9C66-7FE7BD47DAAD}|ProjectPRN222.csproj|c:\\users\\vuatr\\desktop\\prn222\\projectprn222\\models\\card.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F56D53C0-7667-4394-9C66-7FE7BD47DAAD}|ProjectPRN222.csproj|solutionrelative:models\\card.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F56D53C0-7667-4394-9C66-7FE7BD47DAAD}|ProjectPRN222.csproj|c:\\users\\vuatr\\desktop\\prn222\\projectprn222\\models\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F56D53C0-7667-4394-9C66-7FE7BD47DAAD}|ProjectPRN222.csproj|solutionrelative:models\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F56D53C0-7667-4394-9C66-7FE7BD47DAAD}|ProjectPRN222.csproj|c:\\users\\vuatr\\desktop\\prn222\\projectprn222\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F56D53C0-7667-4394-9C66-7FE7BD47DAAD}|ProjectPRN222.csproj|solutionrelative:controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F56D53C0-7667-4394-9C66-7FE7BD47DAAD}|ProjectPRN222.csproj|c:\\users\\vuatr\\desktop\\prn222\\projectprn222\\data\\databaseinitializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F56D53C0-7667-4394-9C66-7FE7BD47DAAD}|ProjectPRN222.csproj|solutionrelative:data\\databaseinitializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\Migrations\\20250928134130_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Migrations\\20250928134130_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F56D53C0-7667-4394-9C66-7FE7BD47DAAD}|ProjectPRN222.csproj|c:\\users\\vuatr\\desktop\\prn222\\projectprn222\\views\\viewbag\\viewbag.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F56D53C0-7667-4394-9C66-7FE7BD47DAAD}|ProjectPRN222.csproj|solutionrelative:views\\viewbag\\viewbag.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F56D53C0-7667-4394-9C66-7FE7BD47DAAD}|ProjectPRN222.csproj|c:\\users\\vuatr\\desktop\\prn222\\projectprn222\\controllers\\viewbagcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F56D53C0-7667-4394-9C66-7FE7BD47DAAD}|ProjectPRN222.csproj|solutionrelative:controllers\\viewbagcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F56D53C0-7667-4394-9C66-7FE7BD47DAAD}|ProjectPRN222.csproj|c:\\users\\vuatr\\desktop\\prn222\\projectprn222\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F56D53C0-7667-4394-9C66-7FE7BD47DAAD}|ProjectPRN222.csproj|solutionrelative:views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F56D53C0-7667-4394-9C66-7FE7BD47DAAD}|ProjectPRN222.csproj|c:\\users\\vuatr\\desktop\\prn222\\projectprn222\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F56D53C0-7667-4394-9C66-7FE7BD47DAAD}|ProjectPRN222.csproj|solutionrelative:views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F56D53C0-7667-4394-9C66-7FE7BD47DAAD}|ProjectPRN222.csproj|c:\\users\\vuatr\\desktop\\prn222\\projectprn222\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{F56D53C0-7667-4394-9C66-7FE7BD47DAAD}|ProjectPRN222.csproj|solutionrelative:appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F56D53C0-7667-4394-9C66-7FE7BD47DAAD}|ProjectPRN222.csproj|c:\\users\\vuatr\\desktop\\prn222\\projectprn222\\migrations\\20250928135733_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F56D53C0-7667-4394-9C66-7FE7BD47DAAD}|ProjectPRN222.csproj|solutionrelative:migrations\\20250928135733_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F56D53C0-7667-4394-9C66-7FE7BD47DAAD}|ProjectPRN222.csproj|c:\\users\\vuatr\\desktop\\prn222\\projectprn222\\migrations\\20250929130444_seedinitialdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F56D53C0-7667-4394-9C66-7FE7BD47DAAD}|ProjectPRN222.csproj|solutionrelative:migrations\\20250929130444_seedinitialdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "LibraryContext.cs",
+              "DocumentMoniker": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\Data\\LibraryContext.cs",
+              "RelativeDocumentMoniker": "Data\\LibraryContext.cs",
+              "ToolTip": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\Data\\LibraryContext.cs",
+              "RelativeToolTip": "Data\\LibraryContext.cs",
+              "ViewState": "AgIAAM4AAAAAAAAAAAAAALIAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T13:29:54.334Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\Models\\User.cs",
+              "RelativeDocumentMoniker": "Models\\User.cs",
+              "ToolTip": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\Models\\User.cs",
+              "RelativeToolTip": "Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T13:28:08.991Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-22T14:15:42.267Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ProjectPRN222.csproj",
+              "DocumentMoniker": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\ProjectPRN222.csproj",
+              "RelativeDocumentMoniker": "ProjectPRN222.csproj",
+              "ToolTip": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\ProjectPRN222.csproj",
+              "RelativeToolTip": "ProjectPRN222.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-22T13:29:28.316Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AccountController.cs",
+              "ToolTip": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "Controllers\\AccountController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-29T15:27:14.357Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "View.cshtml",
+              "DocumentMoniker": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\Views\\Home\\View.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\View.cshtml",
+              "ToolTip": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\Views\\Home\\View.cshtml",
+              "RelativeToolTip": "Views\\Home\\View.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAABOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-24T07:32:18.614Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Privacy.cshtml",
+              "DocumentMoniker": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\Views\\Home\\Privacy.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Privacy.cshtml",
+              "ToolTip": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\Views\\Home\\Privacy.cshtml",
+              "RelativeToolTip": "Views\\Home\\Privacy.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-24T06:23:45.279Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T13:30:39.114Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-22T13:34:22.553Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\Views\\Users\\Create.cshtml",
+              "RelativeDocumentMoniker": "Views\\Users\\Create.cshtml",
+              "ToolTip": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\Views\\Users\\Create.cshtml",
+              "RelativeToolTip": "Views\\Users\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-29T12:55:15.681Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "_HomeEmployeeLayout.cshtml",
+              "DocumentMoniker": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\Views\\Shared\\_HomeEmployeeLayout.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_HomeEmployeeLayout.cshtml",
+              "ToolTip": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\Views\\Shared\\_HomeEmployeeLayout.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_HomeEmployeeLayout.cshtml",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-22T14:20:21.614Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAFgCAAAAAAAAAAAUwMgCAABgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-22T14:15:54.028Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "UsersController.cs",
+              "DocumentMoniker": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\Controllers\\UsersController.cs",
+              "RelativeDocumentMoniker": "Controllers\\UsersController.cs",
+              "ToolTip": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\Controllers\\UsersController.cs",
+              "RelativeToolTip": "Controllers\\UsersController.cs",
+              "ViewState": "AgIAAE0AAAAAAAAAAAAAAFgAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-29T12:53:22.992Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\Views\\Users\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Users\\Index.cshtml",
+              "ToolTip": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\Views\\Users\\Index.cshtml",
+              "RelativeToolTip": "Views\\Users\\Index.cshtml",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAADQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-29T13:10:29.721Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "bootstrap-icons.css",
+              "DocumentMoniker": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\wwwroot\\css\\bootstrap-icons.css",
+              "RelativeDocumentMoniker": "wwwroot\\css\\bootstrap-icons.css",
+              "ToolTip": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\wwwroot\\css\\bootstrap-icons.css",
+              "RelativeToolTip": "wwwroot\\css\\bootstrap-icons.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-09-29T14:05:25.105Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "bootstrap.min.css",
+              "DocumentMoniker": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\wwwroot\\css\\bootstrap.min.css",
+              "RelativeDocumentMoniker": "wwwroot\\css\\bootstrap.min.css",
+              "ToolTip": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\wwwroot\\css\\bootstrap.min.css",
+              "RelativeToolTip": "wwwroot\\css\\bootstrap.min.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-09-29T14:05:27.171Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Card.cs",
+              "DocumentMoniker": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\Models\\Card.cs",
+              "RelativeDocumentMoniker": "Models\\Card.cs",
+              "ToolTip": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\Models\\Card.cs",
+              "RelativeToolTip": "Models\\Card.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T13:26:31.145Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Book.cs",
+              "DocumentMoniker": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\Models\\Book.cs",
+              "RelativeDocumentMoniker": "Models\\Book.cs",
+              "ToolTip": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\Models\\Book.cs",
+              "RelativeToolTip": "Models\\Book.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T13:25:17.626Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T13:51:31.086Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "20250929130444_SeedInitialData.cs",
+              "DocumentMoniker": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\Migrations\\20250929130444_SeedInitialData.cs",
+              "RelativeDocumentMoniker": "Migrations\\20250929130444_SeedInitialData.cs",
+              "ToolTip": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\Migrations\\20250929130444_SeedInitialData.cs",
+              "RelativeToolTip": "Migrations\\20250929130444_SeedInitialData.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-29T13:04:45.214Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\Views\\Users\\Details.cshtml",
+              "RelativeDocumentMoniker": "Views\\Users\\Details.cshtml",
+              "ToolTip": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\Views\\Users\\Details.cshtml",
+              "RelativeToolTip": "Views\\Users\\Details.cshtml",
+              "ViewState": "AgIAABYAAAAAAAAAAAAUwDQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-29T13:08:53.47Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Category.cs",
+              "DocumentMoniker": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\Models\\Category.cs",
+              "RelativeDocumentMoniker": "Models\\Category.cs",
+              "ToolTip": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\Models\\Category.cs",
+              "RelativeToolTip": "Models\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T13:27:30.258Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "CartItem.cs",
+              "DocumentMoniker": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\Models\\CartItem.cs",
+              "RelativeDocumentMoniker": "Models\\CartItem.cs",
+              "ToolTip": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\Models\\CartItem.cs",
+              "RelativeToolTip": "Models\\CartItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T13:27:10.339Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "Models\\ErrorViewModel.cs",
+              "ToolTip": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T13:23:33.529Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Role.cs",
+              "DocumentMoniker": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\Models\\Role.cs",
+              "RelativeDocumentMoniker": "Models\\Role.cs",
+              "ToolTip": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\Models\\Role.cs",
+              "RelativeToolTip": "Models\\Role.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T13:27:53.297Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "DatabaseInitializer.cs",
+              "DocumentMoniker": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\Data\\DatabaseInitializer.cs",
+              "RelativeDocumentMoniker": "Data\\DatabaseInitializer.cs",
+              "ToolTip": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\Data\\DatabaseInitializer.cs",
+              "RelativeToolTip": "Data\\DatabaseInitializer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAABVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-28T14:18:37.125Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "20250928134130_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\Migrations\\20250928134130_InitialCreate.cs",
+              "RelativeDocumentMoniker": "Migrations\\20250928134130_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\Migrations\\20250928134130_InitialCreate.cs",
+              "RelativeToolTip": "Migrations\\20250928134130_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-28T13:41:31.038Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-24T07:50:14.726Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "20250928135733_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\Migrations\\20250928135733_InitialCreate.cs",
+              "RelativeDocumentMoniker": "Migrations\\20250928135733_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\Migrations\\20250928135733_InitialCreate.cs",
+              "RelativeToolTip": "Migrations\\20250928135733_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-28T13:57:33.563Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "ViewBagController.cs",
+              "DocumentMoniker": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\Controllers\\ViewBagController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ViewBagController.cs",
+              "ToolTip": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\Controllers\\ViewBagController.cs",
+              "RelativeToolTip": "Controllers\\ViewBagController.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAUwAYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T07:21:55.359Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "ViewBag.cshtml",
+              "DocumentMoniker": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\Views\\ViewBag\\ViewBag.cshtml",
+              "RelativeDocumentMoniker": "Views\\ViewBag\\ViewBag.cshtml",
+              "ToolTip": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\Views\\ViewBag\\ViewBag.cshtml",
+              "RelativeToolTip": "Views\\ViewBag\\ViewBag.cshtml",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAAAAMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-24T07:49:59.357Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "Views\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-24T07:50:13.356Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "appsettings.Development.json",
+              "ToolTip": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\appsettings.Development.json",
+              "RelativeToolTip": "appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-22T14:11:13.215Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+﻿@{
+    Layout = "_HomeEmployeeLayout";
+    ViewData["Title"] = "Library Home";
+}
+
+<!-- HERO SECTION -->
+<section class="hero-section">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-12 text-center mb-5 pb-2">
+                <h1 class="text-white">Welcome to Library Management</h1>
+                <p class="text-white">Quản lý sách, độc giả và mượn trả — nhanh chóng & trực quan.</p>
+                <a href="#latest" class="btn custom-btn mt-3">Explore Books</a>
+            </div>
+
+            <!-- Carousel (ví dụ tĩnh; bạn có thể lặp từ model) -->
+            <div class="owl-carousel owl-theme">
+                <div class="item text-center">
+                    <img src="@(Url.Content("~/Static/img/profile/woman-posing-black-dress-medium-shot.jpg"))" class="owl-carousel-image img-fluid" alt="">
+                    <div class="owl-carousel-info">
+                        <h4 class="mb-2">Featured Book A</h4>
+                        <span class="badge">Programming</span>
+                    </div>
+                </div>
+                <div class="item text-center">
+                    <img src="@(Url.Content("~/Static/img/profile/cute-smiling-woman-outdoor-portrait.jpg"))" class="owl-carousel-image img-fluid" alt="">
+                    <div class="owl-carousel-info">
+                        <h4 class="mb-2">Featured Book B</h4>
+                        <span class="badge">Fiction</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- LATEST BOOKS -->
+<section id="latest" class="latest-podcast-section section-padding pb-0">
+    <div class="container">
+        <div class="section-title-wrap text-center mb-5">
+            <h4 class="section-title">New Arrivals</h4>
+        </div>
+
+        <div class="row">
+            <div class="col-lg-6 mb-4">
+                <div class="custom-block d-flex">
+                    <div>
+                        <div class="custom-block-image-wrap">
+                            <img src="@(Url.Content("~/Static/img/podcast/11683425_4790593.jpg"))" class="custom-block-image img-fluid" alt="">
+                        </div>
+                    </div>
+
+                    <div class="custom-block-info">
+                        <h5>Introduction to C#</h5>
+                        <p>Author: Nguyen Van Lap</p>
+                        <div class="custom-block-bottom d-flex justify-content-between mt-3">
+                            <a class="btn custom-btn">View</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-6 mb-4">
+                <div class="custom-block d-flex">
+                    <div>
+                        <div class="custom-block-image-wrap">
+                            <img src="@(Url.Content("~/Static/img/podcast/12577967_02.jpg"))" class="custom-block-image img-fluid" alt="">
+                        </div>
+                    </div>
+
+                    <div class="custom-block-info">
+                        <h5>Harry Potter</h5>
+                        <p>Author: J. K. Rowling</p>
+                        <div class="custom-block-bottom d-flex justify-content-between mt-3">
+                            <a class="btn custom-btn">View</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
