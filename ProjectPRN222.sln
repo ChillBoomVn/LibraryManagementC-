@@ -3,7 +3,7 @@ Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
 VisualStudioVersion = 17.14.36408.4
 MinimumVisualStudioVersion = 10.0.40219.1
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MVC-Client", "..\MVC-Client\MVC-Client.csproj", "{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MVC-Client", "MVC-Client\MVC-Client.csproj", "{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WPF-SERVER", "WPF-SERVER\WPF-SERVER.csproj", "{48C712F1-E257-F5DE-0408-7B2FC87CF822}"
 
