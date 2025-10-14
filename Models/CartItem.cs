@@ -1,4 +1,6 @@
-﻿namespace ProjectPRN222.Models
+﻿using System.Text.Json.Serialization;
+
+namespace ProjectPRN222.Models
 {
     public class CartItem
     {
@@ -8,6 +10,7 @@
         public int Quantity { get; set; } = 1;
 
         public Cart Cart { get; set; } = null!;
+        [JsonIgnore]
         public Book Book { get; set; } = null!;
     }
 }

@@ -1,23 +1,17 @@
-﻿using Microsoft.EntityFrameworkCore;
-using ProjectPRN222.Data;
-using ProjectPRN222; // thêm namespace để gọi DatabaseInitializer
+﻿using Microsoft.AspNetCore.Builder;
+using Microsoft.Extensions.DependencyInjection;
+using System.Text.Json.Serialization;
 
 var builder = WebApplication.CreateBuilder(args);
 
-var connectionString = builder.Configuration.GetConnectionString("DefaultConnection");
-
-builder.Services.AddDbContext<LibraryContext>(options =>
-    options.UseSqlServer(connectionString)
-);
-
-builder.Services.AddControllersWithViews();
+builder.Services.AddControllersWithViews()
+    .AddJsonOptions(options =>
+    {
+        options.JsonSerializerOptions.ReferenceHandler = ReferenceHandler.IgnoreCycles;
+        options.JsonSerializerOptions.WriteIndented = true;
+    });
 
 var app = builder.Build();
-
-//
-// 🔹 Gọi hàm check/tạo database từ class riêng
-//
-DatabaseInitializer.Initialize(app.Services);
 
 if (!app.Environment.IsDevelopment())
 {

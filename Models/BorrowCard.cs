@@ -1,4 +1,6 @@
-﻿namespace ProjectPRN222.Models
+﻿using System.Text.Json.Serialization;
+
+namespace ProjectPRN222.Models
 {
     public class BorrowCard
     {
@@ -12,6 +14,7 @@
         public string Status { get; set; } = "Borrowed";
 
         public Card Card { get; set; } = null!;
+        [JsonIgnore]
         public Book Book { get; set; } = null!;
     }
 }

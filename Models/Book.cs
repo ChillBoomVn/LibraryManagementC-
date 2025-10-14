@@ -9,10 +9,5 @@
         public int? YearPublished { get; set; }
         public int? CategoryID { get; set; }
         public int Quantity { get; set; } = 0;
-
-        // Quan hệ
-        public Category? Category { get; set; }
-        public ICollection<BorrowCard> BorrowCards { get; set; } = new List<BorrowCard>();
-        public ICollection<CartItem> CartItems { get; set; } = new List<CartItem>();
     }
 }
