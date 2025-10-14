@@ -3,7 +3,7 @@
   "WorkspaceRootPath": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{E4B1837D-71A8-4EF2-ACCD-D27EDC7F9C84}|..\\WPF-SERVER\\WPF-SERVER.csproj|c:\\users\\vuatr\\desktop\\prn222\\wpf-server\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{48C712F1-E257-F5DE-0408-7B2FC87CF822}|..\\WPF-SERVER\\WPF-SERVER.csproj|c:\\users\\vuatr\\desktop\\prn222\\wpf-server\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|..\\MVC-Client\\MVC-Client.csproj|c:\\users\\vuatr\\desktop\\prn222\\mvc-client\\controllers\\bookscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
@@ -16,9 +16,6 @@
     },
     {
       "AbsoluteMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|..\\MVC-Client\\MVC-Client.csproj|c:\\users\\vuatr\\desktop\\prn222\\mvc-client\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{E4B1837D-71A8-4EF2-ACCD-D27EDC7F9C84}|..\\WPF-SERVER\\WPF-SERVER.csproj|c:\\users\\vuatr\\desktop\\prn222\\wpf-server\\models\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|..\\MVC-Client\\MVC-Client.csproj|c:\\users\\vuatr\\desktop\\prn222\\mvc-client\\services\\tcpclientservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
@@ -36,53 +33,53 @@
       "AbsoluteMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|..\\MVC-Client\\MVC-Client.csproj|c:\\users\\vuatr\\desktop\\prn222\\mvc-client\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{E4B1837D-71A8-4EF2-ACCD-D27EDC7F9C84}|..\\WPF-SERVER\\WPF-SERVER.csproj|c:\\users\\vuatr\\desktop\\prn222\\wpf-server\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{E4B1837D-71A8-4EF2-ACCD-D27EDC7F9C84}|..\\WPF-SERVER\\WPF-SERVER.csproj|c:\\users\\vuatr\\desktop\\prn222\\wpf-server\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{E4B1837D-71A8-4EF2-ACCD-D27EDC7F9C84}|..\\WPF-SERVER\\WPF-SERVER.csproj|c:\\users\\vuatr\\desktop\\prn222\\wpf-server\\models\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{E4B1837D-71A8-4EF2-ACCD-D27EDC7F9C84}|..\\WPF-SERVER\\WPF-SERVER.csproj|c:\\users\\vuatr\\desktop\\prn222\\wpf-server\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{E4B1837D-71A8-4EF2-ACCD-D27EDC7F9C84}|..\\WPF-SERVER\\WPF-SERVER.csproj|c:\\users\\vuatr\\desktop\\prn222\\wpf-server\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{E4B1837D-71A8-4EF2-ACCD-D27EDC7F9C84}|..\\WPF-SERVER\\WPF-SERVER.csproj|c:\\users\\vuatr\\desktop\\prn222\\wpf-server\\models\\cartitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{E4B1837D-71A8-4EF2-ACCD-D27EDC7F9C84}|..\\WPF-SERVER\\WPF-SERVER.csproj|c:\\users\\vuatr\\desktop\\prn222\\wpf-server\\models\\cart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{E4B1837D-71A8-4EF2-ACCD-D27EDC7F9C84}|..\\WPF-SERVER\\WPF-SERVER.csproj|c:\\users\\vuatr\\desktop\\prn222\\wpf-server\\models\\card.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{E4B1837D-71A8-4EF2-ACCD-D27EDC7F9C84}|..\\WPF-SERVER\\WPF-SERVER.csproj|c:\\users\\vuatr\\desktop\\prn222\\wpf-server\\models\\borrowcard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{E4B1837D-71A8-4EF2-ACCD-D27EDC7F9C84}|..\\WPF-SERVER\\WPF-SERVER.csproj|c:\\users\\vuatr\\desktop\\prn222\\wpf-server\\wpf-server.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{E4B1837D-71A8-4EF2-ACCD-D27EDC7F9C84}|..\\WPF-SERVER\\WPF-SERVER.csproj|c:\\users\\vuatr\\desktop\\prn222\\wpf-server\\data\\databaseinitializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{E4B1837D-71A8-4EF2-ACCD-D27EDC7F9C84}|..\\WPF-SERVER\\WPF-SERVER.csproj|c:\\users\\vuatr\\desktop\\prn222\\wpf-server\\data\\librarycontextfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{E4B1837D-71A8-4EF2-ACCD-D27EDC7F9C84}|..\\WPF-SERVER\\WPF-SERVER.csproj|c:\\users\\vuatr\\desktop\\prn222\\wpf-server\\data\\librarycontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{E4B1837D-71A8-4EF2-ACCD-D27EDC7F9C84}|..\\WPF-SERVER\\WPF-SERVER.csproj|c:\\users\\vuatr\\desktop\\prn222\\wpf-server\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{E4B1837D-71A8-4EF2-ACCD-D27EDC7F9C84}|..\\WPF-SERVER\\WPF-SERVER.csproj|c:\\users\\vuatr\\desktop\\prn222\\wpf-server\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\Migrations\\20250928134130_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Migrations\\20250928134130_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{48C712F1-E257-F5DE-0408-7B2FC87CF822}|..\\WPF-SERVER\\WPF-SERVER.csproj|c:\\users\\vuatr\\desktop\\prn222\\wpf-server\\models\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{48C712F1-E257-F5DE-0408-7B2FC87CF822}|..\\WPF-SERVER\\WPF-SERVER.csproj|c:\\users\\vuatr\\desktop\\prn222\\wpf-server\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{48C712F1-E257-F5DE-0408-7B2FC87CF822}|..\\WPF-SERVER\\WPF-SERVER.csproj|c:\\users\\vuatr\\desktop\\prn222\\wpf-server\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{48C712F1-E257-F5DE-0408-7B2FC87CF822}|..\\WPF-SERVER\\WPF-SERVER.csproj|c:\\users\\vuatr\\desktop\\prn222\\wpf-server\\models\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{48C712F1-E257-F5DE-0408-7B2FC87CF822}|..\\WPF-SERVER\\WPF-SERVER.csproj|c:\\users\\vuatr\\desktop\\prn222\\wpf-server\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{48C712F1-E257-F5DE-0408-7B2FC87CF822}|..\\WPF-SERVER\\WPF-SERVER.csproj|c:\\users\\vuatr\\desktop\\prn222\\wpf-server\\models\\cartitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{48C712F1-E257-F5DE-0408-7B2FC87CF822}|..\\WPF-SERVER\\WPF-SERVER.csproj|c:\\users\\vuatr\\desktop\\prn222\\wpf-server\\models\\cart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{48C712F1-E257-F5DE-0408-7B2FC87CF822}|..\\WPF-SERVER\\WPF-SERVER.csproj|c:\\users\\vuatr\\desktop\\prn222\\wpf-server\\models\\card.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{48C712F1-E257-F5DE-0408-7B2FC87CF822}|..\\WPF-SERVER\\WPF-SERVER.csproj|c:\\users\\vuatr\\desktop\\prn222\\wpf-server\\models\\borrowcard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{48C712F1-E257-F5DE-0408-7B2FC87CF822}|..\\WPF-SERVER\\WPF-SERVER.csproj|c:\\users\\vuatr\\desktop\\prn222\\wpf-server\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{48C712F1-E257-F5DE-0408-7B2FC87CF822}|..\\WPF-SERVER\\WPF-SERVER.csproj|c:\\users\\vuatr\\desktop\\prn222\\wpf-server\\data\\databaseinitializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{48C712F1-E257-F5DE-0408-7B2FC87CF822}|..\\WPF-SERVER\\WPF-SERVER.csproj|c:\\users\\vuatr\\desktop\\prn222\\wpf-server\\data\\librarycontextfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{48C712F1-E257-F5DE-0408-7B2FC87CF822}|..\\WPF-SERVER\\WPF-SERVER.csproj|c:\\users\\vuatr\\desktop\\prn222\\wpf-server\\data\\librarycontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{48C712F1-E257-F5DE-0408-7B2FC87CF822}|..\\WPF-SERVER\\WPF-SERVER.csproj|c:\\users\\vuatr\\desktop\\prn222\\wpf-server\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{48C712F1-E257-F5DE-0408-7B2FC87CF822}|..\\WPF-SERVER\\WPF-SERVER.csproj|c:\\users\\vuatr\\desktop\\prn222\\wpf-server\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     }
   ],
   "DocumentGroupContainers": [
@@ -106,10 +103,9 @@
               "RelativeDocumentMoniker": "..\\MVC-Client\\Controllers\\BooksController.cs",
               "ToolTip": "C:\\Users\\vuatr\\Desktop\\PRN222\\MVC-Client\\Controllers\\BooksController.cs",
               "RelativeToolTip": "..\\MVC-Client\\Controllers\\BooksController.cs",
-              "ViewState": "AgIAAA0AAAAAAAAAAAAzwAcAAAASAAAAAAAAAA==",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAwAcAAAASAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-14T06:39:29.488Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-14T06:39:29.488Z"
             },
             {
               "$type": "Document",
@@ -121,8 +117,7 @@
               "RelativeToolTip": "..\\MVC-Client\\Views\\Books\\Index.cshtml",
               "ViewState": "AgIAABIAAAAAAAAAAAAAAB8AAAAQAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-10-14T06:40:59.315Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-14T06:40:59.315Z"
             },
             {
               "$type": "Document",
@@ -134,8 +129,7 @@
               "RelativeToolTip": "..\\MVC-Client\\Controllers\\HomeController.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-14T06:40:08.474Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-14T06:40:08.474Z"
             },
             {
               "$type": "Document",
@@ -147,8 +141,7 @@
               "RelativeToolTip": "..\\MVC-Client\\Models\\Book.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAbAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-14T06:39:01.362Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-14T06:39:01.362Z"
             },
             {
               "$type": "Document",
@@ -158,14 +151,14 @@
               "RelativeDocumentMoniker": "..\\WPF-SERVER\\MainWindow.xaml.cs",
               "ToolTip": "C:\\Users\\vuatr\\Desktop\\PRN222\\WPF-SERVER\\MainWindow.xaml.cs",
               "RelativeToolTip": "..\\WPF-SERVER\\MainWindow.xaml.cs",
-              "ViewState": "AgIAAHoAAAAAAAAAAAAYwIQAAAAiAAAAAAAAAA==",
+              "ViewState": "AgIAAHoAAAAAAAAAAAAYwJEAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-10-13T17:02:57.269Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 5,
               "Title": "TcpClientService.cs",
               "DocumentMoniker": "C:\\Users\\vuatr\\Desktop\\PRN222\\MVC-Client\\Services\\TcpClientService.cs",
               "RelativeDocumentMoniker": "..\\MVC-Client\\Services\\TcpClientService.cs",
@@ -173,12 +166,11 @@
               "RelativeToolTip": "..\\MVC-Client\\Services\\TcpClientService.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAACgAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-14T06:37:21.519Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-14T06:37:21.519Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 7,
               "Title": "Privacy.cshtml",
               "DocumentMoniker": "C:\\Users\\vuatr\\Desktop\\PRN222\\MVC-Client\\Views\\Home\\Privacy.cshtml",
               "RelativeDocumentMoniker": "..\\MVC-Client\\Views\\Home\\Privacy.cshtml",
@@ -186,12 +178,11 @@
               "RelativeToolTip": "..\\MVC-Client\\Views\\Home\\Privacy.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-10-14T06:34:19.877Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-14T06:34:19.877Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 8,
               "Title": "View.cshtml",
               "DocumentMoniker": "C:\\Users\\vuatr\\Desktop\\PRN222\\MVC-Client\\Views\\Home\\View.cshtml",
               "RelativeDocumentMoniker": "..\\MVC-Client\\Views\\Home\\View.cshtml",
@@ -199,12 +190,11 @@
               "RelativeToolTip": "..\\MVC-Client\\Views\\Home\\View.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-10-14T06:34:07.584Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-14T06:34:07.584Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 6,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\vuatr\\Desktop\\PRN222\\MVC-Client\\Program.cs",
               "RelativeDocumentMoniker": "..\\MVC-Client\\Program.cs",
@@ -212,12 +202,11 @@
               "RelativeToolTip": "..\\MVC-Client\\Program.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-14T06:33:41.824Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-14T06:33:41.824Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 9,
               "Title": "Index.cshtml",
               "DocumentMoniker": "C:\\Users\\vuatr\\Desktop\\PRN222\\MVC-Client\\Views\\Home\\Index.cshtml",
               "RelativeDocumentMoniker": "..\\MVC-Client\\Views\\Home\\Index.cshtml",
@@ -225,12 +214,11 @@
               "RelativeToolTip": "..\\MVC-Client\\Views\\Home\\Index.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-10-14T06:33:28.906Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-14T06:33:28.906Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 11,
               "Title": "Book.cs",
               "DocumentMoniker": "C:\\Users\\vuatr\\Desktop\\PRN222\\WPF-SERVER\\Models\\Book.cs",
               "RelativeDocumentMoniker": "..\\WPF-SERVER\\Models\\Book.cs",
@@ -238,12 +226,11 @@
               "RelativeToolTip": "..\\WPF-SERVER\\Models\\Book.cs",
               "ViewState": "AgIAAAIAAAAAAAAAAAA+wBIAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-14T05:50:26.533Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-14T05:50:26.533Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 12,
               "Title": "User.cs",
               "DocumentMoniker": "C:\\Users\\vuatr\\Desktop\\PRN222\\WPF-SERVER\\Models\\User.cs",
               "RelativeDocumentMoniker": "..\\WPF-SERVER\\Models\\User.cs",
@@ -251,24 +238,22 @@
               "RelativeToolTip": "..\\WPF-SERVER\\Models\\User.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAyAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-14T05:50:51.032Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-14T05:50:51.032Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
+              "DocumentIndex": 13,
               "Title": "App.xaml",
               "DocumentMoniker": "C:\\Users\\vuatr\\Desktop\\PRN222\\WPF-SERVER\\App.xaml",
               "RelativeDocumentMoniker": "..\\WPF-SERVER\\App.xaml",
               "ToolTip": "C:\\Users\\vuatr\\Desktop\\PRN222\\WPF-SERVER\\App.xaml",
               "RelativeToolTip": "..\\WPF-SERVER\\App.xaml",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2025-10-14T06:26:46.274Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-14T06:26:46.274Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
+              "DocumentIndex": 14,
               "Title": "Role.cs",
               "DocumentMoniker": "C:\\Users\\vuatr\\Desktop\\PRN222\\WPF-SERVER\\Models\\Role.cs",
               "RelativeDocumentMoniker": "..\\WPF-SERVER\\Models\\Role.cs",
@@ -276,12 +261,11 @@
               "RelativeToolTip": "..\\WPF-SERVER\\Models\\Role.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-14T05:50:48.898Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-14T05:50:48.898Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 14,
+              "DocumentIndex": 15,
               "Title": "ErrorViewModel.cs",
               "DocumentMoniker": "C:\\Users\\vuatr\\Desktop\\PRN222\\WPF-SERVER\\Models\\ErrorViewModel.cs",
               "RelativeDocumentMoniker": "..\\WPF-SERVER\\Models\\ErrorViewModel.cs",
@@ -289,8 +273,7 @@
               "RelativeToolTip": "..\\WPF-SERVER\\Models\\ErrorViewModel.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-14T05:50:47.044Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-14T05:50:47.044Z"
             },
             {
               "$type": "Document",
@@ -302,8 +285,7 @@
               "RelativeToolTip": "..\\WPF-SERVER\\Models\\CartItem.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAUAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-14T05:50:42.994Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-14T05:50:42.994Z"
             },
             {
               "$type": "Document",
@@ -315,8 +297,7 @@
               "RelativeToolTip": "..\\WPF-SERVER\\Models\\Cart.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAUAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-14T05:50:40.952Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-14T05:50:40.952Z"
             },
             {
               "$type": "Document",
@@ -328,8 +309,7 @@
               "RelativeToolTip": "..\\WPF-SERVER\\Models\\Card.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAnAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-14T05:50:38.441Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-14T05:50:38.441Z"
             },
             {
               "$type": "Document",
@@ -341,12 +321,11 @@
               "RelativeToolTip": "..\\WPF-SERVER\\Models\\BorrowCard.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-14T05:50:36.384Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-14T05:50:36.384Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 15,
+              "DocumentIndex": 20,
               "Title": "Category.cs",
               "DocumentMoniker": "C:\\Users\\vuatr\\Desktop\\PRN222\\WPF-SERVER\\Models\\Category.cs",
               "RelativeDocumentMoniker": "..\\WPF-SERVER\\Models\\Category.cs",
@@ -354,21 +333,7 @@
               "RelativeToolTip": "..\\WPF-SERVER\\Models\\Category.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-14T05:50:44.817Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 20,
-              "Title": "WPF-SERVER",
-              "DocumentMoniker": "C:\\Users\\vuatr\\Desktop\\PRN222\\WPF-SERVER\\WPF-SERVER.csproj",
-              "RelativeDocumentMoniker": "..\\WPF-SERVER\\WPF-SERVER.csproj",
-              "ToolTip": "C:\\Users\\vuatr\\Desktop\\PRN222\\WPF-SERVER\\WPF-SERVER.csproj",
-              "RelativeToolTip": "..\\WPF-SERVER\\WPF-SERVER.csproj",
-              "ViewState": "AgIAAAwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2025-10-13T17:07:57.671Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-14T05:50:44.817Z"
             },
             {
               "$type": "Document",
@@ -380,8 +345,7 @@
               "RelativeToolTip": "..\\WPF-SERVER\\Data\\DatabaseInitializer.cs",
               "ViewState": "AgIAABUAAAAAAAAAAAAYwBwAAAA1AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-14T05:36:58.082Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-14T05:36:58.082Z"
             },
             {
               "$type": "Document",
@@ -393,8 +357,7 @@
               "RelativeToolTip": "..\\WPF-SERVER\\Data\\LibraryContextFactory.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-14T05:23:00.59Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-14T05:23:00.59Z"
             },
             {
               "$type": "Document",
@@ -406,8 +369,7 @@
               "RelativeToolTip": "..\\WPF-SERVER\\Data\\LibraryContext.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAZAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-14T05:16:21.754Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-14T05:16:21.754Z"
             },
             {
               "$type": "Document",
@@ -418,8 +380,7 @@
               "ToolTip": "C:\\Users\\vuatr\\Desktop\\PRN222\\WPF-SERVER\\MainWindow.xaml",
               "RelativeToolTip": "..\\WPF-SERVER\\MainWindow.xaml",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2025-10-13T17:02:57.657Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-13T17:02:57.657Z"
             },
             {
               "$type": "Document",
@@ -431,12 +392,11 @@
               "RelativeToolTip": "..\\WPF-SERVER\\appsettings.json",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2025-10-14T05:07:45.451Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-14T05:07:45.451Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 26,
+              "DocumentIndex": 10,
               "Title": "20250928134130_InitialCreate.cs",
               "DocumentMoniker": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\Migrations\\20250928134130_InitialCreate.cs",
               "RelativeDocumentMoniker": "Migrations\\20250928134130_InitialCreate.cs",
