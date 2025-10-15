@@ -1,10 +1,12 @@
-﻿using MVC_CLIENT.Services; // ✅ Import TcpClientService
+﻿using MVC_Client.Services; // ✅ Import TcpClientService
 using System.Threading.Tasks;
 
 var builder = WebApplication.CreateBuilder(args);
 
 // Add services to the container.
 builder.Services.AddControllersWithViews();
+
+builder.Services.AddSingleton<MVC_Client.Services.TcpClientService>();
 
 var app = builder.Build();
 

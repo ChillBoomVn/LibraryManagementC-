@@ -10,8 +10,7 @@
         public int? RoleID { get; set; }
         public DateTime CreatedAt { get; set; } = DateTime.Now;
 
-        // Quan hệ
-        public Role? Role { get; set; }
+        // Quan he
         public ICollection<Card> Cards { get; set; } = new List<Card>();
         public ICollection<Cart> Carts { get; set; } = new List<Cart>();
     }

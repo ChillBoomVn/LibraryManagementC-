@@ -22,7 +22,7 @@ namespace WPF_SERVER.Migrations
 
             SqlServerModelBuilderExtensions.UseIdentityColumns(modelBuilder);
 
-            modelBuilder.Entity("ProjectPRN222.Models.Book", b =>
+            modelBuilder.Entity("WPF_SERVER.Models.Book", b =>
                 {
                     b.Property<int>("BookID")
                         .ValueGeneratedOnAdd()
@@ -36,11 +36,18 @@ namespace WPF_SERVER.Migrations
                     b.Property<int?>("CategoryID")
                         .HasColumnType("int");
 
+                    b.Property<string>("ImagePath")
+                        .HasColumnType("nvarchar(max)");
+
                     b.Property<string>("Publisher")
                         .HasColumnType("nvarchar(max)");
 
                     b.Property<int>("Quantity")
                         .HasColumnType("int");
+
+                    b.Property<string>("Status")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)");
 
                     b.Property<string>("Title")
                         .IsRequired()
@@ -63,6 +70,7 @@ namespace WPF_SERVER.Migrations
                             CategoryID = 1,
                             Publisher = "NXB Giáo Dục",
                             Quantity = 10,
+                            Status = "ton tai",
                             Title = "C# Cơ bản",
                             YearPublished = 2020
                         },
@@ -73,12 +81,13 @@ namespace WPF_SERVER.Migrations
                             CategoryID = 2,
                             Publisher = "Bloomsbury",
                             Quantity = 5,
+                            Status = "Ton tai",
                             Title = "Harry Potter",
                             YearPublished = 2001
                         });
                 });
 
-            modelBuilder.Entity("ProjectPRN222.Models.BorrowCard", b =>
+            modelBuilder.Entity("WPF_SERVER.Models.BorrowCard", b =>
                 {
                     b.Property<int>("BorrowID")
                         .ValueGeneratedOnAdd()
@@ -136,7 +145,7 @@ namespace WPF_SERVER.Migrations
                         });
                 });
 
-            modelBuilder.Entity("ProjectPRN222.Models.Card", b =>
+            modelBuilder.Entity("WPF_SERVER.Models.Card", b =>
                 {
                     b.Property<int>("CardID")
                         .ValueGeneratedOnAdd()
@@ -183,7 +192,7 @@ namespace WPF_SERVER.Migrations
                         });
                 });
 
-            modelBuilder.Entity("ProjectPRN222.Models.Cart", b =>
+            modelBuilder.Entity("WPF_SERVER.Models.Cart", b =>
                 {
                     b.Property<int>("CartID")
                         .ValueGeneratedOnAdd()
@@ -218,7 +227,7 @@ namespace WPF_SERVER.Migrations
                         });
                 });
 
-            modelBuilder.Entity("ProjectPRN222.Models.CartItem", b =>
+            modelBuilder.Entity("WPF_SERVER.Models.CartItem", b =>
                 {
                     b.Property<int>("CartItemID")
                         .ValueGeneratedOnAdd()
@@ -260,7 +269,7 @@ namespace WPF_SERVER.Migrations
                         });
                 });
 
-            modelBuilder.Entity("ProjectPRN222.Models.Category", b =>
+            modelBuilder.Entity("WPF_SERVER.Models.Category", b =>
                 {
                     b.Property<int>("CategoryID")
                         .ValueGeneratedOnAdd()
@@ -289,7 +298,7 @@ namespace WPF_SERVER.Migrations
                         });
                 });
 
-            modelBuilder.Entity("ProjectPRN222.Models.Role", b =>
+            modelBuilder.Entity("WPF_SERVER.Models.Role", b =>
                 {
                     b.Property<int>("RoleID")
                         .ValueGeneratedOnAdd()
@@ -319,7 +328,7 @@ namespace WPF_SERVER.Migrations
                         });
                 });
 
-            modelBuilder.Entity("ProjectPRN222.Models.User", b =>
+            modelBuilder.Entity("WPF_SERVER.Models.User", b =>
                 {
                     b.Property<int>("UserID")
                         .ValueGeneratedOnAdd()
@@ -361,8 +370,7 @@ namespace WPF_SERVER.Migrations
                             CreatedAt = new DateTime(2025, 1, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Email = "vana@example.com",
                             FullName = "Nguyen Van A",
-                            Phone = "0123456789",
-                            RoleID = 1
+                            Phone = "0123456789"
                         },
                         new
                         {
@@ -371,14 +379,63 @@ namespace WPF_SERVER.Migrations
                             CreatedAt = new DateTime(2025, 1, 2, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Email = "thib@example.com",
                             FullName = "Tran Thi B",
-                            Phone = "0987654321",
-                            RoleID = 2
+                            Phone = "0987654321"
                         });
                 });
 
-            modelBuilder.Entity("ProjectPRN222.Models.Book", b =>
+            modelBuilder.Entity("WPF_SERVER.Models.UserAccount", b =>
                 {
-                    b.HasOne("ProjectPRN222.Models.Category", "Category")
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int");
+
+                    SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("Id"));
+
+                    b.Property<string>("Password")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<int?>("RoleID")
+                        .HasColumnType("int");
+
+                    b.Property<int>("UserId")
+                        .HasColumnType("int");
+
+                    b.Property<string>("UserName")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)");
+
+                    b.HasKey("Id");
+
+                    b.HasIndex("RoleID");
+
+                    b.HasIndex("UserId")
+                        .IsUnique();
+
+                    b.ToTable("UserAccounts");
+
+                    b.HasData(
+                        new
+                        {
+                            Id = 1,
+                            Password = "123456",
+                            RoleID = 1,
+                            UserId = 1,
+                            UserName = "admin"
+                        },
+                        new
+                        {
+                            Id = 2,
+                            Password = "password",
+                            RoleID = 2,
+                            UserId = 2,
+                            UserName = "user"
+                        });
+                });
+
+            modelBuilder.Entity("WPF_SERVER.Models.Book", b =>
+                {
+                    b.HasOne("WPF_SERVER.Models.Category", "Category")
                         .WithMany("Books")
                         .HasForeignKey("CategoryID")
                         .OnDelete(DeleteBehavior.SetNull);
@@ -386,15 +443,15 @@ namespace WPF_SERVER.Migrations
                     b.Navigation("Category");
                 });
 
-            modelBuilder.Entity("ProjectPRN222.Models.BorrowCard", b =>
+            modelBuilder.Entity("WPF_SERVER.Models.BorrowCard", b =>
                 {
-                    b.HasOne("ProjectPRN222.Models.Book", "Book")
+                    b.HasOne("WPF_SERVER.Models.Book", "Book")
                         .WithMany("BorrowCards")
                         .HasForeignKey("BookID")
                         .OnDelete(DeleteBehavior.Cascade)
                         .IsRequired();
 
-                    b.HasOne("ProjectPRN222.Models.Card", "Card")
+                    b.HasOne("WPF_SERVER.Models.Card", "Card")
                         .WithMany("BorrowCards")
                         .HasForeignKey("CardID")
                         .OnDelete(DeleteBehavior.Cascade)
@@ -405,9 +462,9 @@ namespace WPF_SERVER.Migrations
                     b.Navigation("Card");
                 });
 
-            modelBuilder.Entity("ProjectPRN222.Models.Card", b =>
+            modelBuilder.Entity("WPF_SERVER.Models.Card", b =>
                 {
-                    b.HasOne("ProjectPRN222.Models.User", "User")
+                    b.HasOne("WPF_SERVER.Models.User", "User")
                         .WithMany("Cards")
                         .HasForeignKey("UserID")
                         .OnDelete(DeleteBehavior.Cascade)
@@ -416,9 +473,9 @@ namespace WPF_SERVER.Migrations
                     b.Navigation("User");
                 });
 
-            modelBuilder.Entity("ProjectPRN222.Models.Cart", b =>
+            modelBuilder.Entity("WPF_SERVER.Models.Cart", b =>
                 {
-                    b.HasOne("ProjectPRN222.Models.User", "User")
+                    b.HasOne("WPF_SERVER.Models.User", "User")
                         .WithMany("Carts")
                         .HasForeignKey("UserID")
                         .OnDelete(DeleteBehavior.Cascade)
@@ -427,15 +484,15 @@ namespace WPF_SERVER.Migrations
                     b.Navigation("User");
                 });
 
-            modelBuilder.Entity("ProjectPRN222.Models.CartItem", b =>
+            modelBuilder.Entity("WPF_SERVER.Models.CartItem", b =>
                 {
-                    b.HasOne("ProjectPRN222.Models.Book", "Book")
+                    b.HasOne("WPF_SERVER.Models.Book", "Book")
                         .WithMany("CartItems")
                         .HasForeignKey("BookID")
                         .OnDelete(DeleteBehavior.Cascade)
                         .IsRequired();
 
-                    b.HasOne("ProjectPRN222.Models.Cart", "Cart")
+                    b.HasOne("WPF_SERVER.Models.Cart", "Cart")
                         .WithMany("Items")
                         .HasForeignKey("CartID")
                         .OnDelete(DeleteBehavior.Cascade)
@@ -446,44 +503,59 @@ namespace WPF_SERVER.Migrations
                     b.Navigation("Cart");
                 });
 
-            modelBuilder.Entity("ProjectPRN222.Models.User", b =>
+            modelBuilder.Entity("WPF_SERVER.Models.User", b =>
                 {
-                    b.HasOne("ProjectPRN222.Models.Role", "Role")
+                    b.HasOne("WPF_SERVER.Models.Role", null)
                         .WithMany("Users")
+                        .HasForeignKey("RoleID");
+                });
+
+            modelBuilder.Entity("WPF_SERVER.Models.UserAccount", b =>
+                {
+                    b.HasOne("WPF_SERVER.Models.Role", "Role")
+                        .WithMany()
                         .HasForeignKey("RoleID")
                         .OnDelete(DeleteBehavior.SetNull);
 
+                    b.HasOne("WPF_SERVER.Models.User", "User")
+                        .WithOne()
+                        .HasForeignKey("WPF_SERVER.Models.UserAccount", "UserId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+
                     b.Navigation("Role");
+
+                    b.Navigation("User");
                 });
 
-            modelBuilder.Entity("ProjectPRN222.Models.Book", b =>
+            modelBuilder.Entity("WPF_SERVER.Models.Book", b =>
                 {
                     b.Navigation("BorrowCards");
 
                     b.Navigation("CartItems");
                 });
 
-            modelBuilder.Entity("ProjectPRN222.Models.Card", b =>
+            modelBuilder.Entity("WPF_SERVER.Models.Card", b =>
                 {
                     b.Navigation("BorrowCards");
                 });
 
-            modelBuilder.Entity("ProjectPRN222.Models.Cart", b =>
+            modelBuilder.Entity("WPF_SERVER.Models.Cart", b =>
                 {
                     b.Navigation("Items");
                 });
 
-            modelBuilder.Entity("ProjectPRN222.Models.Category", b =>
+            modelBuilder.Entity("WPF_SERVER.Models.Category", b =>
                 {
                     b.Navigation("Books");
                 });
 
-            modelBuilder.Entity("ProjectPRN222.Models.Role", b =>
+            modelBuilder.Entity("WPF_SERVER.Models.Role", b =>
                 {
                     b.Navigation("Users");
                 });
 
-            modelBuilder.Entity("ProjectPRN222.Models.User", b =>
+            modelBuilder.Entity("WPF_SERVER.Models.User", b =>
                 {
                     b.Navigation("Cards");
 

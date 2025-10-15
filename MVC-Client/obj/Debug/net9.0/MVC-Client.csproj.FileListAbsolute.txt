@@ -108,8 +108,8 @@ C:\Users\vuatr\Desktop\PRN222\MVC-Client\obj\Debug\net9.0\compressed\12hnujk9nv-
 C:\Users\vuatr\Desktop\PRN222\MVC-Client\obj\Debug\net9.0\compressed\5srpgy3kok-5pze98is44.gz
 C:\Users\vuatr\Desktop\PRN222\ProjectPRN222\MVC-Client\bin\Debug\net9.0\appsettings.Development.json
 C:\Users\vuatr\Desktop\PRN222\ProjectPRN222\MVC-Client\bin\Debug\net9.0\appsettings.json
-C:\Users\vuatr\Desktop\PRN222\ProjectPRN222\MVC-Client\bin\Debug\net9.0\MVC-Client.staticwebassets.endpoints.json
 C:\Users\vuatr\Desktop\PRN222\ProjectPRN222\MVC-Client\bin\Debug\net9.0\MVC-Client.staticwebassets.runtime.json
+C:\Users\vuatr\Desktop\PRN222\ProjectPRN222\MVC-Client\bin\Debug\net9.0\MVC-Client.staticwebassets.endpoints.json
 C:\Users\vuatr\Desktop\PRN222\ProjectPRN222\MVC-Client\bin\Debug\net9.0\MVC-Client.exe
 C:\Users\vuatr\Desktop\PRN222\ProjectPRN222\MVC-Client\bin\Debug\net9.0\MVC-Client.deps.json
 C:\Users\vuatr\Desktop\PRN222\ProjectPRN222\MVC-Client\bin\Debug\net9.0\MVC-Client.runtimeconfig.json

@@ -11,6 +11,10 @@
         public int Quantity { get; set; }
 
         public Category? Category { get; set; }
+
+        public string? ImagePath { get; set; }  
+        //public ICollection<BorrowCard> BorrowCards { get; set; } = new List<BorrowCard>();
+        //public ICollection<CartItem> CartItems { get; set; } = new List<CartItem>();
     }
 
     public class Category

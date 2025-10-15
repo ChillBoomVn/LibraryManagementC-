@@ -1,8 +1,6 @@
 ﻿using Microsoft.EntityFrameworkCore;
-using Microsoft.EntityFrameworkCore.Design;
 using WPF_SERVER.Models;
-using System.Collections.Generic;
-using System.Reflection.Emit;
+using System;
 
 namespace WPF_SERVER.Data
 {
@@ -16,6 +14,7 @@ namespace WPF_SERVER.Data
         // DbSet cho từng bảng
         public DbSet<Role> Roles { get; set; }
         public DbSet<User> Users { get; set; }
+        public DbSet<UserAccount> UserAccounts { get; set; }
         public DbSet<Card> Cards { get; set; }
         public DbSet<Category> Categories { get; set; }
         public DbSet<Book> Books { get; set; }
@@ -39,12 +38,6 @@ namespace WPF_SERVER.Data
             // ----- User -----
             modelBuilder.Entity<User>()
                 .HasKey(u => u.UserID);
-
-            modelBuilder.Entity<User>()
-                .HasOne(u => u.Role)
-                .WithMany(r => r.Users)
-                .HasForeignKey(u => u.RoleID)
-                .OnDelete(DeleteBehavior.SetNull);
 
             // ----- Card -----
             modelBuilder.Entity<Card>()
@@ -112,6 +105,22 @@ namespace WPF_SERVER.Data
                 .HasForeignKey(ci => ci.BookID)
                 .OnDelete(DeleteBehavior.Cascade);
 
+            // ----- UserAccount -----
+            modelBuilder.Entity<UserAccount>()
+                .HasKey(ua => ua.Id);
+
+            modelBuilder.Entity<UserAccount>()
+                .HasOne(ua => ua.User)
+                .WithOne()
+                .HasForeignKey<UserAccount>(ua => ua.UserId)
+                .OnDelete(DeleteBehavior.Cascade);
+
+            modelBuilder.Entity<UserAccount>()
+                .HasOne(ua => ua.Role)
+                .WithMany()
+                .HasForeignKey(ua => ua.RoleID)
+                .OnDelete(DeleteBehavior.SetNull);
+
             // ----- Enum/Status -----
             modelBuilder.Entity<BorrowCard>()
                 .Property(bc => bc.Status)
@@ -120,12 +129,18 @@ namespace WPF_SERVER.Data
             modelBuilder.Entity<Card>()
                 .Property(c => c.Status)
                 .HasMaxLength(20);
-            modelBuilder.Entity<Role>().HasData(
-       new Role { RoleID = 1, RoleName = "Admin" },
-       new Role { RoleID = 2, RoleName = "User" }
-   );
 
-            // ----- User -----
+            // =====================
+            // 🔹 DỮ LIỆU MẪU (SEED)
+            // =====================
+
+            // Roles
+            modelBuilder.Entity<Role>().HasData(
+                new Role { RoleID = 1, RoleName = "Admin" },
+                new Role { RoleID = 2, RoleName = "User" }
+            );
+
+            // Users
             modelBuilder.Entity<User>().HasData(
                 new User
                 {
@@ -134,7 +149,6 @@ namespace WPF_SERVER.Data
                     Email = "vana@example.com",
                     Phone = "0123456789",
                     Address = "Ha Noi",
-                    RoleID = 1,
                     CreatedAt = new DateTime(2025, 1, 1)
                 },
                 new User
@@ -144,18 +158,37 @@ namespace WPF_SERVER.Data
                     Email = "thib@example.com",
                     Phone = "0987654321",
                     Address = "HCM",
-                    RoleID = 2,
                     CreatedAt = new DateTime(2025, 1, 2)
                 }
             );
 
-            // ----- Category -----
+            // UserAccounts
+            modelBuilder.Entity<UserAccount>().HasData(
+                new UserAccount
+                {
+                    Id = 1,
+                    UserName = "admin",
+                    Password = "123456",
+                    UserId = 1,
+                    RoleID = 1
+                },
+                new UserAccount
+                {
+                    Id = 2,
+                    UserName = "user",
+                    Password = "password",
+                    UserId = 2,
+                    RoleID = 2
+                }
+            );
+
+            // Categories
             modelBuilder.Entity<Category>().HasData(
                 new Category { CategoryID = 1, CategoryName = "Lập trình" },
                 new Category { CategoryID = 2, CategoryName = "Tiểu thuyết" }
             );
 
-            // ----- Book -----
+            // Books
             modelBuilder.Entity<Book>().HasData(
                 new Book
                 {
@@ -165,7 +198,8 @@ namespace WPF_SERVER.Data
                     Publisher = "NXB Giáo Dục",
                     YearPublished = 2020,
                     CategoryID = 1,
-                    Quantity = 10
+                    Quantity = 10,
+                    Status = "ton tai"
                 },
                 new Book
                 {
@@ -175,11 +209,12 @@ namespace WPF_SERVER.Data
                     Publisher = "Bloomsbury",
                     YearPublished = 2001,
                     CategoryID = 2,
-                    Quantity = 5
+                    Quantity = 5,
+                    Status = "Ton tai"
                 }
             );
 
-            // ----- Card -----
+            // Cards
             modelBuilder.Entity<Card>().HasData(
                 new Card
                 {
@@ -199,7 +234,7 @@ namespace WPF_SERVER.Data
                 }
             );
 
-            // ----- BorrowCard -----
+            // BorrowCards
             modelBuilder.Entity<BorrowCard>().HasData(
                 new BorrowCard
                 {
@@ -223,7 +258,7 @@ namespace WPF_SERVER.Data
                 }
             );
 
-            // ----- Cart -----
+            // Carts
             modelBuilder.Entity<Cart>().HasData(
                 new Cart
                 {
@@ -239,7 +274,7 @@ namespace WPF_SERVER.Data
                 }
             );
 
-            // ----- CartItem -----
+            // CartItems
             modelBuilder.Entity<CartItem>().HasData(
                 new CartItem
                 {

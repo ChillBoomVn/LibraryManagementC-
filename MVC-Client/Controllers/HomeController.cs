@@ -1,32 +1,35 @@
-using Microsoft.AspNetCore.Mvc;
+﻿using Microsoft.AspNetCore.Mvc;
 using MVC_Client.Models;
-using System.Diagnostics;
+using MVC_Client.Services;
+using System.Collections.Generic;
+using System.Text.Json;
 
 namespace MVC_Client.Controllers
 {
     public class HomeController : Controller
     {
-        private readonly ILogger<HomeController> _logger;
+        private readonly TcpClientService _tcpClientService;
 
-        public HomeController(ILogger<HomeController> logger)
+        public HomeController(TcpClientService tcpClientService)
         {
-            _logger = logger;
+            _tcpClientService = tcpClientService;
         }
 
-        public IActionResult Index()
+        public async Task<IActionResult> Index()
         {
-            return View();
-        }
+            string response = await _tcpClientService.SendRequestAsync("GET_ALL_BOOKS");
+            if (response.StartsWith("ERROR"))
+            {
+                ViewBag.Error = response;
+                return View(new List<Book>());
+            }
 
-        public IActionResult Privacy()
-        {
-            return View();
-        }
+            var books = JsonSerializer.Deserialize<List<Book>>(response, new JsonSerializerOptions
+            {
+                PropertyNameCaseInsensitive = true
+            });
 
-        [ResponseCache(Duration = 0, Location = ResponseCacheLocation.None, NoStore = true)]
-        public IActionResult Error()
-        {
-            return View(new ErrorViewModel { RequestId = Activity.Current?.Id ?? HttpContext.TraceIdentifier });
+            return View(books);
         }
     }
 }

@@ -1,11 +1,11 @@
 ﻿using Microsoft.AspNetCore.Mvc;
 using MVC_Client.Models;
-using MVC_CLIENT.Services;
+using MVC_Client.Services;
 using System.Collections.Generic;
 using System.Text.Json;
 using System.Threading.Tasks;
 
-namespace MVC_CLIENT.Controllers
+namespace MVC_Client.Controllers
 {
     public class BooksController : Controller
     {
