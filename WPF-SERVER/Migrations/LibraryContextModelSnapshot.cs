@@ -36,6 +36,9 @@ namespace WPF_SERVER.Migrations
                     b.Property<int?>("CategoryID")
                         .HasColumnType("int");
 
+                    b.Property<string>("Desctiption")
+                        .HasColumnType("nvarchar(max)");
+
                     b.Property<string>("ImagePath")
                         .HasColumnType("nvarchar(max)");
 
@@ -44,10 +47,6 @@ namespace WPF_SERVER.Migrations
 
                     b.Property<int>("Quantity")
                         .HasColumnType("int");
-
-                    b.Property<string>("Status")
-                        .IsRequired()
-                        .HasColumnType("nvarchar(max)");
 
                     b.Property<string>("Title")
                         .IsRequired()
@@ -66,24 +65,279 @@ namespace WPF_SERVER.Migrations
                         new
                         {
                             BookID = 1,
-                            Author = "Nguyen Van Lap",
+                            Author = "Robert C. Martin",
                             CategoryID = 1,
-                            Publisher = "NXB Giáo Dục",
+                            Desctiption = "A handbook of agile software craftsmanship.",
+                            ImagePath = "Static/img/book/DNT.png",
+                            Publisher = "Prentice Hall",
                             Quantity = 10,
-                            Status = "ton tai",
-                            Title = "C# Cơ bản",
-                            YearPublished = 2020
+                            Title = "Clean Code",
+                            YearPublished = 2008
                         },
                         new
                         {
                             BookID = 2,
-                            Author = "J. K. Rowling",
-                            CategoryID = 2,
+                            Author = "Andrew Hunt, David Thomas",
+                            CategoryID = 1,
+                            Desctiption = "Practical advice for programmers.",
+                            ImagePath = "Static/img/book/GOT.jpg",
+                            Publisher = "Addison-Wesley",
+                            Quantity = 8,
+                            Title = "The Pragmatic Programmer",
+                            YearPublished = 1999
+                        },
+                        new
+                        {
+                            BookID = 3,
+                            Author = "J.K. Rowling",
+                            CategoryID = 1,
+                            Desctiption = "The first book in the Harry Potter series.",
+                            ImagePath = "Static/img/book/GOT2.jpg",
                             Publisher = "Bloomsbury",
+                            Quantity = 15,
+                            Title = "Harry Potter and the Sorcerer's Stone",
+                            YearPublished = 1997
+                        },
+                        new
+                        {
+                            BookID = 4,
+                            Author = "François Chollet",
+                            CategoryID = 1,
+                            Desctiption = "Guide to deep learning using Keras.",
+                            ImagePath = "Static/img/book/GOT3.jpg",
+                            Publisher = "Manning",
                             Quantity = 5,
-                            Status = "Ton tai",
-                            Title = "Harry Potter",
-                            YearPublished = 2001
+                            Title = "Deep Learning with Python",
+                            YearPublished = 2017
+                        },
+                        new
+                        {
+                            BookID = 5,
+                            Author = "Sun Tzu",
+                            CategoryID = 1,
+                            Desctiption = "Ancient Chinese military treatise.",
+                            ImagePath = "Static/img/book/Laptrinh.jpg",
+                            Publisher = "Unknown",
+                            Quantity = 7,
+                            Title = "The Art of War",
+                            YearPublished = -500
+                        });
+                });
+
+            modelBuilder.Entity("WPF_SERVER.Models.BookCopy", b =>
+                {
+                    b.Property<int>("CopyID")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int");
+
+                    SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("CopyID"));
+
+                    b.Property<string>("Barcode")
+                        .IsRequired()
+                        .HasMaxLength(50)
+                        .HasColumnType("nvarchar(50)");
+
+                    b.Property<int>("BookID")
+                        .HasColumnType("int");
+
+                    b.Property<DateTime>("CreatedAt")
+                        .HasColumnType("datetime2");
+
+                    b.Property<string>("Location")
+                        .HasMaxLength(100)
+                        .HasColumnType("nvarchar(100)");
+
+                    b.Property<string>("Status")
+                        .IsRequired()
+                        .HasMaxLength(50)
+                        .HasColumnType("nvarchar(50)");
+
+                    b.HasKey("CopyID");
+
+                    b.HasIndex("BookID");
+
+                    b.ToTable("BookCopies");
+
+                    b.HasData(
+                        new
+                        {
+                            CopyID = 1,
+                            Barcode = "BC-001",
+                            BookID = 1,
+                            CreatedAt = new DateTime(2025, 1, 2, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Location = "Shelf-2",
+                            Status = "Available"
+                        },
+                        new
+                        {
+                            CopyID = 2,
+                            Barcode = "BC-002",
+                            BookID = 2,
+                            CreatedAt = new DateTime(2025, 1, 3, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Location = "Shelf-3",
+                            Status = "Available"
+                        },
+                        new
+                        {
+                            CopyID = 3,
+                            Barcode = "BC-003",
+                            BookID = 3,
+                            CreatedAt = new DateTime(2025, 1, 4, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Location = "Shelf-4",
+                            Status = "Borrowed"
+                        },
+                        new
+                        {
+                            CopyID = 4,
+                            Barcode = "BC-004",
+                            BookID = 4,
+                            CreatedAt = new DateTime(2025, 1, 5, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Location = "Shelf-5",
+                            Status = "Available"
+                        },
+                        new
+                        {
+                            CopyID = 5,
+                            Barcode = "BC-005",
+                            BookID = 5,
+                            CreatedAt = new DateTime(2025, 1, 6, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Location = "Shelf-1",
+                            Status = "Available"
+                        },
+                        new
+                        {
+                            CopyID = 6,
+                            Barcode = "BC-006",
+                            BookID = 1,
+                            CreatedAt = new DateTime(2025, 1, 7, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Location = "Shelf-2",
+                            Status = "Borrowed"
+                        },
+                        new
+                        {
+                            CopyID = 7,
+                            Barcode = "BC-007",
+                            BookID = 2,
+                            CreatedAt = new DateTime(2025, 1, 8, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Location = "Shelf-3",
+                            Status = "Available"
+                        },
+                        new
+                        {
+                            CopyID = 8,
+                            Barcode = "BC-008",
+                            BookID = 3,
+                            CreatedAt = new DateTime(2025, 1, 9, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Location = "Shelf-4",
+                            Status = "Available"
+                        },
+                        new
+                        {
+                            CopyID = 9,
+                            Barcode = "BC-009",
+                            BookID = 4,
+                            CreatedAt = new DateTime(2025, 1, 10, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Location = "Shelf-5",
+                            Status = "Borrowed"
+                        },
+                        new
+                        {
+                            CopyID = 10,
+                            Barcode = "BC-010",
+                            BookID = 5,
+                            CreatedAt = new DateTime(2025, 1, 11, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Location = "Shelf-1",
+                            Status = "Available"
+                        },
+                        new
+                        {
+                            CopyID = 11,
+                            Barcode = "BC-011",
+                            BookID = 1,
+                            CreatedAt = new DateTime(2025, 1, 12, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Location = "Shelf-2",
+                            Status = "Available"
+                        },
+                        new
+                        {
+                            CopyID = 12,
+                            Barcode = "BC-012",
+                            BookID = 2,
+                            CreatedAt = new DateTime(2025, 1, 13, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Location = "Shelf-3",
+                            Status = "Borrowed"
+                        },
+                        new
+                        {
+                            CopyID = 13,
+                            Barcode = "BC-013",
+                            BookID = 3,
+                            CreatedAt = new DateTime(2025, 1, 14, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Location = "Shelf-4",
+                            Status = "Available"
+                        },
+                        new
+                        {
+                            CopyID = 14,
+                            Barcode = "BC-014",
+                            BookID = 4,
+                            CreatedAt = new DateTime(2025, 1, 15, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Location = "Shelf-5",
+                            Status = "Available"
+                        },
+                        new
+                        {
+                            CopyID = 15,
+                            Barcode = "BC-015",
+                            BookID = 5,
+                            CreatedAt = new DateTime(2025, 1, 16, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Location = "Shelf-1",
+                            Status = "Borrowed"
+                        },
+                        new
+                        {
+                            CopyID = 16,
+                            Barcode = "BC-016",
+                            BookID = 1,
+                            CreatedAt = new DateTime(2025, 1, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Location = "Shelf-2",
+                            Status = "Available"
+                        },
+                        new
+                        {
+                            CopyID = 17,
+                            Barcode = "BC-017",
+                            BookID = 2,
+                            CreatedAt = new DateTime(2025, 1, 18, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Location = "Shelf-3",
+                            Status = "Available"
+                        },
+                        new
+                        {
+                            CopyID = 18,
+                            Barcode = "BC-018",
+                            BookID = 3,
+                            CreatedAt = new DateTime(2025, 1, 19, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Location = "Shelf-4",
+                            Status = "Borrowed"
+                        },
+                        new
+                        {
+                            CopyID = 19,
+                            Barcode = "BC-019",
+                            BookID = 4,
+                            CreatedAt = new DateTime(2025, 1, 20, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Location = "Shelf-5",
+                            Status = "Available"
+                        },
+                        new
+                        {
+                            CopyID = 20,
+                            Barcode = "BC-020",
+                            BookID = 5,
+                            CreatedAt = new DateTime(2025, 1, 21, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Location = "Shelf-1",
+                            Status = "Available"
                         });
                 });
 
@@ -95,13 +349,16 @@ namespace WPF_SERVER.Migrations
 
                     SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("BorrowID"));
 
-                    b.Property<int>("BookID")
+                    b.Property<int?>("BookID")
                         .HasColumnType("int");
 
                     b.Property<DateTime>("BorrowDate")
                         .HasColumnType("datetime2");
 
                     b.Property<int>("CardID")
+                        .HasColumnType("int");
+
+                    b.Property<int>("CopyID")
                         .HasColumnType("int");
 
                     b.Property<DateTime>("DueDate")
@@ -121,27 +378,200 @@ namespace WPF_SERVER.Migrations
 
                     b.HasIndex("CardID");
 
+                    b.HasIndex("CopyID");
+
                     b.ToTable("BorrowCards");
 
                     b.HasData(
                         new
                         {
                             BorrowID = 1,
-                            BookID = 1,
-                            BorrowDate = new DateTime(2025, 2, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            BorrowDate = new DateTime(2025, 2, 2, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             CardID = 1,
-                            DueDate = new DateTime(2025, 2, 10, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            ReturnDate = new DateTime(2025, 2, 9, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Status = "Returned"
+                            CopyID = 1,
+                            DueDate = new DateTime(2025, 3, 2, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Status = "Borrowed"
                         },
                         new
                         {
                             BorrowID = 2,
-                            BookID = 2,
-                            BorrowDate = new DateTime(2025, 2, 5, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            BorrowDate = new DateTime(2025, 2, 3, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             CardID = 2,
-                            DueDate = new DateTime(2025, 2, 15, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            CopyID = 2,
+                            DueDate = new DateTime(2025, 3, 3, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            ReturnDate = new DateTime(2025, 3, 3, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Status = "Returned"
+                        },
+                        new
+                        {
+                            BorrowID = 3,
+                            BorrowDate = new DateTime(2025, 2, 4, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            CardID = 3,
+                            CopyID = 3,
+                            DueDate = new DateTime(2025, 3, 4, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Status = "Borrowed"
+                        },
+                        new
+                        {
+                            BorrowID = 4,
+                            BorrowDate = new DateTime(2025, 2, 5, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            CardID = 4,
+                            CopyID = 4,
+                            DueDate = new DateTime(2025, 3, 5, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            ReturnDate = new DateTime(2025, 3, 5, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Status = "Returned"
+                        },
+                        new
+                        {
+                            BorrowID = 5,
+                            BorrowDate = new DateTime(2025, 2, 6, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            CardID = 5,
+                            CopyID = 5,
+                            DueDate = new DateTime(2025, 3, 6, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Status = "Borrowed"
+                        },
+                        new
+                        {
+                            BorrowID = 6,
+                            BorrowDate = new DateTime(2025, 2, 7, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            CardID = 6,
+                            CopyID = 6,
+                            DueDate = new DateTime(2025, 3, 7, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            ReturnDate = new DateTime(2025, 3, 7, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Status = "Returned"
+                        },
+                        new
+                        {
+                            BorrowID = 7,
+                            BorrowDate = new DateTime(2025, 2, 8, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            CardID = 7,
+                            CopyID = 7,
+                            DueDate = new DateTime(2025, 3, 8, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Status = "Borrowed"
+                        },
+                        new
+                        {
+                            BorrowID = 8,
+                            BorrowDate = new DateTime(2025, 2, 9, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            CardID = 8,
+                            CopyID = 8,
+                            DueDate = new DateTime(2025, 3, 9, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            ReturnDate = new DateTime(2025, 3, 9, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Status = "Returned"
+                        },
+                        new
+                        {
+                            BorrowID = 9,
+                            BorrowDate = new DateTime(2025, 2, 10, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            CardID = 9,
+                            CopyID = 9,
+                            DueDate = new DateTime(2025, 3, 10, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Status = "Borrowed"
+                        },
+                        new
+                        {
+                            BorrowID = 10,
+                            BorrowDate = new DateTime(2025, 2, 11, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            CardID = 10,
+                            CopyID = 10,
+                            DueDate = new DateTime(2025, 3, 11, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            ReturnDate = new DateTime(2025, 3, 11, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Status = "Returned"
+                        },
+                        new
+                        {
+                            BorrowID = 11,
+                            BorrowDate = new DateTime(2025, 2, 12, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            CardID = 11,
+                            CopyID = 11,
+                            DueDate = new DateTime(2025, 3, 12, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Status = "Borrowed"
+                        },
+                        new
+                        {
+                            BorrowID = 12,
+                            BorrowDate = new DateTime(2025, 2, 13, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            CardID = 12,
+                            CopyID = 12,
+                            DueDate = new DateTime(2025, 3, 13, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            ReturnDate = new DateTime(2025, 3, 13, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Status = "Returned"
+                        },
+                        new
+                        {
+                            BorrowID = 13,
+                            BorrowDate = new DateTime(2025, 2, 14, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            CardID = 13,
+                            CopyID = 13,
+                            DueDate = new DateTime(2025, 3, 14, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Status = "Borrowed"
+                        },
+                        new
+                        {
+                            BorrowID = 14,
+                            BorrowDate = new DateTime(2025, 2, 15, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            CardID = 14,
+                            CopyID = 14,
+                            DueDate = new DateTime(2025, 3, 15, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            ReturnDate = new DateTime(2025, 3, 15, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Status = "Returned"
+                        },
+                        new
+                        {
+                            BorrowID = 15,
+                            BorrowDate = new DateTime(2025, 2, 16, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            CardID = 15,
+                            CopyID = 15,
+                            DueDate = new DateTime(2025, 3, 16, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Status = "Borrowed"
+                        },
+                        new
+                        {
+                            BorrowID = 16,
+                            BorrowDate = new DateTime(2025, 2, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            CardID = 16,
+                            CopyID = 16,
+                            DueDate = new DateTime(2025, 3, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            ReturnDate = new DateTime(2025, 3, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Status = "Returned"
+                        },
+                        new
+                        {
+                            BorrowID = 17,
+                            BorrowDate = new DateTime(2025, 2, 18, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            CardID = 17,
+                            CopyID = 17,
+                            DueDate = new DateTime(2025, 3, 18, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Status = "Borrowed"
+                        },
+                        new
+                        {
+                            BorrowID = 18,
+                            BorrowDate = new DateTime(2025, 2, 19, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            CardID = 18,
+                            CopyID = 18,
+                            DueDate = new DateTime(2025, 3, 19, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            ReturnDate = new DateTime(2025, 3, 19, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Status = "Returned"
+                        },
+                        new
+                        {
+                            BorrowID = 19,
+                            BorrowDate = new DateTime(2025, 2, 20, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            CardID = 19,
+                            CopyID = 19,
+                            DueDate = new DateTime(2025, 3, 20, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Status = "Borrowed"
+                        },
+                        new
+                        {
+                            BorrowID = 20,
+                            BorrowDate = new DateTime(2025, 2, 21, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            CardID = 20,
+                            CopyID = 20,
+                            DueDate = new DateTime(2025, 3, 21, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            ReturnDate = new DateTime(2025, 3, 21, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Status = "Returned"
                         });
                 });
 
@@ -177,18 +607,162 @@ namespace WPF_SERVER.Migrations
                         new
                         {
                             CardID = 1,
-                            ExpiryDate = new DateTime(2026, 1, 5, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            IssueDate = new DateTime(2025, 1, 5, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            ExpiryDate = new DateTime(2026, 1, 6, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IssueDate = new DateTime(2025, 1, 6, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Status = "Active",
                             UserID = 1
                         },
                         new
                         {
                             CardID = 2,
-                            ExpiryDate = new DateTime(2026, 1, 6, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            IssueDate = new DateTime(2025, 1, 6, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            ExpiryDate = new DateTime(2026, 1, 7, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IssueDate = new DateTime(2025, 1, 7, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Status = "Active",
                             UserID = 2
+                        },
+                        new
+                        {
+                            CardID = 3,
+                            ExpiryDate = new DateTime(2026, 1, 8, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IssueDate = new DateTime(2025, 1, 8, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Status = "Active",
+                            UserID = 3
+                        },
+                        new
+                        {
+                            CardID = 4,
+                            ExpiryDate = new DateTime(2026, 1, 9, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IssueDate = new DateTime(2025, 1, 9, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Status = "Active",
+                            UserID = 4
+                        },
+                        new
+                        {
+                            CardID = 5,
+                            ExpiryDate = new DateTime(2026, 1, 10, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IssueDate = new DateTime(2025, 1, 10, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Status = "Active",
+                            UserID = 5
+                        },
+                        new
+                        {
+                            CardID = 6,
+                            ExpiryDate = new DateTime(2026, 1, 11, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IssueDate = new DateTime(2025, 1, 11, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Status = "Active",
+                            UserID = 6
+                        },
+                        new
+                        {
+                            CardID = 7,
+                            ExpiryDate = new DateTime(2026, 1, 12, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IssueDate = new DateTime(2025, 1, 12, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Status = "Active",
+                            UserID = 7
+                        },
+                        new
+                        {
+                            CardID = 8,
+                            ExpiryDate = new DateTime(2026, 1, 13, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IssueDate = new DateTime(2025, 1, 13, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Status = "Active",
+                            UserID = 8
+                        },
+                        new
+                        {
+                            CardID = 9,
+                            ExpiryDate = new DateTime(2026, 1, 14, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IssueDate = new DateTime(2025, 1, 14, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Status = "Active",
+                            UserID = 9
+                        },
+                        new
+                        {
+                            CardID = 10,
+                            ExpiryDate = new DateTime(2026, 1, 15, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IssueDate = new DateTime(2025, 1, 15, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Status = "Active",
+                            UserID = 10
+                        },
+                        new
+                        {
+                            CardID = 11,
+                            ExpiryDate = new DateTime(2026, 1, 16, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IssueDate = new DateTime(2025, 1, 16, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Status = "Active",
+                            UserID = 11
+                        },
+                        new
+                        {
+                            CardID = 12,
+                            ExpiryDate = new DateTime(2026, 1, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IssueDate = new DateTime(2025, 1, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Status = "Active",
+                            UserID = 12
+                        },
+                        new
+                        {
+                            CardID = 13,
+                            ExpiryDate = new DateTime(2026, 1, 18, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IssueDate = new DateTime(2025, 1, 18, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Status = "Active",
+                            UserID = 13
+                        },
+                        new
+                        {
+                            CardID = 14,
+                            ExpiryDate = new DateTime(2026, 1, 19, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IssueDate = new DateTime(2025, 1, 19, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Status = "Active",
+                            UserID = 14
+                        },
+                        new
+                        {
+                            CardID = 15,
+                            ExpiryDate = new DateTime(2026, 1, 20, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IssueDate = new DateTime(2025, 1, 20, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Status = "Active",
+                            UserID = 15
+                        },
+                        new
+                        {
+                            CardID = 16,
+                            ExpiryDate = new DateTime(2026, 1, 21, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IssueDate = new DateTime(2025, 1, 21, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Status = "Active",
+                            UserID = 16
+                        },
+                        new
+                        {
+                            CardID = 17,
+                            ExpiryDate = new DateTime(2026, 1, 22, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IssueDate = new DateTime(2025, 1, 22, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Status = "Active",
+                            UserID = 17
+                        },
+                        new
+                        {
+                            CardID = 18,
+                            ExpiryDate = new DateTime(2026, 1, 23, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IssueDate = new DateTime(2025, 1, 23, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Status = "Active",
+                            UserID = 18
+                        },
+                        new
+                        {
+                            CardID = 19,
+                            ExpiryDate = new DateTime(2026, 1, 24, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IssueDate = new DateTime(2025, 1, 24, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Status = "Active",
+                            UserID = 19
+                        },
+                        new
+                        {
+                            CardID = 20,
+                            ExpiryDate = new DateTime(2026, 1, 25, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IssueDate = new DateTime(2025, 1, 25, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Status = "Active",
+                            UserID = 20
                         });
                 });
 
@@ -216,14 +790,122 @@ namespace WPF_SERVER.Migrations
                         new
                         {
                             CartID = 1,
-                            CreatedAt = new DateTime(2025, 1, 15, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            CreatedAt = new DateTime(2025, 1, 2, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             UserID = 1
                         },
                         new
                         {
                             CartID = 2,
-                            CreatedAt = new DateTime(2025, 1, 16, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            CreatedAt = new DateTime(2025, 1, 3, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             UserID = 2
+                        },
+                        new
+                        {
+                            CartID = 3,
+                            CreatedAt = new DateTime(2025, 1, 4, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            UserID = 3
+                        },
+                        new
+                        {
+                            CartID = 4,
+                            CreatedAt = new DateTime(2025, 1, 5, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            UserID = 4
+                        },
+                        new
+                        {
+                            CartID = 5,
+                            CreatedAt = new DateTime(2025, 1, 6, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            UserID = 5
+                        },
+                        new
+                        {
+                            CartID = 6,
+                            CreatedAt = new DateTime(2025, 1, 7, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            UserID = 6
+                        },
+                        new
+                        {
+                            CartID = 7,
+                            CreatedAt = new DateTime(2025, 1, 8, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            UserID = 7
+                        },
+                        new
+                        {
+                            CartID = 8,
+                            CreatedAt = new DateTime(2025, 1, 9, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            UserID = 8
+                        },
+                        new
+                        {
+                            CartID = 9,
+                            CreatedAt = new DateTime(2025, 1, 10, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            UserID = 9
+                        },
+                        new
+                        {
+                            CartID = 10,
+                            CreatedAt = new DateTime(2025, 1, 11, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            UserID = 10
+                        },
+                        new
+                        {
+                            CartID = 11,
+                            CreatedAt = new DateTime(2025, 1, 12, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            UserID = 11
+                        },
+                        new
+                        {
+                            CartID = 12,
+                            CreatedAt = new DateTime(2025, 1, 13, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            UserID = 12
+                        },
+                        new
+                        {
+                            CartID = 13,
+                            CreatedAt = new DateTime(2025, 1, 14, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            UserID = 13
+                        },
+                        new
+                        {
+                            CartID = 14,
+                            CreatedAt = new DateTime(2025, 1, 15, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            UserID = 14
+                        },
+                        new
+                        {
+                            CartID = 15,
+                            CreatedAt = new DateTime(2025, 1, 16, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            UserID = 15
+                        },
+                        new
+                        {
+                            CartID = 16,
+                            CreatedAt = new DateTime(2025, 1, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            UserID = 16
+                        },
+                        new
+                        {
+                            CartID = 17,
+                            CreatedAt = new DateTime(2025, 1, 18, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            UserID = 17
+                        },
+                        new
+                        {
+                            CartID = 18,
+                            CreatedAt = new DateTime(2025, 1, 19, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            UserID = 18
+                        },
+                        new
+                        {
+                            CartID = 19,
+                            CreatedAt = new DateTime(2025, 1, 20, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            UserID = 19
+                        },
+                        new
+                        {
+                            CartID = 20,
+                            CreatedAt = new DateTime(2025, 1, 21, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            UserID = 20
                         });
                 });
 
@@ -258,14 +940,140 @@ namespace WPF_SERVER.Migrations
                             CartItemID = 1,
                             BookID = 1,
                             CartID = 1,
-                            Quantity = 1
+                            Quantity = 2
                         },
                         new
                         {
                             CartItemID = 2,
                             BookID = 2,
                             CartID = 2,
+                            Quantity = 3
+                        },
+                        new
+                        {
+                            CartItemID = 3,
+                            BookID = 3,
+                            CartID = 3,
+                            Quantity = 1
+                        },
+                        new
+                        {
+                            CartItemID = 4,
+                            BookID = 4,
+                            CartID = 4,
                             Quantity = 2
+                        },
+                        new
+                        {
+                            CartItemID = 5,
+                            BookID = 5,
+                            CartID = 5,
+                            Quantity = 3
+                        },
+                        new
+                        {
+                            CartItemID = 6,
+                            BookID = 1,
+                            CartID = 6,
+                            Quantity = 1
+                        },
+                        new
+                        {
+                            CartItemID = 7,
+                            BookID = 2,
+                            CartID = 7,
+                            Quantity = 2
+                        },
+                        new
+                        {
+                            CartItemID = 8,
+                            BookID = 3,
+                            CartID = 8,
+                            Quantity = 3
+                        },
+                        new
+                        {
+                            CartItemID = 9,
+                            BookID = 4,
+                            CartID = 9,
+                            Quantity = 1
+                        },
+                        new
+                        {
+                            CartItemID = 10,
+                            BookID = 5,
+                            CartID = 10,
+                            Quantity = 2
+                        },
+                        new
+                        {
+                            CartItemID = 11,
+                            BookID = 1,
+                            CartID = 11,
+                            Quantity = 3
+                        },
+                        new
+                        {
+                            CartItemID = 12,
+                            BookID = 2,
+                            CartID = 12,
+                            Quantity = 1
+                        },
+                        new
+                        {
+                            CartItemID = 13,
+                            BookID = 3,
+                            CartID = 13,
+                            Quantity = 2
+                        },
+                        new
+                        {
+                            CartItemID = 14,
+                            BookID = 4,
+                            CartID = 14,
+                            Quantity = 3
+                        },
+                        new
+                        {
+                            CartItemID = 15,
+                            BookID = 5,
+                            CartID = 15,
+                            Quantity = 1
+                        },
+                        new
+                        {
+                            CartItemID = 16,
+                            BookID = 1,
+                            CartID = 16,
+                            Quantity = 2
+                        },
+                        new
+                        {
+                            CartItemID = 17,
+                            BookID = 2,
+                            CartID = 17,
+                            Quantity = 3
+                        },
+                        new
+                        {
+                            CartItemID = 18,
+                            BookID = 3,
+                            CartID = 18,
+                            Quantity = 1
+                        },
+                        new
+                        {
+                            CartItemID = 19,
+                            BookID = 4,
+                            CartID = 19,
+                            Quantity = 2
+                        },
+                        new
+                        {
+                            CartItemID = 20,
+                            BookID = 5,
+                            CartID = 20,
+                            Quantity = 3
                         });
                 });
 
@@ -281,6 +1089,9 @@ namespace WPF_SERVER.Migrations
                         .IsRequired()
                         .HasColumnType("nvarchar(max)");
 
+                    b.Property<string>("ImagePath")
+                        .HasColumnType("nvarchar(max)");
+
                     b.HasKey("CategoryID");
 
                     b.ToTable("Categories");
@@ -289,12 +1100,14 @@ namespace WPF_SERVER.Migrations
                         new
                         {
                             CategoryID = 1,
-                            CategoryName = "Lập trình"
+                            CategoryName = "Tiểu thuyết",
+                            ImagePath = "Static/img/book/Tieuthuyet.jpg"
                         },
                         new
                         {
                             CategoryID = 2,
-                            CategoryName = "Tiểu thuyết"
+                            CategoryName = "Lập trình",
+                            ImagePath = "Static/img/book/Laptrinh.jpg"
                         });
                 });
 
@@ -319,12 +1132,27 @@ namespace WPF_SERVER.Migrations
                         new
                         {
                             RoleID = 1,
-                            RoleName = "Admin"
+                            RoleName = "User"
                         },
                         new
                         {
                             RoleID = 2,
-                            RoleName = "User"
+                            RoleName = "Librarian"
+                        },
+                        new
+                        {
+                            RoleID = 3,
+                            RoleName = "Secretary"
+                        },
+                        new
+                        {
+                            RoleID = 4,
+                            RoleName = "Manager"
+                        },
+                        new
+                        {
+                            RoleID = 5,
+                            RoleName = "Admin"
                         });
                 });
 
@@ -366,20 +1194,182 @@ namespace WPF_SERVER.Migrations
                         new
                         {
                             UserID = 1,
-                            Address = "Ha Noi",
-                            CreatedAt = new DateTime(2025, 1, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Email = "vana@example.com",
-                            FullName = "Nguyen Van A",
-                            Phone = "0123456789"
+                            Address = "Address 1",
+                            CreatedAt = new DateTime(2025, 1, 2, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Email = "user1@fpt.edu.vn",
+                            FullName = "User 1",
+                            Phone = "0123456701"
                         },
                         new
                         {
                             UserID = 2,
-                            Address = "HCM",
-                            CreatedAt = new DateTime(2025, 1, 2, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Email = "thib@example.com",
-                            FullName = "Tran Thi B",
-                            Phone = "0987654321"
+                            Address = "Address 2",
+                            CreatedAt = new DateTime(2025, 1, 3, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Email = "user2@fpt.edu.vn",
+                            FullName = "User 2",
+                            Phone = "0123456702"
+                        },
+                        new
+                        {
+                            UserID = 3,
+                            Address = "Address 3",
+                            CreatedAt = new DateTime(2025, 1, 4, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Email = "user3@fpt.edu.vn",
+                            FullName = "User 3",
+                            Phone = "0123456703"
+                        },
+                        new
+                        {
+                            UserID = 4,
+                            Address = "Address 4",
+                            CreatedAt = new DateTime(2025, 1, 5, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Email = "user4@fpt.edu.vn",
+                            FullName = "User 4",
+                            Phone = "0123456704"
+                        },
+                        new
+                        {
+                            UserID = 5,
+                            Address = "Address 5",
+                            CreatedAt = new DateTime(2025, 1, 6, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Email = "user5@fpt.edu.vn",
+                            FullName = "User 5",
+                            Phone = "0123456705"
+                        },
+                        new
+                        {
+                            UserID = 6,
+                            Address = "Address 6",
+                            CreatedAt = new DateTime(2025, 1, 7, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Email = "user6@fpt.edu.vn",
+                            FullName = "User 6",
+                            Phone = "0123456706"
+                        },
+                        new
+                        {
+                            UserID = 7,
+                            Address = "Address 7",
+                            CreatedAt = new DateTime(2025, 1, 8, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Email = "user7@fpt.edu.vn",
+                            FullName = "User 7",
+                            Phone = "0123456707"
+                        },
+                        new
+                        {
+                            UserID = 8,
+                            Address = "Address 8",
+                            CreatedAt = new DateTime(2025, 1, 9, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Email = "user8@fpt.edu.vn",
+                            FullName = "User 8",
+                            Phone = "0123456708"
+                        },
+                        new
+                        {
+                            UserID = 9,
+                            Address = "Address 9",
+                            CreatedAt = new DateTime(2025, 1, 10, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Email = "user9@fpt.edu.vn",
+                            FullName = "User 9",
+                            Phone = "0123456709"
+                        },
+                        new
+                        {
+                            UserID = 10,
+                            Address = "Address 10",
+                            CreatedAt = new DateTime(2025, 1, 11, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Email = "user10@fpt.edu.vn",
+                            FullName = "User 10",
+                            Phone = "0123456710"
+                        },
+                        new
+                        {
+                            UserID = 11,
+                            Address = "Address 11",
+                            CreatedAt = new DateTime(2025, 1, 12, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Email = "user11@fpt.edu.vn",
+                            FullName = "User 11",
+                            Phone = "0123456711"
+                        },
+                        new
+                        {
+                            UserID = 12,
+                            Address = "Address 12",
+                            CreatedAt = new DateTime(2025, 1, 13, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Email = "user12@fpt.edu.vn",
+                            FullName = "User 12",
+                            Phone = "0123456712"
+                        },
+                        new
+                        {
+                            UserID = 13,
+                            Address = "Address 13",
+                            CreatedAt = new DateTime(2025, 1, 14, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Email = "user13@fpt.edu.vn",
+                            FullName = "User 13",
+                            Phone = "0123456713"
+                        },
+                        new
+                        {
+                            UserID = 14,
+                            Address = "Address 14",
+                            CreatedAt = new DateTime(2025, 1, 15, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Email = "user14@fpt.edu.vn",
+                            FullName = "User 14",
+                            Phone = "0123456714"
+                        },
+                        new
+                        {
+                            UserID = 15,
+                            Address = "Address 15",
+                            CreatedAt = new DateTime(2025, 1, 16, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Email = "user15@fpt.edu.vn",
+                            FullName = "User 15",
+                            Phone = "0123456715"
+                        },
+                        new
+                        {
+                            UserID = 16,
+                            Address = "Address 16",
+                            CreatedAt = new DateTime(2025, 1, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Email = "user16@fpt.edu.vn",
+                            FullName = "User 16",
+                            Phone = "0123456716"
+                        },
+                        new
+                        {
+                            UserID = 17,
+                            Address = "Address 17",
+                            CreatedAt = new DateTime(2025, 1, 18, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Email = "user17@fpt.edu.vn",
+                            FullName = "User 17",
+                            Phone = "0123456717"
+                        },
+                        new
+                        {
+                            UserID = 18,
+                            Address = "Address 18",
+                            CreatedAt = new DateTime(2025, 1, 19, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Email = "user18@fpt.edu.vn",
+                            FullName = "User 18",
+                            Phone = "0123456718"
+                        },
+                        new
+                        {
+                            UserID = 19,
+                            Address = "Address 19",
+                            CreatedAt = new DateTime(2025, 1, 20, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Email = "user19@fpt.edu.vn",
+                            FullName = "User 19",
+                            Phone = "0123456719"
+                        },
+                        new
+                        {
+                            UserID = 20,
+                            Address = "Address 20",
+                            CreatedAt = new DateTime(2025, 1, 21, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Email = "user20@fpt.edu.vn",
+                            FullName = "User 20",
+                            Phone = "0123456720"
                         });
                 });
 
@@ -413,24 +1403,6 @@ namespace WPF_SERVER.Migrations
                         .IsUnique();
 
                     b.ToTable("UserAccounts");
-
-                    b.HasData(
-                        new
-                        {
-                            Id = 1,
-                            Password = "123456",
-                            RoleID = 1,
-                            UserId = 1,
-                            UserName = "admin"
-                        },
-                        new
-                        {
-                            Id = 2,
-                            Password = "password",
-                            RoleID = 2,
-                            UserId = 2,
-                            UserName = "user"
-                        });
                 });
 
             modelBuilder.Entity("WPF_SERVER.Models.Book", b =>
@@ -443,13 +1415,22 @@ namespace WPF_SERVER.Migrations
                     b.Navigation("Category");
                 });
 
-            modelBuilder.Entity("WPF_SERVER.Models.BorrowCard", b =>
+            modelBuilder.Entity("WPF_SERVER.Models.BookCopy", b =>
                 {
                     b.HasOne("WPF_SERVER.Models.Book", "Book")
-                        .WithMany("BorrowCards")
+                        .WithMany("BookCopies")
                         .HasForeignKey("BookID")
                         .OnDelete(DeleteBehavior.Cascade)
                         .IsRequired();
+
+                    b.Navigation("Book");
+                });
+
+            modelBuilder.Entity("WPF_SERVER.Models.BorrowCard", b =>
+                {
+                    b.HasOne("WPF_SERVER.Models.Book", null)
+                        .WithMany("BorrowCards")
+                        .HasForeignKey("BookID");
 
                     b.HasOne("WPF_SERVER.Models.Card", "Card")
                         .WithMany("BorrowCards")
@@ -457,7 +1438,13 @@ namespace WPF_SERVER.Migrations
                         .OnDelete(DeleteBehavior.Cascade)
                         .IsRequired();
 
-                    b.Navigation("Book");
+                    b.HasOne("WPF_SERVER.Models.BookCopy", "BookCopy")
+                        .WithMany("BorrowCards")
+                        .HasForeignKey("CopyID")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+
+                    b.Navigation("BookCopy");
 
                     b.Navigation("Card");
                 });
@@ -530,9 +1517,16 @@ namespace WPF_SERVER.Migrations
 
             modelBuilder.Entity("WPF_SERVER.Models.Book", b =>
                 {
+                    b.Navigation("BookCopies");
+
                     b.Navigation("BorrowCards");
 
                     b.Navigation("CartItems");
+                });
+
+            modelBuilder.Entity("WPF_SERVER.Models.BookCopy", b =>
+                {
+                    b.Navigation("BorrowCards");
                 });
 
             modelBuilder.Entity("WPF_SERVER.Models.Card", b =>

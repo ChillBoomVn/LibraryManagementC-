@@ -5,7 +5,7 @@
 namespace WPF_SERVER.Migrations
 {
     /// <inheritdoc />
-    public partial class Version5_15_10 : Migration
+    public partial class Update_Data_4 : Migration
     {
         /// <inheritdoc />
         protected override void Up(MigrationBuilder migrationBuilder)

@@ -1,0 +1,142 @@
+﻿@model List<MVC_Client.Models.BorrowCartItem>
+
+@{
+    Layout = "_headerandfooter";
+    ViewData["Title"] = "Giỏ mượn sách";
+}
+
+<!-- 🌈 HERO -->
+<section class="hero-section d-flex align-items-center justify-content-center">
+</section>
+@* <section class="hero-section d-flex align-items-center justify-content-center text-center">
+    <div class="text-white">
+        <h1 class="fw-bold mb-2">🛒 Giỏ mượn sách của bạn</h1>
+        <p class="text-light mb-0">Xem lại các cuốn bạn đã chọn để mượn</p>
+    </div>
+</section> *@
+
+<!-- 📚 PHẦN NỘI DUNG -->
+<section class="py-5" style="background-color:#f8fafc;">
+    <div class="container">
+        <div class="mx-auto card shadow-lg border-0 rounded-4 overflow-hidden p-4" style="max-width: 1200px; background-color:#fff;">
+            @if (Model != null && Model.Any())
+            {
+                <table class="table table-hover align-middle text-center mb-0">
+                    <thead class="table-primary text-uppercase">
+                        <tr>
+                            <th style="width:120px;">Ảnh</th>
+                            <th>Tên sách</th>
+                            <th>Tác giả</th>
+                            <th>Thao tác</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @foreach (var item in Model)
+                        {
+                            <tr>
+                                <td>
+                                    <div class="img-wrapper d-flex justify-content-center align-items-center bg-light" style="width:80px; height:110px; overflow:hidden; border-radius:4px;">
+                                        <img src="@(string.IsNullOrEmpty(item.ImagePath) ? Url.Content("~/Static/img/book/default.jpg") : Url.Content("~/" + item.ImagePath))"
+                                             alt="@item.Title"
+                                             style="max-width:100%; max-height:100%; object-fit:contain;" />
+                                    </div>
+                                </td>
+
+                                <td class="fw-semibold text-dark">@item.Title</td>
+                                <td class="text-muted">@item.Author</td>
+                                <td>
+                                    <form asp-action="RemoveFromCart" method="post" class="d-inline">
+                                        <input type="hidden" name="id" value="@item.BookID" />
+                                        <button type="submit" class="btn btn-sm btn-outline-danger rounded-pill px-3">
+                                            <i class="bi bi-trash"></i> Xóa
+                                        </button>
+                                    </form>
+                                </td>
+                            </tr>
+                        }
+                    </tbody>
+                </table>
+
+                <div class="text-center mt-4">
+                    <form asp-action="ConfirmBorrow" method="post">
+                        <button type="submit" class="btn btn-success px-5 py-2 rounded-pill fw-semibold shadow-sm">
+                            <i class="bi bi-check-circle"></i> Xác nhận mượn
+                        </button>
+                    </form>
+                </div>
+                <div class="text-center mt-4">
+                    <a asp-controller="Books" asp-action="HomeListBook_hoangSon" class="btn btn-primary rounded-pill px-4">
+                        <i class="bi bi-arrow-left"></i> Quay lại thư viện
+                    </a>
+                </div>
+
+
+            }
+
+            else
+            {
+                <div class="text-center py-5">
+                    <img src="~/images/empty-cart.png" alt="Empty Cart" style="width:150px;" class="mb-3" />
+                    <p class="text-muted">Giỏ mượn sách của bạn đang trống.</p>
+                    <a asp-controller="Books" asp-action="HomeListBook_hoangSon" class="btn btn-primary rounded-pill px-4">
+                        <i class="bi bi-arrow-left"></i> Quay lại thư viện
+                    </a>
+                </div>
+            }
+        </div>
+    </div>
+</section>
+
+@section Styles {
+    <style>
+        /* 🌈 Hero section giống trang chi tiết */
+        .hero-section {
+            background: linear-gradient(to bottom, #0066cc, #00b4d8);
+            color: #fff;
+            padding: 100px 0 20px 0;
+        }
+
+            .hero-section h1 {
+                font-weight: 700;
+                font-size: 42px;
+            }
+
+        .card {
+            background-color: #fff;
+            border-radius: 1rem;
+            transition: all 0.3s ease;
+        }
+
+            .card:hover {
+                transform: translateY(-5px);
+                box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+            }
+
+        table {
+            font-size: 0.95rem;
+        }
+
+        th {
+            font-weight: 600;
+            color: #0c1a32;
+        }
+
+        td {
+            vertical-align: middle !important;
+        }
+
+        @@media (max-width: 768px) {
+            .card {
+                border-radius: 1rem !important;
+            }
+
+            .hero-section {
+                padding: 60px 0;
+            }
+
+            table {
+                font-size: 0.85rem;
+            }
+        }
+    </style>
+}

@@ -3,10 +3,22 @@ using System.Threading.Tasks;
 
 var builder = WebApplication.CreateBuilder(args);
 
-// Add services to the container.
-builder.Services.AddControllersWithViews();
+// ================================
+// ✅ 1️⃣ Thêm cache & session service
+builder.Services.AddDistributedMemoryCache(); // cần thiết cho session
+builder.Services.AddSession(options =>
+{
+    options.IdleTimeout = TimeSpan.FromMinutes(30); // thời gian sống của session
+    options.Cookie.HttpOnly = true;
+    options.Cookie.IsEssential = true;
+});
 
-builder.Services.AddSingleton<MVC_Client.Services.TcpClientService>();
+// ✅ 2️⃣ Thêm HttpContextAccessor (nếu dùng session trong service)
+builder.Services.AddHttpContextAccessor();
+
+// ================================
+builder.Services.AddControllersWithViews();
+builder.Services.AddSingleton<TcpClientService>();
 
 var app = builder.Build();
 
@@ -18,7 +30,8 @@ Task.Run(async () =>
     Console.WriteLine($"[Client] Kết quả kiểm tra kết nối server: {response}");
 });
 
-// Cấu hình pipeline
+// ================================
+// ✅ 3️⃣ Cấu hình middleware pipeline
 if (!app.Environment.IsDevelopment())
 {
     app.UseExceptionHandler("/Home/Error");
@@ -26,7 +39,13 @@ if (!app.Environment.IsDevelopment())
 }
 
 app.UseHttpsRedirection();
+app.UseStaticFiles();
+
 app.UseRouting();
+
+// ✅ Bắt buộc: bật session TRƯỚC khi tới UseAuthorization
+app.UseSession();
+
 app.UseAuthorization();
 
 app.MapStaticAssets();

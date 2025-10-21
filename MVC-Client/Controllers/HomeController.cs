@@ -3,6 +3,7 @@ using MVC_Client.Models;
 using MVC_Client.Services;
 using System.Collections.Generic;
 using System.Text.Json;
+using System.Threading.Tasks;
 
 namespace MVC_Client.Controllers
 {
@@ -17,17 +18,36 @@ namespace MVC_Client.Controllers
 
         public async Task<IActionResult> Index()
         {
-            string response = await _tcpClientService.SendRequestAsync("GET_ALL_BOOKS");
-            if (response.StartsWith("ERROR"))
+            // Lấy danh sách sách
+            string bookResponse = await _tcpClientService.SendRequestAsync("GET_ALL_BOOKS");
+            List<Book> books = new();
+
+            if (!bookResponse.StartsWith("ERROR"))
             {
-                ViewBag.Error = response;
-                return View(new List<Book>());
+                books = JsonSerializer.Deserialize<List<Book>>(bookResponse, new JsonSerializerOptions
+                {
+                    PropertyNameCaseInsensitive = true
+                }) ?? new List<Book>();
+            }
+            else
+            {
+                ViewBag.Error = bookResponse;
             }
 
-            var books = JsonSerializer.Deserialize<List<Book>>(response, new JsonSerializerOptions
+            // ✅ Lấy thêm danh sách category
+            string categoryResponse = await _tcpClientService.SendRequestAsync("GET_ALL_CATEGORIES");
+            List<Category> categories = new();
+
+            if (!categoryResponse.StartsWith("ERROR"))
             {
-                PropertyNameCaseInsensitive = true
-            });
+                categories = JsonSerializer.Deserialize<List<Category>>(categoryResponse, new JsonSerializerOptions
+                {
+                    PropertyNameCaseInsensitive = true
+                }) ?? new List<Category>();
+            }
+
+            // Gửi category sang View qua ViewBag
+            ViewBag.Categories = categories;
 
             return View(books);
         }

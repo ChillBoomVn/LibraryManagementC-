@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("MVC-Client")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+0c3143b73da315e01637dea761ac554a1d18be56")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ff87b73003ec4985f4a88828ff1f58836ecd89a6")]
 [assembly: System.Reflection.AssemblyProductAttribute("MVC-Client")]
 [assembly: System.Reflection.AssemblyTitleAttribute("MVC-Client")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

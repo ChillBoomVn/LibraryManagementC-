@@ -1,5 +1,7 @@
 ﻿namespace WPF_SERVER.Models
 {
+
+    // giỏ hàng của sơn 
     public class Cart
     {
         public int CartID { get; set; }

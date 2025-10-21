@@ -1,17 +1,29 @@
-﻿namespace WPF_SERVER.Models
+﻿using System;
+using System.ComponentModel.DataAnnotations;
+using System.ComponentModel.DataAnnotations.Schema;
+
+namespace WPF_SERVER.Models
 {
     public class BorrowCard
     {
-        public int BorrowID { get; set; }   // 🔑 Primary key
+        [Key]
+        public int BorrowID { get; set; }   
 
+        [ForeignKey("Card")]
         public int CardID { get; set; }
-        public int BookID { get; set; }
+
+        [ForeignKey("BookCopy")]
+        public int CopyID { get; set; }
+
         public DateTime BorrowDate { get; set; }
         public DateTime DueDate { get; set; }
         public DateTime? ReturnDate { get; set; }
-        public string Status { get; set; } = "Borrowed";
 
-        public Card Card { get; set; } = null!;
-        public Book Book { get; set; } = null!;
+        [MaxLength(50)]
+        public string Status { get; set; }
+
+        // 🔹 Navigation Properties
+        public Card Card { get; set; }
+        public BookCopy BookCopy { get; set; }
     }
 }
