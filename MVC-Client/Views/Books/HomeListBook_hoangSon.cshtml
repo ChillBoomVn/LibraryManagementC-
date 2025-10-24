@@ -1,0 +1,156 @@
+﻿@{
+    Layout = "_headerandfooter";
+    ViewData["Title"] = "Danh sách Sách";
+}
+
+@model List<MVC_Client.Models.Book>
+
+@{
+    var categories = ViewBag.Categories as List<MVC_Client.Models.Category>;
+}
+
+<!-- 🌈 HERO -->
+<section class="hero-section d-flex align-items-center justify-content-center text-center">
+    <div class="text-white">
+        <h1 class="fw-bold mb-2">Danh sách Sách</h1>
+        <p class="text-light mb-0">Khám phá kho tàng tri thức – tìm cuốn sách bạn yêu thích</p>
+    </div>
+</section>
+
+<!-- 📚 DANH MỤC & SÁCH -->
+<section class="section-padding py-5" style="background-color: #ffffff;">
+    <div class="container">
+
+        <!-- 🏷️ MENU THỂ LOẠI -->
+        <div class="row mb-5">
+            <div class="col-12 text-center">
+                <h2 class="section-title mb-3 text-uppercase fw-bold text-primary">Thể loại</h2>
+
+                <div class="d-flex flex-wrap justify-content-center gap-2 mt-3">
+                    <a href="@Url.Action("HomeListBook_hoangSon", "Books")"
+                       class="btn btn-primary btn-sm rounded-pill px-3">
+                        Tất cả
+                    </a>
+
+                    @foreach (var cat in categories)
+                    {
+                        <a href="@Url.Action("HomeListBook_hoangSon", "Books", new { categoryId = cat.CategoryID })"
+                           class="btn btn-outline-primary btn-sm rounded-pill px-3">
+                            @cat.CategoryName
+                        </a>
+                    }
+                </div>
+            </div>
+        </div>
+
+        <!-- 📚 DANH SÁCH SÁCH -->
+        <div class="row">
+
+            @if (Model != null && Model.Any())
+            {
+                @foreach (var book in Model)
+                {
+                    <div class="col-lg-4 col-md-6 col-sm-12 mb-5">
+                        <div class="card shadow-sm border-0 h-100 hover-scale">
+                            <a href="@Url.Action("Detail_hoangSon", "Books", new { id = book.BookID })">
+                                <img src="@(string.IsNullOrEmpty(book.ImagePath) ? Url.Content("~/Static/img/book/default.jpg") : Url.Content("~/" + book.ImagePath))"
+                                     class="book-img img-fluid"
+                                     alt="@book.Title" />
+
+
+
+                                
+
+                            </a>
+
+                            <div class="card-body text-center">
+                                <h5 class="card-title fw-semibold text-dark mb-2">@book.Title</h5>
+                                <p class="text-muted mb-1"><i class="bi bi-person"></i> @book.Author</p>
+                                <p class="text-muted mb-1"><i class="bi bi-bookmark"></i> @book.Category?.CategoryName</p>
+                                <p class="text-muted mb-3"><i class="bi bi-building"></i> @book.Publisher</p>
+
+                                <a href="@Url.Action("Detail_hoangSon", "Books", new { id = book.BookID })"
+                                   class="btn btn-primary btn-sm rounded-pill px-3">
+                                    <i class="bi bi-eye"></i> Xem chi tiết
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                }
+            }
+            else
+            {
+                <div class="col-12 text-center py-5">
+                    <p class="text-muted">Không có sách nào trong danh mục này.</p>
+                </div>
+            }
+        </div>
+    </div>
+</section>
+
+<!-- 💅 STYLE -->
+<style>
+    /* 🌈 Hero Gradient */
+    .hero-section {
+        background: linear-gradient(to bottom, #0066cc, #00b4d8);
+        padding: 100px 0 20px 0;
+    }
+
+    /* 📚 Card & Book Style */
+    .book-img {
+        height: 300px; /* Chiều cao cố định */
+        width: 100%; /* Chiều rộng theo card */
+        object-fit: cover; /* Giữ tỷ lệ, cắt phần thừa */
+        border-radius: 10px 10px 0 0;
+        transition: transform 0.3s ease-in-out;
+    }
+
+
+    .hover-scale {
+        transition: all 0.3s ease-in-out;
+    }
+
+        .hover-scale:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+        }
+
+    .card-body {
+        background-color: #fff;
+        padding: 20px;
+    }
+
+    .card-title {
+        font-size: 1.1rem;
+        min-height: 48px; /* đảm bảo tên sách không bị chồng */
+        line-height: 1.3;
+    }
+
+    /* 🏷️ Buttons */
+    .btn-outline-primary {
+        border-color: #007bff;
+        color: #007bff;
+        transition: all 0.3s ease;
+    }
+
+        .btn-outline-primary:hover {
+            background-color: #007bff;
+            color: #fff;
+        }
+
+    .section-title {
+        letter-spacing: 0.5px;
+        color: #0c1a32;
+    }
+
+    .card {
+        height: 100%; /* Chiều cao đồng đều theo row */
+        display: flex;
+        flex-direction: column;
+    }
+
+    .card-body {
+        flex: 1; /* Nội dung chiếm hết phần còn lại */
+    }
+
+</style>

@@ -1,0 +1,103 @@
+﻿@RenderBody()
+@{
+    // Giả lập role để xem giao diện (1: User, 2: Nhân viên, 3: Admin)
+    var role = 2;
+}
+
+<style>
+    .hero__categories {
+        background: #f9f9f9;
+        border-radius: 10px;
+        padding: 15px;
+        box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+
+    .hero__categories__all {
+        display: flex;
+        align-items: center;
+        background: #7fad39;
+        color: #fff;
+        font-weight: 600;
+        padding: 10px 15px;
+        border-radius: 5px;
+        margin-bottom: 10px;
+    }
+
+        .hero__categories__all i {
+            margin-right: 8px;
+        }
+
+    .hero__categories ul {
+        list-style: none;
+        padding-left: 0;
+        margin: 0;
+    }
+
+        .hero__categories ul li {
+            transition: 0.2s;
+            padding: 8px 12px;
+            border-radius: 5px;
+        }
+
+            .hero__categories ul li:hover {
+                background-color: #7fad39;
+            }
+
+            .hero__categories ul li a {
+                color: #333;
+                text-decoration: none;
+                font-weight: 500;
+            }
+
+            .hero__categories ul li:hover a {
+                color: white;
+            }
+</style>
+
+<div class="col-lg-3">
+    <div class="hero__categories">
+        @if (role == 1)
+        {
+            <div class="hero__categories__all">
+                <i class="fa fa-bars"></i>
+                <span>THỂ LOẠI</span>
+            </div>
+            <ul>
+                <li><a href="#">Tất cả</a></li>
+                <li><a href="#">Kinh doanh</a></li>
+                <li><a href="#">Tiểu thuyết</a></li>
+                <li><a href="#">Công nghệ</a></li>
+            </ul>
+        }
+        else if (role == 2)
+        {
+            <div class="hero__categories__all">
+                <i class="fa fa-bars"></i>
+                <span>QUẢN LÝ</span>
+            </div>
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Làm Thẻ</a></li>
+                <li><a href="#">Tạo Phiếu Mượn</a></li>
+                <li><a href="#">Quản Lý Phiếu Mượn</a></li>
+                <li><a href="#">Đăng Xuất</a></li>
+            </ul>
+            <img style="margin-top: 20px; width: 100%; border-radius: 10px;" src="~/img/LM-WEB.png" alt="Logo" />
+        }
+        else if (role == 3)
+        {
+            <div class="hero__categories__all">
+                <i class="fa fa-bars"></i>
+                <span>QUẢN LÝ</span>
+            </div>
+            <ul>
+                <li><a href="#">Quản Lý Người Dùng</a></li>
+                <li><a href="#">Quản Lý Sách</a></li>
+                <li><a href="#">Quản Lý Phiếu Mượn</a></li>
+                <li><a href="#">Thống Kê</a></li>
+                <li><a href="#">Khác</a></li>
+                <li><a href="#">Đăng Xuất</a></li>
+            </ul>
+        }
+    </div>
+</div>

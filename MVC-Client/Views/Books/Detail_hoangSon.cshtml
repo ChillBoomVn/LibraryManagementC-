@@ -1,0 +1,104 @@
+﻿@{
+    Layout = "_headerandfooter"; // layout có header & footer
+    ViewData["Title"] = "Chi tiết sách";
+}
+
+@model MVC_Client.Models.Book
+
+<!-- HERO GIỐNG TRANG INDEX -->
+<section class="hero-section d-flex align-items-center justify-content-center">
+    
+</section>
+
+<!-- PHẦN CHI TIẾT SÁCH -->
+<section class="py-5" style="background-color:#f8fafc;">
+    <div class="container">
+        <div class="mx-auto card shadow-lg border-0 rounded-4 overflow-hidden" style="max-width: 1500px;">
+            <div class="row g-0 align-items-center">
+                <!-- Ảnh sách -->
+                <div class="col-md-5 bg-white text-center p-4">
+                    <img src="@(Model.ImagePath.StartsWith("~") ? Url.Content(Model.ImagePath) : Url.Content("~/" + Model.ImagePath))"
+                          alt="@Model.Title"
+                          class="img-fluid rounded-3 shadow-sm"
+                          style="max-height:450px; object-fit:cover;">
+
+                </div>
+
+                <!-- Nội dung chi tiết -->
+                <div class="col-md-7 bg-white p-5">
+                    <h2 class="fw-bold mb-3 text-primary">@Model.Title</h2>
+
+                    <ul class="list-unstyled text-secondary mb-4" style="line-height:1.8;">
+                        <li> <strong>Tác giả:</strong> @Model.Author</li>
+                        <li> <strong>Thể loại:</strong> @Model.Category?.CategoryName</li>
+                        <li> <strong>Nhà xuất bản:</strong> @Model.Publisher</li>
+                        <li> <strong>Năm xuất bản:</strong> @Model.YearPublished</li>
+                        <li> <strong>Số lượng còn:</strong> @Model.Quantity</li>
+                        <li>
+                           <strong>Trạng thái:</strong>
+                            <span class="badge @(Model.Status == "Tồn tại" ? "bg-success" : "bg-danger")">@Model.Status</span>
+                        </li>
+                    </ul>
+
+                    <h5 class="fw-semibold mb-2"> Mô tả</h5>
+                    <p class="text-muted">
+                        @(string.IsNullOrWhiteSpace(Model.Description) ? "Không có mô tả cho cuốn sách này." : Model.Description)
+                    </p>
+
+                    <div class="mt-4 d-flex gap-3">
+                        <form asp-controller="Books" asp-action="AddToCart" method="post">
+                            <input type="hidden" name="id" value="@Model.BookID" />
+                            <button type="submit" class="btn btn-primary">Thêm vào giỏ</button>
+                        </form>
+
+                        <a asp-controller="Home" asp-action="Index" class="btn btn-outline-secondary px-4">
+                            <i class="bi bi-arrow-left"></i> Quay lại
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+@section Styles {
+    <style>
+        /* hero-section giống ở trang Index */
+        .hero-section {
+            background: linear-gradient(to right, #0066cc, #00b4d8);
+            color: #fff;
+            padding: 100px 0 20px 0;
+            text-align: center;
+        }
+
+            .hero-section h1 {
+                font-weight: 700;
+                font-size: 48px;
+            }
+
+        .card {
+            transition: all 0.3s ease;
+            background-color: #fff;
+        }
+
+            .card:hover {
+                transform: translateY(-5px);
+                box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+            }
+
+        h2 {
+            font-family: 'Poppins', sans-serif;
+            color: #2563eb;
+        }
+
+        @@media (max-width: 768px) {
+            .card {
+                border-radius: 1rem !important;
+            }
+
+            .col-md-5, .col-md-7 {
+                padding: 2rem !important;
+            }
+        }
+    </style>
+}

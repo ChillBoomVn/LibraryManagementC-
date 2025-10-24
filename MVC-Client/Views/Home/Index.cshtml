@@ -1,0 +1,171 @@
+﻿@{
+    Layout = "_headerandfooter";
+   
+    ViewData["Title"] = "Library Home User";
+}
+@model List<MVC_Client.Models.Book>
+
+@* đây là file index.cshtml *@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>@ViewData["Title"] - Library</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link rel="stylesheet" href="~/css/bootstrap.min.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/css/bootstrap-icons.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/css/owl.carousel.min.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/css/templatemo-pod-talk.css" asp-append-version="true" />
+
+
+</head>
+<body>
+
+    <main>
+        <section class="hero-section">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-12 col-12">
+                        <div class="text-center mb-5 pb-2">
+                            <h1 class="text-white">Book Interest</h1>
+                            <p class="text-white">Read it everywhere. Explore your fav book.</p>
+                            <a href="/Books/HomeListBook_hoangSon" class="btn custom-btn smoothscroll mt-3">Start Reading</a>
+                        </div>
+
+                        <div class="owl-carousel owl-theme">
+                            @foreach (var book in Model)
+                            {
+                                <div class="owl-carousel-info-wrap item">
+                                    <img src="@book.ImagePath" class="owl-carousel-image img-fluid" alt="@book.Title" />
+
+                                    <div class="owl-carousel-info">
+                                        <h4 class="mb-2">@book.Title</h4>
+                                        <span class="badge">@book.Category?.CategoryName</span>
+
+                                        <!-- ✅ Nút Mượn sách -->
+                                        
+                                            <a href="@Url.Action("Detail_hoangSon", "Books", new { id = book.BookID })"
+                                               class="btn btn-success btn-sm">
+                                            <span>Mượn sách</span>
+                                            
+                                            </a>
+                                        
+                                    </div>
+
+                                    <div class="social-share">
+                                        <ul class="social-icon">
+                                            <li class="social-icon-item">
+                                                <a href="#" class="social-icon-link bi-twitter"></a>
+                                            </li>
+                                            <li class="social-icon-item">
+                                                <a href="#" class="social-icon-link bi-facebook"></a>
+                                            </li>
+                                            <li class="social-icon-item">
+                                                <a href="#" class="social-icon-link bi-pinterest"></a>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            }
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+
+
+
+        @{
+            var categories = ViewBag.Categories as List<MVC_Client.Models.Category>;
+        }
+
+        <section class="topics-section section-padding pb-0" id="section_3">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-12 col-12">
+                        <div class="section-title-wrap mb-5">
+                            <h4 class="section-title">Topics</h4>
+                        </div>
+                    </div>
+
+                    @foreach (var cat in categories)
+                    {
+                        <div class="col-lg-3 col-md-6 col-12 mb-4 mb-lg-0">
+                            <div class="custom-block custom-block-overlay">
+                                <a href="@Url.Action("Category", "Books", new { id = cat.CategoryID })" class="custom-block-image-wrap">
+                                    <img src="@cat.ImagePath" class="custom-block-image img-fluid" alt="@cat.CategoryName">
+                                </a>
+
+                                <div class="custom-block-info custom-block-overlay-info">
+                                    <h5 class="mb-1">
+                                        <a href="@Url.Action("Category", "Books", new { id = cat.CategoryID })">
+                                            @cat.CategoryName
+                                        </a>
+                                    </h5>
+                                </div>
+                            </div>
+                        </div>
+                    }
+                </div>
+            </div>
+        </section>
+
+
+
+      
+
+<section class="trending-podcast-section section-padding">
+    <div class="container">
+        <div class="row">
+
+            <div class="col-lg-12 col-12">
+                <div class="section-title-wrap mb-5">
+                    <h4 class="section-title">Trending Books</h4>
+                </div>
+            </div>
+
+                    @foreach (var book in Model.Take(6))
+                    {
+                        <div class="col-lg-4 col-12 mb-4 mb-lg-0">
+                            <div class="custom-block custom-block-full">
+                                <div class="custom-block-image-wrap">
+                                    <a href="@Url.Action("Detail_hoangSon", "Books", new { id = book.BookID })">
+                                        <img src="@book.ImagePath" class="custom-block-image img-fluid" alt="@book.Title" />
+                                    </a>
+                                </div>
+
+                                <div class="custom-block-info">
+                                    <h5 class="mb-2">@book.Title</h5>
+                                    <p>@book.Author - <strong>@book.Category?.CategoryName</strong></p>
+                                    <p class="mb-0">@book.Publisher</p>
+                                </div>
+                            </div>
+                        </div>
+                    }
+
+        </div>
+    </div>
+</section>
+ </main>
+ <!-- JAVASCRIPT FILES -->
+    <script src="js/jquery.min.js"></script>
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/owl.carousel.min.js"></script>
+    <script src="js/custom.js"></script>
+    
+    <style>
+        .owl-carousel-image {
+            width: 100%;
+            height: 400px; /* bạn có thể đổi 250 thành 300 tùy ý */
+            object-fit: cover; /* giữ tỷ lệ, cắt phần thừa */
+            border-radius: 8px;
+        }
+    </style>
+</body>
+</html>
