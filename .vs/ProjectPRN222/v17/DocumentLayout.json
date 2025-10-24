@@ -1,229 +1,66 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\",
+  "WorkspaceRootPath": "D:\\nguyen_dang_nguyen\\Term7_FALL2025\\PRN222\\PRN222_ProjectFinal\\prn222_g3\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|c:\\users\\vuatr\\desktop\\prn222\\projectprn222\\mvc-client\\views\\books\\cart_hoangson.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|solutionrelative:mvc-client\\views\\books\\cart_hoangson.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|c:\\users\\vuatr\\desktop\\prn222\\projectprn222\\mvc-client\\views\\books\\detail_hoangson.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|solutionrelative:mvc-client\\views\\books\\detail_hoangson.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|c:\\users\\vuatr\\desktop\\prn222\\projectprn222\\mvc-client\\views\\books\\menu_hoangson.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|solutionrelative:mvc-client\\views\\books\\menu_hoangson.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|c:\\users\\vuatr\\desktop\\prn222\\projectprn222\\mvc-client\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|solutionrelative:mvc-client\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|c:\\users\\vuatr\\desktop\\prn222\\projectprn222\\mvc-client\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|solutionrelative:mvc-client\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|c:\\users\\vuatr\\desktop\\prn222\\projectprn222\\mvc-client\\views\\books\\homelistbook_hoangson.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|solutionrelative:mvc-client\\views\\books\\homelistbook_hoangson.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|c:\\users\\vuatr\\desktop\\prn222\\projectprn222\\mvc-client\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|solutionrelative:mvc-client\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|c:\\users\\vuatr\\desktop\\prn222\\projectprn222\\mvc-client\\controllers\\bookscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|solutionrelative:mvc-client\\controllers\\bookscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|c:\\users\\vuatr\\desktop\\prn222\\projectprn222\\mvc-client\\views\\books\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|solutionrelative:mvc-client\\views\\books\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{48C712F1-E257-F5DE-0408-7B2FC87CF822}|WPF-SERVER\\WPF-SERVER.csproj|c:\\users\\vuatr\\desktop\\prn222\\projectprn222\\wpf-server\\services\\bookservice_hoangson.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{48C712F1-E257-F5DE-0408-7B2FC87CF822}|WPF-SERVER\\WPF-SERVER.csproj|solutionrelative:wpf-server\\services\\bookservice_hoangson.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{48C712F1-E257-F5DE-0408-7B2FC87CF822}|WPF-SERVER\\WPF-SERVER.csproj|c:\\users\\vuatr\\desktop\\prn222\\projectprn222\\wpf-server\\data\\librarycontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{48C712F1-E257-F5DE-0408-7B2FC87CF822}|WPF-SERVER\\WPF-SERVER.csproj|solutionrelative:wpf-server\\data\\librarycontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\WPF-SERVER\\Migrations\\20251021063623_Update_Data_6.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:WPF-SERVER\\Migrations\\20251021063623_Update_Data_6.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\WPF-SERVER\\Migrations\\20251021063457_Update_Data_5.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:WPF-SERVER\\Migrations\\20251021063457_Update_Data_5.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\WPF-SERVER\\Migrations\\20251021063257_Update_Data_4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:WPF-SERVER\\Migrations\\20251021063257_Update_Data_4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{48C712F1-E257-F5DE-0408-7B2FC87CF822}|WPF-SERVER\\WPF-SERVER.csproj|c:\\users\\vuatr\\desktop\\prn222\\projectprn222\\wpf-server\\data\\librarycontextfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{48C712F1-E257-F5DE-0408-7B2FC87CF822}|WPF-SERVER\\WPF-SERVER.csproj|solutionrelative:wpf-server\\data\\librarycontextfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{48C712F1-E257-F5DE-0408-7B2FC87CF822}|WPF-SERVER\\WPF-SERVER.csproj|c:\\users\\vuatr\\desktop\\prn222\\projectprn222\\wpf-server\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{48C712F1-E257-F5DE-0408-7B2FC87CF822}|WPF-SERVER\\WPF-SERVER.csproj|solutionrelative:wpf-server\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{48C712F1-E257-F5DE-0408-7B2FC87CF822}|WPF-SERVER\\WPF-SERVER.csproj|c:\\users\\vuatr\\desktop\\prn222\\projectprn222\\wpf-server\\models\\cartitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{48C712F1-E257-F5DE-0408-7B2FC87CF822}|WPF-SERVER\\WPF-SERVER.csproj|solutionrelative:wpf-server\\models\\cartitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\WPF-SERVER\\Migrations\\20251021062932_Update_Data_2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:WPF-SERVER\\Migrations\\20251021062932_Update_Data_2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\WPF-SERVER\\Migrations\\20251021062508_Update_Data.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:WPF-SERVER\\Migrations\\20251021062508_Update_Data.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\WPF-SERVER\\Migrations\\20251021062200_Update_Data.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:WPF-SERVER\\Migrations\\20251021062200_Update_Data.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\WPF-SERVER\\Migrations\\20251021062041_Update_Data.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:WPF-SERVER\\Migrations\\20251021062041_Update_Data.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{48C712F1-E257-F5DE-0408-7B2FC87CF822}|WPF-SERVER\\WPF-SERVER.csproj|c:\\users\\vuatr\\desktop\\prn222\\projectprn222\\wpf-server\\models\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{48C712F1-E257-F5DE-0408-7B2FC87CF822}|WPF-SERVER\\WPF-SERVER.csproj|solutionrelative:wpf-server\\models\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{48C712F1-E257-F5DE-0408-7B2FC87CF822}|WPF-SERVER\\WPF-SERVER.csproj|c:\\users\\vuatr\\desktop\\prn222\\projectprn222\\wpf-server\\models\\bookcopy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{48C712F1-E257-F5DE-0408-7B2FC87CF822}|WPF-SERVER\\WPF-SERVER.csproj|solutionrelative:wpf-server\\models\\bookcopy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\WPF-SERVER\\Migrations\\20251021060805_Update_Book_copies.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:WPF-SERVER\\Migrations\\20251021060805_Update_Book_copies.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\WPF-SERVER\\Migrations\\20251021060659_InitCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:WPF-SERVER\\Migrations\\20251021060659_InitCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\WPF-SERVER\\Migrations\\20251021060540_InitCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:WPF-SERVER\\Migrations\\20251021060540_InitCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{48C712F1-E257-F5DE-0408-7B2FC87CF822}|WPF-SERVER\\WPF-SERVER.csproj|c:\\users\\vuatr\\desktop\\prn222\\projectprn222\\wpf-server\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{48C712F1-E257-F5DE-0408-7B2FC87CF822}|WPF-SERVER\\WPF-SERVER.csproj|solutionrelative:wpf-server\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{48C712F1-E257-F5DE-0408-7B2FC87CF822}|WPF-SERVER\\WPF-SERVER.csproj|c:\\users\\vuatr\\desktop\\prn222\\projectprn222\\wpf-server\\models\\cart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{48C712F1-E257-F5DE-0408-7B2FC87CF822}|WPF-SERVER\\WPF-SERVER.csproj|solutionrelative:wpf-server\\models\\cart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{48C712F1-E257-F5DE-0408-7B2FC87CF822}|WPF-SERVER\\WPF-SERVER.csproj|c:\\users\\vuatr\\desktop\\prn222\\projectprn222\\wpf-server\\models\\card.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{48C712F1-E257-F5DE-0408-7B2FC87CF822}|WPF-SERVER\\WPF-SERVER.csproj|solutionrelative:wpf-server\\models\\card.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{48C712F1-E257-F5DE-0408-7B2FC87CF822}|WPF-SERVER\\WPF-SERVER.csproj|c:\\users\\vuatr\\desktop\\prn222\\projectprn222\\wpf-server\\models\\borrowcard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{48C712F1-E257-F5DE-0408-7B2FC87CF822}|WPF-SERVER\\WPF-SERVER.csproj|solutionrelative:wpf-server\\models\\borrowcard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\WPF-SERVER\\Migrations\\20251020165933_Update_BookCopyAndBorrowCard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:WPF-SERVER\\Migrations\\20251020165933_Update_BookCopyAndBorrowCard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\WPF-SERVER\\Migrations\\20251020165550_Update_BookCopyAndBorrowCard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:WPF-SERVER\\Migrations\\20251020165550_Update_BookCopyAndBorrowCard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\WPF-SERVER\\Migrations\\20251020165442_Update_BookCopyAndBorrowCard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:WPF-SERVER\\Migrations\\20251020165442_Update_BookCopyAndBorrowCard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\WPF-SERVER\\Migrations\\20251020165307_Update_BookCopyAndBorrowCard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:WPF-SERVER\\Migrations\\20251020165307_Update_BookCopyAndBorrowCard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\WPF-SERVER\\Migrations\\20251020165109_Update_BookCopyAndBorrowCard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:WPF-SERVER\\Migrations\\20251020165109_Update_BookCopyAndBorrowCard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\WPF-SERVER\\Migrations\\20251020164435_Update_BookCopyAndBorrowCard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:WPF-SERVER\\Migrations\\20251020164435_Update_BookCopyAndBorrowCard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|c:\\users\\vuatr\\desktop\\prn222\\projectprn222\\mvc-client\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|d:\\nguyen_dang_nguyen\\term7_fall2025\\prn222\\prn222_projectfinal\\prn222_g3\\mvc-client\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|solutionrelative:mvc-client\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|c:\\users\\vuatr\\desktop\\prn222\\projectprn222\\mvc-client\\models\\borrowcartitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|solutionrelative:mvc-client\\models\\borrowcartitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|d:\\nguyen_dang_nguyen\\term7_fall2025\\prn222\\prn222_projectfinal\\prn222_g3\\mvc-client\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|solutionrelative:mvc-client\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|c:\\users\\vuatr\\desktop\\prn222\\projectprn222\\mvc-client\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|d:\\nguyen_dang_nguyen\\term7_fall2025\\prn222\\prn222_projectfinal\\prn222_g3\\mvc-client\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|solutionrelative:mvc-client\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|d:\\nguyen_dang_nguyen\\term7_fall2025\\prn222\\prn222_projectfinal\\prn222_g3\\mvc-client\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|solutionrelative:mvc-client\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|c:\\users\\vuatr\\desktop\\prn222\\projectprn222\\mvc-client\\views\\shared\\_headerandfooter.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|solutionrelative:mvc-client\\views\\shared\\_headerandfooter.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|d:\\nguyen_dang_nguyen\\term7_fall2025\\prn222\\prn222_projectfinal\\prn222_g3\\mvc-client\\controllers\\bookscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|solutionrelative:mvc-client\\controllers\\bookscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+      "AbsoluteMoniker": "D:0:0:{48C712F1-E257-F5DE-0408-7B2FC87CF822}|WPF-SERVER\\WPF-SERVER.csproj|d:\\nguyen_dang_nguyen\\term7_fall2025\\prn222\\prn222_projectfinal\\prn222_g3\\wpf-server\\services\\servicemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{48C712F1-E257-F5DE-0408-7B2FC87CF822}|WPF-SERVER\\WPF-SERVER.csproj|solutionrelative:wpf-server\\services\\servicemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{48C712F1-E257-F5DE-0408-7B2FC87CF822}|WPF-SERVER\\WPF-SERVER.csproj|c:\\users\\vuatr\\desktop\\prn222\\projectprn222\\wpf-server\\network\\tcpserver.cs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{48C712F1-E257-F5DE-0408-7B2FC87CF822}|WPF-SERVER\\WPF-SERVER.csproj|d:\\nguyen_dang_nguyen\\term7_fall2025\\prn222\\prn222_projectfinal\\prn222_g3\\wpf-server\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{48C712F1-E257-F5DE-0408-7B2FC87CF822}|WPF-SERVER\\WPF-SERVER.csproj|solutionrelative:wpf-server\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{48C712F1-E257-F5DE-0408-7B2FC87CF822}|WPF-SERVER\\WPF-SERVER.csproj|d:\\nguyen_dang_nguyen\\term7_fall2025\\prn222\\prn222_projectfinal\\prn222_g3\\wpf-server\\services\\implementations\\bookservice_hoangson.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{48C712F1-E257-F5DE-0408-7B2FC87CF822}|WPF-SERVER\\WPF-SERVER.csproj|solutionrelative:wpf-server\\services\\implementations\\bookservice_hoangson.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{48C712F1-E257-F5DE-0408-7B2FC87CF822}|WPF-SERVER\\WPF-SERVER.csproj|d:\\nguyen_dang_nguyen\\term7_fall2025\\prn222\\prn222_projectfinal\\prn222_g3\\wpf-server\\services\\implementations\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{48C712F1-E257-F5DE-0408-7B2FC87CF822}|WPF-SERVER\\WPF-SERVER.csproj|solutionrelative:wpf-server\\services\\implementations\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|d:\\nguyen_dang_nguyen\\term7_fall2025\\prn222\\prn222_projectfinal\\prn222_g3\\mvc-client\\views\\books\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|solutionrelative:mvc-client\\views\\books\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{48C712F1-E257-F5DE-0408-7B2FC87CF822}|WPF-SERVER\\WPF-SERVER.csproj|d:\\nguyen_dang_nguyen\\term7_fall2025\\prn222\\prn222_projectfinal\\prn222_g3\\wpf-server\\services\\interfaces\\ibookservice_hoangson.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{48C712F1-E257-F5DE-0408-7B2FC87CF822}|WPF-SERVER\\WPF-SERVER.csproj|solutionrelative:wpf-server\\services\\interfaces\\ibookservice_hoangson.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{48C712F1-E257-F5DE-0408-7B2FC87CF822}|WPF-SERVER\\WPF-SERVER.csproj|d:\\nguyen_dang_nguyen\\term7_fall2025\\prn222\\prn222_projectfinal\\prn222_g3\\wpf-server\\services\\interfaces\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{48C712F1-E257-F5DE-0408-7B2FC87CF822}|WPF-SERVER\\WPF-SERVER.csproj|solutionrelative:wpf-server\\services\\interfaces\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{48C712F1-E257-F5DE-0408-7B2FC87CF822}|WPF-SERVER\\WPF-SERVER.csproj|d:\\nguyen_dang_nguyen\\term7_fall2025\\prn222\\prn222_projectfinal\\prn222_g3\\wpf-server\\network\\tcpprotocol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{48C712F1-E257-F5DE-0408-7B2FC87CF822}|WPF-SERVER\\WPF-SERVER.csproj|solutionrelative:wpf-server\\network\\tcpprotocol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{48C712F1-E257-F5DE-0408-7B2FC87CF822}|WPF-SERVER\\WPF-SERVER.csproj|d:\\nguyen_dang_nguyen\\term7_fall2025\\prn222\\prn222_projectfinal\\prn222_g3\\wpf-server\\network\\tcpserver.cs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{48C712F1-E257-F5DE-0408-7B2FC87CF822}|WPF-SERVER\\WPF-SERVER.csproj|solutionrelative:wpf-server\\network\\tcpserver.cs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{48C712F1-E257-F5DE-0408-7B2FC87CF822}|WPF-SERVER\\WPF-SERVER.csproj|c:\\users\\vuatr\\desktop\\prn222\\projectprn222\\wpf-server\\network\\clienthandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{48C712F1-E257-F5DE-0408-7B2FC87CF822}|WPF-SERVER\\WPF-SERVER.csproj|d:\\nguyen_dang_nguyen\\term7_fall2025\\prn222\\prn222_projectfinal\\prn222_g3\\wpf-server\\network\\clienthandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{48C712F1-E257-F5DE-0408-7B2FC87CF822}|WPF-SERVER\\WPF-SERVER.csproj|solutionrelative:wpf-server\\network\\clienthandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|c:\\users\\vuatr\\desktop\\prn222\\projectprn222\\mvc-client\\services\\tcpclientservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|solutionrelative:mvc-client\\services\\tcpclientservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|c:\\users\\vuatr\\desktop\\prn222\\projectprn222\\mvc-client\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|solutionrelative:mvc-client\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|c:\\users\\vuatr\\desktop\\prn222\\projectprn222\\mvc-client\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|solutionrelative:mvc-client\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{48C712F1-E257-F5DE-0408-7B2FC87CF822}|WPF-SERVER\\WPF-SERVER.csproj|c:\\users\\vuatr\\desktop\\prn222\\projectprn222\\wpf-server\\wpf-server.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
-      "RelativeMoniker": "D:0:0:{48C712F1-E257-F5DE-0408-7B2FC87CF822}|WPF-SERVER\\WPF-SERVER.csproj|solutionrelative:wpf-server\\wpf-server.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|c:\\users\\vuatr\\desktop\\prn222\\projectprn222\\mvc-client\\models\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|solutionrelative:mvc-client\\models\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|c:\\users\\vuatr\\desktop\\prn222\\projectprn222\\mvc-client\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|solutionrelative:mvc-client\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|c:\\users\\vuatr\\desktop\\prn222\\projectprn222\\mvc-client\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|solutionrelative:mvc-client\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{48C712F1-E257-F5DE-0408-7B2FC87CF822}|WPF-SERVER\\WPF-SERVER.csproj|c:\\users\\vuatr\\desktop\\prn222\\projectprn222\\wpf-server\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{48C712F1-E257-F5DE-0408-7B2FC87CF822}|WPF-SERVER\\WPF-SERVER.csproj|solutionrelative:wpf-server\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{48C712F1-E257-F5DE-0408-7B2FC87CF822}|WPF-SERVER\\WPF-SERVER.csproj|c:\\users\\vuatr\\desktop\\prn222\\projectprn222\\wpf-server\\models\\useraccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{48C712F1-E257-F5DE-0408-7B2FC87CF822}|WPF-SERVER\\WPF-SERVER.csproj|solutionrelative:wpf-server\\models\\useraccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{48C712F1-E257-F5DE-0408-7B2FC87CF822}|WPF-SERVER\\WPF-SERVER.csproj|c:\\users\\vuatr\\desktop\\prn222\\projectprn222\\wpf-server\\models\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{48C712F1-E257-F5DE-0408-7B2FC87CF822}|WPF-SERVER\\WPF-SERVER.csproj|solutionrelative:wpf-server\\models\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|c:\\users\\vuatr\\desktop\\prn222\\projectprn222\\mvc-client\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|solutionrelative:mvc-client\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|c:\\users\\vuatr\\desktop\\prn222\\projectprn222\\mvc-client\\views\\home\\view.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|solutionrelative:mvc-client\\views\\home\\view.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|c:\\users\\vuatr\\desktop\\prn222\\projectprn222\\mvc-client\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|solutionrelative:mvc-client\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     }
   ],
   "DocumentGroupContainers": [
@@ -233,709 +70,240 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 7,
+          "SelectedChildIndex": 9,
           "Children": [
             {
               "$type": "Bookmark",
-              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\nguyen_dang_nguyen\\Term7_FALL2025\\PRN222\\PRN222_ProjectFinal\\prn222_g3\\MVC-Client\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "MVC-Client\\Views\\Home\\Index.cshtml",
+              "ToolTip": "D:\\nguyen_dang_nguyen\\Term7_FALL2025\\PRN222\\PRN222_ProjectFinal\\prn222_g3\\MVC-Client\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "MVC-Client\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-24T14:30:21.214Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 3,
-              "Title": "_ViewStart.cshtml",
-              "DocumentMoniker": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\MVC-Client\\Views\\_ViewStart.cshtml",
-              "RelativeDocumentMoniker": "MVC-Client\\Views\\_ViewStart.cshtml",
-              "ToolTip": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\MVC-Client\\Views\\_ViewStart.cshtml",
-              "RelativeToolTip": "MVC-Client\\Views\\_ViewStart.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-10-21T06:55:11.67Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "_ViewImports.cshtml",
-              "DocumentMoniker": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\MVC-Client\\Views\\_ViewImports.cshtml",
-              "RelativeDocumentMoniker": "MVC-Client\\Views\\_ViewImports.cshtml",
-              "ToolTip": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\MVC-Client\\Views\\_ViewImports.cshtml",
-              "RelativeToolTip": "MVC-Client\\Views\\_ViewImports.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-10-21T06:55:10.621Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "BookService_HoangSon.cs",
-              "DocumentMoniker": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\WPF-SERVER\\Services\\BookService_HoangSon.cs",
-              "RelativeDocumentMoniker": "WPF-SERVER\\Services\\BookService_HoangSon.cs",
-              "ToolTip": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\WPF-SERVER\\Services\\BookService_HoangSon.cs",
-              "RelativeToolTip": "WPF-SERVER\\Services\\BookService_HoangSon.cs",
-              "ViewState": "AgIAADwAAAAAAAAAAAAhwD0AAAAqAAAAAAAAAA==",
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\nguyen_dang_nguyen\\Term7_FALL2025\\PRN222\\PRN222_ProjectFinal\\prn222_g3\\MVC-Client\\Program.cs",
+              "RelativeDocumentMoniker": "MVC-Client\\Program.cs",
+              "ToolTip": "D:\\nguyen_dang_nguyen\\Term7_FALL2025\\PRN222\\PRN222_ProjectFinal\\prn222_g3\\MVC-Client\\Program.cs",
+              "RelativeToolTip": "MVC-Client\\Program.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAAADYAAAA2AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-17T06:51:50.825Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "HomeListBook_hoangSon.cshtml",
-              "DocumentMoniker": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\MVC-Client\\Views\\Books\\HomeListBook_hoangSon.cshtml",
-              "RelativeDocumentMoniker": "MVC-Client\\Views\\Books\\HomeListBook_hoangSon.cshtml",
-              "ToolTip": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\MVC-Client\\Views\\Books\\HomeListBook_hoangSon.cshtml",
-              "RelativeToolTip": "MVC-Client\\Views\\Books\\HomeListBook_hoangSon.cshtml",
-              "ViewState": "AgIAAAkAAAAAAAAAAAAAAB8AAAAeAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-10-16T10:29:05.004Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "Index.cshtml",
-              "DocumentMoniker": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\MVC-Client\\Views\\Books\\Index.cshtml",
-              "RelativeDocumentMoniker": "MVC-Client\\Views\\Books\\Index.cshtml",
-              "ToolTip": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\MVC-Client\\Views\\Books\\Index.cshtml",
-              "RelativeToolTip": "MVC-Client\\Views\\Books\\Index.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAPAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-10-15T17:47:53.669Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "Detail_hoangSon.cshtml",
-              "DocumentMoniker": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\MVC-Client\\Views\\Books\\Detail_hoangSon.cshtml",
-              "RelativeDocumentMoniker": "MVC-Client\\Views\\Books\\Detail_hoangSon.cshtml",
-              "ToolTip": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\MVC-Client\\Views\\Books\\Detail_hoangSon.cshtml",
-              "RelativeToolTip": "MVC-Client\\Views\\Books\\Detail_hoangSon.cshtml",
-              "ViewState": "AgIAAAkAAAAAAAAAAAAAABYAAABGAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-10-15T18:50:42.525Z",
+              "WhenOpened": "2025-10-24T14:30:08.566Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "Cart_hoangSon.cshtml",
-              "DocumentMoniker": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\MVC-Client\\Views\\Books\\Cart_hoangSon.cshtml",
-              "RelativeDocumentMoniker": "MVC-Client\\Views\\Books\\Cart_hoangSon.cshtml",
-              "ToolTip": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\MVC-Client\\Views\\Books\\Cart_hoangSon.cshtml",
-              "RelativeToolTip": "MVC-Client\\Views\\Books\\Cart_hoangSon.cshtml",
-              "ViewState": "AgIAACgAAAAAAAAAAAAuwEcAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-10-19T07:40:05.825Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "Index.cshtml",
-              "DocumentMoniker": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\MVC-Client\\Views\\Home\\Index.cshtml",
-              "RelativeDocumentMoniker": "MVC-Client\\Views\\Home\\Index.cshtml",
-              "ToolTip": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\MVC-Client\\Views\\Home\\Index.cshtml",
-              "RelativeToolTip": "MVC-Client\\Views\\Home\\Index.cshtml",
-              "ViewState": "AgIAABUAAAAAAAAAAAAAACoAAAB4AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-10-14T18:35:19.802Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "menu_hoangSon.cshtml",
-              "DocumentMoniker": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\MVC-Client\\Views\\Books\\menu_hoangSon.cshtml",
-              "RelativeDocumentMoniker": "MVC-Client\\Views\\Books\\menu_hoangSon.cshtml",
-              "ToolTip": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\MVC-Client\\Views\\Books\\menu_hoangSon.cshtml",
-              "RelativeToolTip": "MVC-Client\\Views\\Books\\menu_hoangSon.cshtml",
-              "ViewState": "AgIAAEEAAAAAAAAAAAAkwGYAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-10-16T10:38:07.229Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 10,
-              "Title": "LibraryContext.cs",
-              "DocumentMoniker": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\WPF-SERVER\\Data\\LibraryContext.cs",
-              "RelativeDocumentMoniker": "WPF-SERVER\\Data\\LibraryContext.cs",
-              "ToolTip": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\WPF-SERVER\\Data\\LibraryContext.cs",
-              "RelativeToolTip": "WPF-SERVER\\Data\\LibraryContext.cs",
-              "ViewState": "AgIAAMAAAAAAAAAAAAAiwLMAAAAwAAAAAAAAAA==",
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "D:\\nguyen_dang_nguyen\\Term7_FALL2025\\PRN222\\PRN222_ProjectFinal\\prn222_g3\\MVC-Client\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "MVC-Client\\Controllers\\HomeController.cs",
+              "ToolTip": "D:\\nguyen_dang_nguyen\\Term7_FALL2025\\PRN222\\PRN222_ProjectFinal\\prn222_g3\\MVC-Client\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "MVC-Client\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAADwvzYAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-15T06:42:56.078Z",
+              "WhenOpened": "2025-10-24T14:14:49.395Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 4,
               "Title": "BooksController.cs",
-              "DocumentMoniker": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\MVC-Client\\Controllers\\BooksController.cs",
+              "DocumentMoniker": "D:\\nguyen_dang_nguyen\\Term7_FALL2025\\PRN222\\PRN222_ProjectFinal\\prn222_g3\\MVC-Client\\Controllers\\BooksController.cs",
               "RelativeDocumentMoniker": "MVC-Client\\Controllers\\BooksController.cs",
-              "ToolTip": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\MVC-Client\\Controllers\\BooksController.cs",
+              "ToolTip": "D:\\nguyen_dang_nguyen\\Term7_FALL2025\\PRN222\\PRN222_ProjectFinal\\prn222_g3\\MVC-Client\\Controllers\\BooksController.cs",
               "RelativeToolTip": "MVC-Client\\Controllers\\BooksController.cs",
-              "ViewState": "AgIAAFgAAAAAAAAAAAAkwGQAAAAiAAAAAAAAAA==",
+              "ViewState": "AgIAABEAAAAAAAAAAAAwwCUAAAAxAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-14T19:17:47.935Z",
+              "WhenOpened": "2025-10-24T14:07:04.445Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UsersController.cs",
+              "DocumentMoniker": "D:\\nguyen_dang_nguyen\\Term7_FALL2025\\PRN222\\PRN222_ProjectFinal\\prn222_g3\\MVC-Client\\Controllers\\UsersController.cs",
+              "RelativeDocumentMoniker": "MVC-Client\\Controllers\\UsersController.cs",
+              "ToolTip": "D:\\nguyen_dang_nguyen\\Term7_FALL2025\\PRN222\\PRN222_ProjectFinal\\prn222_g3\\MVC-Client\\Controllers\\UsersController.cs",
+              "RelativeToolTip": "MVC-Client\\Controllers\\UsersController.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAADwvzgAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T14:06:46.481Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ServiceManager.cs",
+              "DocumentMoniker": "D:\\nguyen_dang_nguyen\\Term7_FALL2025\\PRN222\\PRN222_ProjectFinal\\prn222_g3\\WPF-SERVER\\Services\\ServiceManager.cs",
+              "RelativeDocumentMoniker": "WPF-SERVER\\Services\\ServiceManager.cs",
+              "ToolTip": "D:\\nguyen_dang_nguyen\\Term7_FALL2025\\PRN222\\PRN222_ProjectFinal\\prn222_g3\\WPF-SERVER\\Services\\ServiceManager.cs",
+              "RelativeToolTip": "WPF-SERVER\\Services\\ServiceManager.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAA7wCAAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T14:04:03.495Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 11,
-              "Title": "20251021063623_Update_Data_6.cs",
-              "DocumentMoniker": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\WPF-SERVER\\Migrations\\20251021063623_Update_Data_6.cs",
-              "RelativeDocumentMoniker": "WPF-SERVER\\Migrations\\20251021063623_Update_Data_6.cs",
-              "ToolTip": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\WPF-SERVER\\Migrations\\20251021063623_Update_Data_6.cs",
-              "RelativeToolTip": "WPF-SERVER\\Migrations\\20251021063623_Update_Data_6.cs",
+              "Title": "IAuthService.cs",
+              "DocumentMoniker": "D:\\nguyen_dang_nguyen\\Term7_FALL2025\\PRN222\\PRN222_ProjectFinal\\prn222_g3\\WPF-SERVER\\Services\\Interfaces\\IAuthService.cs",
+              "RelativeDocumentMoniker": "WPF-SERVER\\Services\\Interfaces\\IAuthService.cs",
+              "ToolTip": "D:\\nguyen_dang_nguyen\\Term7_FALL2025\\PRN222\\PRN222_ProjectFinal\\prn222_g3\\WPF-SERVER\\Services\\Interfaces\\IAuthService.cs",
+              "RelativeToolTip": "WPF-SERVER\\Services\\Interfaces\\IAuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T14:02:16.616Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "IBookService_HoangSon.cs",
+              "DocumentMoniker": "D:\\nguyen_dang_nguyen\\Term7_FALL2025\\PRN222\\PRN222_ProjectFinal\\prn222_g3\\WPF-SERVER\\Services\\Interfaces\\IBookService_HoangSon.cs",
+              "RelativeDocumentMoniker": "WPF-SERVER\\Services\\Interfaces\\IBookService_HoangSon.cs",
+              "ToolTip": "D:\\nguyen_dang_nguyen\\Term7_FALL2025\\PRN222\\PRN222_ProjectFinal\\prn222_g3\\WPF-SERVER\\Services\\Interfaces\\IBookService_HoangSon.cs",
+              "RelativeToolTip": "WPF-SERVER\\Services\\Interfaces\\IBookService_HoangSon.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-21T06:36:24.086Z",
+              "WhenOpened": "2025-10-24T14:00:13.803Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "BookService_HoangSon.cs",
+              "DocumentMoniker": "D:\\nguyen_dang_nguyen\\Term7_FALL2025\\PRN222\\PRN222_ProjectFinal\\prn222_g3\\WPF-SERVER\\Services\\Implementations\\BookService_HoangSon.cs",
+              "RelativeDocumentMoniker": "WPF-SERVER\\Services\\Implementations\\BookService_HoangSon.cs",
+              "ToolTip": "D:\\nguyen_dang_nguyen\\Term7_FALL2025\\PRN222\\PRN222_ProjectFinal\\prn222_g3\\WPF-SERVER\\Services\\Implementations\\BookService_HoangSon.cs",
+              "RelativeToolTip": "WPF-SERVER\\Services\\Implementations\\BookService_HoangSon.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAAAJ4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T13:56:48.827Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "D:\\nguyen_dang_nguyen\\Term7_FALL2025\\PRN222\\PRN222_ProjectFinal\\prn222_g3\\WPF-SERVER\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "WPF-SERVER\\MainWindow.xaml.cs",
+              "ToolTip": "D:\\nguyen_dang_nguyen\\Term7_FALL2025\\PRN222\\PRN222_ProjectFinal\\prn222_g3\\WPF-SERVER\\MainWindow.xaml.cs",
+              "RelativeToolTip": "WPF-SERVER\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAqwBcAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T13:55:27.734Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "D:\\nguyen_dang_nguyen\\Term7_FALL2025\\PRN222\\PRN222_ProjectFinal\\prn222_g3\\WPF-SERVER\\Services\\Implementations\\AuthService.cs",
+              "RelativeDocumentMoniker": "WPF-SERVER\\Services\\Implementations\\AuthService.cs",
+              "ToolTip": "D:\\nguyen_dang_nguyen\\Term7_FALL2025\\PRN222\\PRN222_ProjectFinal\\prn222_g3\\WPF-SERVER\\Services\\Implementations\\AuthService.cs",
+              "RelativeToolTip": "WPF-SERVER\\Services\\Implementations\\AuthService.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAQwA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T13:55:25.386Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\nguyen_dang_nguyen\\Term7_FALL2025\\PRN222\\PRN222_ProjectFinal\\prn222_g3\\MVC-Client\\Views\\Books\\Index.cshtml",
+              "RelativeDocumentMoniker": "MVC-Client\\Views\\Books\\Index.cshtml",
+              "ToolTip": "D:\\nguyen_dang_nguyen\\Term7_FALL2025\\PRN222\\PRN222_ProjectFinal\\prn222_g3\\MVC-Client\\Views\\Books\\Index.cshtml",
+              "RelativeToolTip": "MVC-Client\\Views\\Books\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-24T14:10:01.913Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 12,
-              "Title": "20251021063457_Update_Data_5.cs",
-              "DocumentMoniker": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\WPF-SERVER\\Migrations\\20251021063457_Update_Data_5.cs",
-              "RelativeDocumentMoniker": "WPF-SERVER\\Migrations\\20251021063457_Update_Data_5.cs",
-              "ToolTip": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\WPF-SERVER\\Migrations\\20251021063457_Update_Data_5.cs",
-              "RelativeToolTip": "WPF-SERVER\\Migrations\\20251021063457_Update_Data_5.cs",
-              "ViewState": "AgIAABMAAAAAAAAAAAAQwBYAAAAcAAAAAAAAAA==",
+              "Title": "TcpProtocol.cs",
+              "DocumentMoniker": "D:\\nguyen_dang_nguyen\\Term7_FALL2025\\PRN222\\PRN222_ProjectFinal\\prn222_g3\\WPF-SERVER\\Network\\TcpProtocol.cs",
+              "RelativeDocumentMoniker": "WPF-SERVER\\Network\\TcpProtocol.cs",
+              "ToolTip": "D:\\nguyen_dang_nguyen\\Term7_FALL2025\\PRN222\\PRN222_ProjectFinal\\prn222_g3\\WPF-SERVER\\Network\\TcpProtocol.cs",
+              "RelativeToolTip": "WPF-SERVER\\Network\\TcpProtocol.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-21T06:34:57.617Z",
+              "WhenOpened": "2025-10-24T13:55:23.239Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 13,
-              "Title": "20251021063257_Update_Data_4.cs",
-              "DocumentMoniker": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\WPF-SERVER\\Migrations\\20251021063257_Update_Data_4.cs",
-              "RelativeDocumentMoniker": "WPF-SERVER\\Migrations\\20251021063257_Update_Data_4.cs",
-              "ToolTip": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\WPF-SERVER\\Migrations\\20251021063257_Update_Data_4.cs",
-              "RelativeToolTip": "WPF-SERVER\\Migrations\\20251021063257_Update_Data_4.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAFAAAAAAAAAA==",
+              "Title": "TcpServer.cs.cs",
+              "DocumentMoniker": "D:\\nguyen_dang_nguyen\\Term7_FALL2025\\PRN222\\PRN222_ProjectFinal\\prn222_g3\\WPF-SERVER\\Network\\TcpServer.cs.cs",
+              "RelativeDocumentMoniker": "WPF-SERVER\\Network\\TcpServer.cs.cs",
+              "ToolTip": "D:\\nguyen_dang_nguyen\\Term7_FALL2025\\PRN222\\PRN222_ProjectFinal\\prn222_g3\\WPF-SERVER\\Network\\TcpServer.cs.cs",
+              "RelativeToolTip": "WPF-SERVER\\Network\\TcpServer.cs.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAAAACkAAAAxAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-21T06:32:57.669Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 17,
-              "Title": "20251021062932_Update_Data_2.cs",
-              "DocumentMoniker": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\WPF-SERVER\\Migrations\\20251021062932_Update_Data_2.cs",
-              "RelativeDocumentMoniker": "WPF-SERVER\\Migrations\\20251021062932_Update_Data_2.cs",
-              "ToolTip": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\WPF-SERVER\\Migrations\\20251021062932_Update_Data_2.cs",
-              "RelativeToolTip": "WPF-SERVER\\Migrations\\20251021062932_Update_Data_2.cs",
-              "ViewState": "AgIAAHkAAAAAAAAAAAAQwCEAAAAoAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-21T06:29:32.343Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 18,
-              "Title": "20251021062508_Update_Data.cs",
-              "DocumentMoniker": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\WPF-SERVER\\Migrations\\20251021062508_Update_Data.cs",
-              "RelativeDocumentMoniker": "WPF-SERVER\\Migrations\\20251021062508_Update_Data.cs",
-              "ToolTip": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\WPF-SERVER\\Migrations\\20251021062508_Update_Data.cs",
-              "RelativeToolTip": "WPF-SERVER\\Migrations\\20251021062508_Update_Data.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-21T06:25:08.483Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 19,
-              "Title": "20251021062200_Update_Data.cs",
-              "DocumentMoniker": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\WPF-SERVER\\Migrations\\20251021062200_Update_Data.cs",
-              "RelativeDocumentMoniker": "WPF-SERVER\\Migrations\\20251021062200_Update_Data.cs",
-              "ToolTip": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\WPF-SERVER\\Migrations\\20251021062200_Update_Data.cs",
-              "RelativeToolTip": "WPF-SERVER\\Migrations\\20251021062200_Update_Data.cs",
-              "ViewState": "AgIAAEMAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-21T06:22:00.861Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 20,
-              "Title": "20251021062041_Update_Data.cs",
-              "DocumentMoniker": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\WPF-SERVER\\Migrations\\20251021062041_Update_Data.cs",
-              "RelativeDocumentMoniker": "WPF-SERVER\\Migrations\\20251021062041_Update_Data.cs",
-              "ToolTip": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\WPF-SERVER\\Migrations\\20251021062041_Update_Data.cs",
-              "RelativeToolTip": "WPF-SERVER\\Migrations\\20251021062041_Update_Data.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-21T06:20:41.744Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 16,
-              "Title": "CartItem.cs",
-              "DocumentMoniker": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\WPF-SERVER\\Models\\CartItem.cs",
-              "RelativeDocumentMoniker": "WPF-SERVER\\Models\\CartItem.cs",
-              "ToolTip": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\WPF-SERVER\\Models\\CartItem.cs",
-              "RelativeToolTip": "WPF-SERVER\\Models\\CartItem.cs",
-              "ViewState": "AgIAAAUAAAAAAAAAAAAxwAIAAAAYAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-20T17:14:26.799Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 15,
-              "Title": "Category.cs",
-              "DocumentMoniker": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\WPF-SERVER\\Models\\Category.cs",
-              "RelativeDocumentMoniker": "WPF-SERVER\\Models\\Category.cs",
-              "ToolTip": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\WPF-SERVER\\Models\\Category.cs",
-              "RelativeToolTip": "WPF-SERVER\\Models\\Category.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-15T18:25:01.206Z",
+              "WhenOpened": "2025-10-24T13:54:09.564Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 14,
-              "Title": "LibraryContextFactory.cs",
-              "DocumentMoniker": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\WPF-SERVER\\Data\\LibraryContextFactory.cs",
-              "RelativeDocumentMoniker": "WPF-SERVER\\Data\\LibraryContextFactory.cs",
-              "ToolTip": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\WPF-SERVER\\Data\\LibraryContextFactory.cs",
-              "RelativeToolTip": "WPF-SERVER\\Data\\LibraryContextFactory.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-15T06:59:04.299Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 23,
-              "Title": "20251021060805_Update_Book_copies.cs",
-              "DocumentMoniker": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\WPF-SERVER\\Migrations\\20251021060805_Update_Book_copies.cs",
-              "RelativeDocumentMoniker": "WPF-SERVER\\Migrations\\20251021060805_Update_Book_copies.cs",
-              "ToolTip": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\WPF-SERVER\\Migrations\\20251021060805_Update_Book_copies.cs",
-              "RelativeToolTip": "WPF-SERVER\\Migrations\\20251021060805_Update_Book_copies.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-21T06:08:05.652Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 24,
-              "Title": "20251021060659_InitCreate.cs",
-              "DocumentMoniker": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\WPF-SERVER\\Migrations\\20251021060659_InitCreate.cs",
-              "RelativeDocumentMoniker": "WPF-SERVER\\Migrations\\20251021060659_InitCreate.cs",
-              "ToolTip": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\WPF-SERVER\\Migrations\\20251021060659_InitCreate.cs",
-              "RelativeToolTip": "WPF-SERVER\\Migrations\\20251021060659_InitCreate.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-21T06:07:00.147Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 25,
-              "Title": "20251021060540_InitCreate.cs",
-              "DocumentMoniker": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\WPF-SERVER\\Migrations\\20251021060540_InitCreate.cs",
-              "RelativeDocumentMoniker": "WPF-SERVER\\Migrations\\20251021060540_InitCreate.cs",
-              "ToolTip": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\WPF-SERVER\\Migrations\\20251021060540_InitCreate.cs",
-              "RelativeToolTip": "WPF-SERVER\\Migrations\\20251021060540_InitCreate.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-21T06:05:40.888Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 22,
-              "Title": "BookCopy.cs",
-              "DocumentMoniker": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\WPF-SERVER\\Models\\BookCopy.cs",
-              "RelativeDocumentMoniker": "WPF-SERVER\\Models\\BookCopy.cs",
-              "ToolTip": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\WPF-SERVER\\Models\\BookCopy.cs",
-              "RelativeToolTip": "WPF-SERVER\\Models\\BookCopy.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAYAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-20T16:36:18.383Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 21,
-              "Title": "Book.cs",
-              "DocumentMoniker": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\WPF-SERVER\\Models\\Book.cs",
-              "RelativeDocumentMoniker": "WPF-SERVER\\Models\\Book.cs",
-              "ToolTip": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\WPF-SERVER\\Models\\Book.cs",
-              "RelativeToolTip": "WPF-SERVER\\Models\\Book.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-14T19:08:32.834Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 29,
-              "Title": "BorrowCard.cs",
-              "DocumentMoniker": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\WPF-SERVER\\Models\\BorrowCard.cs",
-              "RelativeDocumentMoniker": "WPF-SERVER\\Models\\BorrowCard.cs",
-              "ToolTip": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\WPF-SERVER\\Models\\BorrowCard.cs",
-              "RelativeToolTip": "WPF-SERVER\\Models\\BorrowCard.cs",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAAABEAAAArAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-14T19:10:49.21Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 28,
-              "Title": "Card.cs",
-              "DocumentMoniker": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\WPF-SERVER\\Models\\Card.cs",
-              "RelativeDocumentMoniker": "WPF-SERVER\\Models\\Card.cs",
-              "ToolTip": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\WPF-SERVER\\Models\\Card.cs",
-              "RelativeToolTip": "WPF-SERVER\\Models\\Card.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-14T19:10:54.172Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 27,
-              "Title": "Cart.cs",
-              "DocumentMoniker": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\WPF-SERVER\\Models\\Cart.cs",
-              "RelativeDocumentMoniker": "WPF-SERVER\\Models\\Cart.cs",
-              "ToolTip": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\WPF-SERVER\\Models\\Cart.cs",
-              "RelativeToolTip": "WPF-SERVER\\Models\\Cart.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAhAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-15T06:30:23.637Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 26,
-              "Title": "MainWindow.xaml.cs",
-              "DocumentMoniker": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\WPF-SERVER\\MainWindow.xaml.cs",
-              "RelativeDocumentMoniker": "WPF-SERVER\\MainWindow.xaml.cs",
-              "ToolTip": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\WPF-SERVER\\MainWindow.xaml.cs",
-              "RelativeToolTip": "WPF-SERVER\\MainWindow.xaml.cs",
-              "ViewState": "AgIAAAgAAAAAAAAAAAAxwCgAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-14T19:07:00.651Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 30,
-              "Title": "20251020165933_Update_BookCopyAndBorrowCard.cs",
-              "DocumentMoniker": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\WPF-SERVER\\Migrations\\20251020165933_Update_BookCopyAndBorrowCard.cs",
-              "RelativeDocumentMoniker": "WPF-SERVER\\Migrations\\20251020165933_Update_BookCopyAndBorrowCard.cs",
-              "ToolTip": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\WPF-SERVER\\Migrations\\20251020165933_Update_BookCopyAndBorrowCard.cs",
-              "RelativeToolTip": "WPF-SERVER\\Migrations\\20251020165933_Update_BookCopyAndBorrowCard.cs",
-              "ViewState": "AgIAADEAAAAAAAAAAAAQwE4AAAA2AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-20T16:59:34.076Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 31,
-              "Title": "20251020165550_Update_BookCopyAndBorrowCard.cs",
-              "DocumentMoniker": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\WPF-SERVER\\Migrations\\20251020165550_Update_BookCopyAndBorrowCard.cs",
-              "RelativeDocumentMoniker": "WPF-SERVER\\Migrations\\20251020165550_Update_BookCopyAndBorrowCard.cs",
-              "ToolTip": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\WPF-SERVER\\Migrations\\20251020165550_Update_BookCopyAndBorrowCard.cs",
-              "RelativeToolTip": "WPF-SERVER\\Migrations\\20251020165550_Update_BookCopyAndBorrowCard.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-20T16:55:50.474Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 32,
-              "Title": "20251020165442_Update_BookCopyAndBorrowCard.cs",
-              "DocumentMoniker": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\WPF-SERVER\\Migrations\\20251020165442_Update_BookCopyAndBorrowCard.cs",
-              "RelativeDocumentMoniker": "WPF-SERVER\\Migrations\\20251020165442_Update_BookCopyAndBorrowCard.cs",
-              "ToolTip": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\WPF-SERVER\\Migrations\\20251020165442_Update_BookCopyAndBorrowCard.cs",
-              "RelativeToolTip": "WPF-SERVER\\Migrations\\20251020165442_Update_BookCopyAndBorrowCard.cs",
-              "ViewState": "AgIAACoAAAAAAAAAAAAAAEIAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-20T16:54:42.737Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 33,
-              "Title": "20251020165307_Update_BookCopyAndBorrowCard.cs",
-              "DocumentMoniker": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\WPF-SERVER\\Migrations\\20251020165307_Update_BookCopyAndBorrowCard.cs",
-              "RelativeDocumentMoniker": "WPF-SERVER\\Migrations\\20251020165307_Update_BookCopyAndBorrowCard.cs",
-              "ToolTip": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\WPF-SERVER\\Migrations\\20251020165307_Update_BookCopyAndBorrowCard.cs",
-              "RelativeToolTip": "WPF-SERVER\\Migrations\\20251020165307_Update_BookCopyAndBorrowCard.cs",
-              "ViewState": "AgIAACoAAAAAAAAAAAAAAEMAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-20T16:53:07.538Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 34,
-              "Title": "20251020165109_Update_BookCopyAndBorrowCard.cs",
-              "DocumentMoniker": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\WPF-SERVER\\Migrations\\20251020165109_Update_BookCopyAndBorrowCard.cs",
-              "RelativeDocumentMoniker": "WPF-SERVER\\Migrations\\20251020165109_Update_BookCopyAndBorrowCard.cs",
-              "ToolTip": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\WPF-SERVER\\Migrations\\20251020165109_Update_BookCopyAndBorrowCard.cs",
-              "RelativeToolTip": "WPF-SERVER\\Migrations\\20251020165109_Update_BookCopyAndBorrowCard.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-20T16:51:09.576Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 35,
-              "Title": "20251020164435_Update_BookCopyAndBorrowCard.cs",
-              "DocumentMoniker": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\WPF-SERVER\\Migrations\\20251020164435_Update_BookCopyAndBorrowCard.cs",
-              "RelativeDocumentMoniker": "WPF-SERVER\\Migrations\\20251020164435_Update_BookCopyAndBorrowCard.cs",
-              "ToolTip": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\WPF-SERVER\\Migrations\\20251020164435_Update_BookCopyAndBorrowCard.cs",
-              "RelativeToolTip": "WPF-SERVER\\Migrations\\20251020164435_Update_BookCopyAndBorrowCard.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-20T16:44:35.749Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 36,
-              "Title": "HomeController.cs",
-              "DocumentMoniker": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\MVC-Client\\Controllers\\HomeController.cs",
-              "RelativeDocumentMoniker": "MVC-Client\\Controllers\\HomeController.cs",
-              "ToolTip": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\MVC-Client\\Controllers\\HomeController.cs",
-              "RelativeToolTip": "MVC-Client\\Controllers\\HomeController.cs",
-              "ViewState": "AgIAABMAAAAAAAAAAAAAwDcAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-14T19:17:43.457Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 37,
-              "Title": "BorrowCartItem.cs",
-              "DocumentMoniker": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\MVC-Client\\Models\\BorrowCartItem.cs",
-              "RelativeDocumentMoniker": "MVC-Client\\Models\\BorrowCartItem.cs",
-              "ToolTip": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\MVC-Client\\Models\\BorrowCartItem.cs",
-              "RelativeToolTip": "MVC-Client\\Models\\BorrowCartItem.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-19T07:41:46.105Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 38,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\MVC-Client\\Program.cs",
-              "RelativeDocumentMoniker": "MVC-Client\\Program.cs",
-              "ToolTip": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\MVC-Client\\Program.cs",
-              "RelativeToolTip": "MVC-Client\\Program.cs",
-              "ViewState": "AgIAAAkAAAAAAAAAAAAuwCAAAAAjAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-14T18:48:51.677Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 39,
-              "Title": "_headerandfooter.cshtml",
-              "DocumentMoniker": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\MVC-Client\\Views\\Shared\\_headerandfooter.cshtml",
-              "RelativeDocumentMoniker": "MVC-Client\\Views\\Shared\\_headerandfooter.cshtml",
-              "ToolTip": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\MVC-Client\\Views\\Shared\\_headerandfooter.cshtml",
-              "RelativeToolTip": "MVC-Client\\Views\\Shared\\_headerandfooter.cshtml",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAkwBkAAAAtAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-10-14T18:45:12.856Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 40,
-              "Title": "Microsoft.Common.CurrentVersion.targets",
-              "DocumentMoniker": "C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
-              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
-              "ToolTip": "C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
-              "RelativeToolTip": "..\\..\\..\\..\\..\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
-              "ViewState": "AgIAAPgUAAAAAAAAAAAswAMVAABSAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003801|",
-              "WhenOpened": "2025-10-15T18:32:55.105Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 41,
-              "Title": "TcpServer.cs.cs",
-              "DocumentMoniker": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\WPF-SERVER\\Network\\TcpServer.cs.cs",
-              "RelativeDocumentMoniker": "WPF-SERVER\\Network\\TcpServer.cs.cs",
-              "ToolTip": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\WPF-SERVER\\Network\\TcpServer.cs.cs",
-              "RelativeToolTip": "WPF-SERVER\\Network\\TcpServer.cs.cs",
-              "ViewState": "AgIAABAAAAAAAAAAAAAgwDMAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-17T06:53:37.445Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 42,
               "Title": "ClientHandler.cs",
-              "DocumentMoniker": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\WPF-SERVER\\Network\\ClientHandler.cs",
+              "DocumentMoniker": "D:\\nguyen_dang_nguyen\\Term7_FALL2025\\PRN222\\PRN222_ProjectFinal\\prn222_g3\\WPF-SERVER\\Network\\ClientHandler.cs",
               "RelativeDocumentMoniker": "WPF-SERVER\\Network\\ClientHandler.cs",
-              "ToolTip": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\WPF-SERVER\\Network\\ClientHandler.cs",
+              "ToolTip": "D:\\nguyen_dang_nguyen\\Term7_FALL2025\\PRN222\\PRN222_ProjectFinal\\prn222_g3\\WPF-SERVER\\Network\\ClientHandler.cs",
               "RelativeToolTip": "WPF-SERVER\\Network\\ClientHandler.cs",
-              "ViewState": "AgIAAAwAAAAAAAAAAAAgwC8AAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAwwCIAAAANAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-17T07:00:58.051Z"
-            },
+              "WhenOpened": "2025-10-24T13:23:17.082Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
             {
-              "$type": "Document",
-              "DocumentIndex": 43,
-              "Title": "TcpClientService.cs",
-              "DocumentMoniker": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\MVC-Client\\Services\\TcpClientService.cs",
-              "RelativeDocumentMoniker": "MVC-Client\\Services\\TcpClientService.cs",
-              "ToolTip": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\MVC-Client\\Services\\TcpClientService.cs",
-              "RelativeToolTip": "MVC-Client\\Services\\TcpClientService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAACUAAABBAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-14T18:35:06.757Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 44,
-              "Title": "appsettings.Development.json",
-              "DocumentMoniker": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\MVC-Client\\appsettings.Development.json",
-              "RelativeDocumentMoniker": "MVC-Client\\appsettings.Development.json",
-              "ToolTip": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\MVC-Client\\appsettings.Development.json",
-              "RelativeToolTip": "MVC-Client\\appsettings.Development.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2025-10-17T06:56:59.704Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 45,
-              "Title": "_Layout.cshtml",
-              "DocumentMoniker": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\MVC-Client\\Views\\Shared\\_Layout.cshtml",
-              "RelativeDocumentMoniker": "MVC-Client\\Views\\Shared\\_Layout.cshtml",
-              "ToolTip": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\MVC-Client\\Views\\Shared\\_Layout.cshtml",
-              "RelativeToolTip": "MVC-Client\\Views\\Shared\\_Layout.cshtml",
-              "ViewState": "AgIAABUAAAAAAAAAAAAAAC0AAAAnAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-10-14T18:35:30.428Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 48,
-              "Title": "Privacy.cshtml",
-              "DocumentMoniker": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\MVC-Client\\Views\\Home\\Privacy.cshtml",
-              "RelativeDocumentMoniker": "MVC-Client\\Views\\Home\\Privacy.cshtml",
-              "ToolTip": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\MVC-Client\\Views\\Home\\Privacy.cshtml",
-              "RelativeToolTip": "MVC-Client\\Views\\Home\\Privacy.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-10-14T18:35:44.871Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 47,
-              "Title": "Book.cs",
-              "DocumentMoniker": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\MVC-Client\\Models\\Book.cs",
-              "RelativeDocumentMoniker": "MVC-Client\\Models\\Book.cs",
-              "ToolTip": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\MVC-Client\\Models\\Book.cs",
-              "RelativeToolTip": "MVC-Client\\Models\\Book.cs",
-              "ViewState": "AgIAAAEAAAAAAAAAAAAkwA4AAAAzAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-14T19:08:21.102Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 46,
-              "Title": "WPF-SERVER.csproj",
-              "DocumentMoniker": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\WPF-SERVER\\WPF-SERVER.csproj",
-              "RelativeDocumentMoniker": "WPF-SERVER\\WPF-SERVER.csproj",
-              "ToolTip": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\WPF-SERVER\\WPF-SERVER.csproj",
-              "RelativeToolTip": "WPF-SERVER\\WPF-SERVER.csproj",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2025-10-15T18:24:33.49Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 49,
-              "Title": "ErrorViewModel.cs",
-              "DocumentMoniker": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\MVC-Client\\Models\\ErrorViewModel.cs",
-              "RelativeDocumentMoniker": "MVC-Client\\Models\\ErrorViewModel.cs",
-              "ToolTip": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\MVC-Client\\Models\\ErrorViewModel.cs",
-              "RelativeToolTip": "MVC-Client\\Models\\ErrorViewModel.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-15T18:42:19.463Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 51,
-              "Title": "UserAccount.cs",
-              "DocumentMoniker": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\WPF-SERVER\\Models\\UserAccount.cs",
-              "RelativeDocumentMoniker": "WPF-SERVER\\Models\\UserAccount.cs",
-              "ToolTip": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\WPF-SERVER\\Models\\UserAccount.cs",
-              "RelativeToolTip": "WPF-SERVER\\Models\\UserAccount.cs",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAYwBEAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-15T06:31:42.585Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 50,
-              "Title": "User.cs",
-              "DocumentMoniker": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\WPF-SERVER\\Models\\User.cs",
-              "RelativeDocumentMoniker": "WPF-SERVER\\Models\\User.cs",
-              "ToolTip": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\WPF-SERVER\\Models\\User.cs",
-              "RelativeToolTip": "WPF-SERVER\\Models\\User.cs",
-              "ViewState": "AgIAAAcAAAAAAAAAAAA5wAwAAAASAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-15T06:30:39.297Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 52,
-              "Title": "Role.cs",
-              "DocumentMoniker": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\WPF-SERVER\\Models\\Role.cs",
-              "RelativeDocumentMoniker": "WPF-SERVER\\Models\\Role.cs",
-              "ToolTip": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\WPF-SERVER\\Models\\Role.cs",
-              "RelativeToolTip": "WPF-SERVER\\Models\\Role.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-15T06:34:43.018Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 54,
-              "Title": "View.cshtml",
-              "DocumentMoniker": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\MVC-Client\\Views\\Home\\View.cshtml",
-              "RelativeDocumentMoniker": "MVC-Client\\Views\\Home\\View.cshtml",
-              "ToolTip": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\MVC-Client\\Views\\Home\\View.cshtml",
-              "RelativeToolTip": "MVC-Client\\Views\\Home\\View.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-10-14T18:35:44.162Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 53,
-              "Title": "appsettings.json",
-              "DocumentMoniker": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\MVC-Client\\appsettings.json",
-              "RelativeDocumentMoniker": "MVC-Client\\appsettings.json",
-              "ToolTip": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\MVC-Client\\appsettings.json",
-              "RelativeToolTip": "MVC-Client\\appsettings.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2025-10-14T19:43:53.055Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 55,
-              "Title": "Error.cshtml",
-              "DocumentMoniker": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\MVC-Client\\Views\\Shared\\Error.cshtml",
-              "RelativeDocumentMoniker": "MVC-Client\\Views\\Shared\\Error.cshtml",
-              "ToolTip": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\MVC-Client\\Views\\Shared\\Error.cshtml",
-              "RelativeToolTip": "MVC-Client\\Views\\Shared\\Error.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-10-14T18:46:49.914Z"
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
             }
           ]
         }

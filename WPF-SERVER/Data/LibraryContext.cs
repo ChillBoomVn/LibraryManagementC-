@@ -15,7 +15,6 @@ namespace WPF_SERVER.Data
 
         public DbSet<Role> Roles { get; set; }
         public DbSet<User> Users { get; set; }
-        public DbSet<UserAccount> UserAccounts { get; set; }
         public DbSet<Card> Cards { get; set; }
         public DbSet<Category> Categories { get; set; }
         public DbSet<Book> Books { get; set; }
@@ -42,6 +41,11 @@ namespace WPF_SERVER.Data
             // ----- User -----
             modelBuilder.Entity<User>()
                 .HasKey(u => u.UserID);
+
+            modelBuilder.Entity<User>()
+                .Property(u => u.Password)
+                .IsRequired()
+                .HasMaxLength(100);
 
             // ----- Card -----
             modelBuilder.Entity<Card>()
@@ -110,22 +114,6 @@ namespace WPF_SERVER.Data
                 .HasForeignKey(ci => ci.BookID)
                 .OnDelete(DeleteBehavior.Cascade);
 
-            // ----- UserAccount -----
-            modelBuilder.Entity<UserAccount>()
-                .HasKey(ua => ua.Id);
-
-            modelBuilder.Entity<UserAccount>()
-                .HasOne(ua => ua.User)
-                .WithOne()
-                .HasForeignKey<UserAccount>(ua => ua.UserId)
-                .OnDelete(DeleteBehavior.Cascade);
-
-            modelBuilder.Entity<UserAccount>()
-                .HasOne(ua => ua.Role)
-                .WithMany()
-                .HasForeignKey(ua => ua.RoleID)
-                .OnDelete(DeleteBehavior.SetNull);
-
             // ----- Enum/Status -----
             modelBuilder.Entity<BorrowCard>()
                 .Property(bc => bc.Status)
@@ -158,8 +146,10 @@ namespace WPF_SERVER.Data
                     UserID = i,
                     FullName = $"User {i}",
                     Email = $"user{i}@fpt.edu.vn",
+                    Password = "123",
                     Phone = $"01234567{i:D2}",
                     Address = $"Address {i}",
+                    //RoleID = ((i - 1) % 5) + 1,
                     CreatedAt = new DateTime(2025, 1, i % 28 + 1)
                 });
             }

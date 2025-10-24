@@ -1,23 +1,23 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\WPF-SERVER\\WPF-SERVER.csproj": {}
+    "D:\\nguyen_dang_nguyen\\Term7_FALL2025\\PRN222\\PRN222_ProjectFinal\\prn222_g3\\WPF-SERVER\\WPF-SERVER.csproj": {}
   },
   "projects": {
-    "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\WPF-SERVER\\WPF-SERVER.csproj": {
+    "D:\\nguyen_dang_nguyen\\Term7_FALL2025\\PRN222\\PRN222_ProjectFinal\\prn222_g3\\WPF-SERVER\\WPF-SERVER.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\WPF-SERVER\\WPF-SERVER.csproj",
+        "projectUniqueName": "D:\\nguyen_dang_nguyen\\Term7_FALL2025\\PRN222\\PRN222_ProjectFinal\\prn222_g3\\WPF-SERVER\\WPF-SERVER.csproj",
         "projectName": "WPF-SERVER",
-        "projectPath": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\WPF-SERVER\\WPF-SERVER.csproj",
-        "packagesPath": "C:\\Users\\vuatr\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\vuatr\\Desktop\\PRN222\\ProjectPRN222\\WPF-SERVER\\obj\\",
+        "projectPath": "D:\\nguyen_dang_nguyen\\Term7_FALL2025\\PRN222\\PRN222_ProjectFinal\\prn222_g3\\WPF-SERVER\\WPF-SERVER.csproj",
+        "packagesPath": "C:\\Users\\admin\\.nuget\\packages\\",
+        "outputPath": "D:\\nguyen_dang_nguyen\\Term7_FALL2025\\PRN222\\PRN222_ProjectFinal\\prn222_g3\\WPF-SERVER\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\vuatr\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\admin\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -26,7 +26,6 @@
         ],
         "sources": {
           "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
-          "C:\\Program Files\\dotnet\\library-packs": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
@@ -91,7 +90,7 @@
               "privateAssets": "none"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.304/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.302/PortableRuntimeIdentifierGraph.json"
         }
       }
     }

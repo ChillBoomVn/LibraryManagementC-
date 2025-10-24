@@ -8,7 +8,7 @@ namespace WPF_SERVER
 {
     public partial class MainWindow : Window
     {
-        private readonly BookService_HoangSon _bookService;
+        private readonly ServiceManager _serviceManager;
         private readonly TcpServer _server;
 
         public MainWindow()
@@ -21,8 +21,8 @@ namespace WPF_SERVER
             var dbInitializer = new DatabaseInitializer(context);
             AddLog(dbInitializer.Initialize());
 
-            _bookService = new BookService_HoangSon(context);
-            _server = new TcpServer(2025, AddLog, _bookService.ProcessRequest);
+            _serviceManager = new ServiceManager(context);
+            _server = new TcpServer(2025, AddLog, _serviceManager.ProcessRequest);
             _server.Start();
 
             AddLog("🚀 Server started successfully.");

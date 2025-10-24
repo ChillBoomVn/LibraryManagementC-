@@ -18,13 +18,13 @@ namespace MVC_Client.Controllers
 
         public async Task<IActionResult> Index()
         {
-            string response = await _tcpClient.SendRequestAsync("GET_ALL_BOOKS");
+            string response = await _tcpClient.SendRequestAsync("BOOK|GET_ALL_BOOKS");
             if (response.StartsWith("ERROR"))
             {
                 ViewBag.Error = response;
                 return View(new List<Book>());
             }
-
+            Console.WriteLine($"[BOOK RESPONSE]: {response}");
             var books = JsonSerializer.Deserialize<List<Book>>(response, new JsonSerializerOptions
             {
                 PropertyNameCaseInsensitive = true
@@ -37,7 +37,7 @@ namespace MVC_Client.Controllers
         // action Detail
         public async Task<IActionResult> Detail_hoangSon(int id)
         {
-            string response = await _tcpClient.SendRequestAsync($"GET_BOOK:{id}");
+            string response = await _tcpClient.SendRequestAsync($"BOOK|GET_BOOK:{id}");
 
             if (response == "NOT_FOUND")
             {
@@ -63,7 +63,7 @@ namespace MVC_Client.Controllers
         public async Task<IActionResult> HomeListBook_hoangSon(int? categoryId)
         {
             // --- Lấy toàn bộ sách ---
-            string responseBooks = await _tcpClient.SendRequestAsync("GET_ALL_BOOKS");
+            string responseBooks = await _tcpClient.SendRequestAsync("BOOK|GET_ALL_BOOKS");
             if (responseBooks.StartsWith("ERROR"))
             {
                 ViewBag.Error = responseBooks;
@@ -77,7 +77,7 @@ namespace MVC_Client.Controllers
 
 
             // --- Lấy danh sách thể loại ---
-            string responseCategories = await _tcpClient.SendRequestAsync("GET_ALL_CATEGORIES");
+            string responseCategories = await _tcpClient.SendRequestAsync("BOOK|GET_ALL_CATEGORIES");
             if (!responseCategories.StartsWith("ERROR"))
             {
                 var categories = JsonSerializer.Deserialize<List<Category>>(responseCategories, new JsonSerializerOptions
@@ -129,7 +129,7 @@ namespace MVC_Client.Controllers
         [HttpPost]
         public async Task<IActionResult> AddToCart(int id)
         {
-            string response = await _tcpClient.SendRequestAsync($"GET_BOOK:{id}");
+            string response = await _tcpClient.SendRequestAsync($"BOOK|GET_BOOK:{id}");
             if (response == "NOT_FOUND" || response.StartsWith("ERROR"))
             {
                 return RedirectToAction("HomeListBook_hoangSon");
@@ -207,6 +207,5 @@ namespace MVC_Client.Controllers
             TempData["Message"] = "Đã gửi yêu cầu mượn sách thành công!";
             return RedirectToAction("HomeListBook_hoangSon");
         }
-
     }
 }

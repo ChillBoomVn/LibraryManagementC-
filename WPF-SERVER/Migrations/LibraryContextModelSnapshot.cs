@@ -1178,6 +1178,11 @@ namespace WPF_SERVER.Migrations
                         .IsRequired()
                         .HasColumnType("nvarchar(max)");
 
+                    b.Property<string>("Password")
+                        .IsRequired()
+                        .HasMaxLength(100)
+                        .HasColumnType("nvarchar(100)");
+
                     b.Property<string>("Phone")
                         .HasColumnType("nvarchar(max)");
 
@@ -1198,6 +1203,7 @@ namespace WPF_SERVER.Migrations
                             CreatedAt = new DateTime(2025, 1, 2, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Email = "user1@fpt.edu.vn",
                             FullName = "User 1",
+                            Password = "123",
                             Phone = "0123456701"
                         },
                         new
@@ -1207,6 +1213,7 @@ namespace WPF_SERVER.Migrations
                             CreatedAt = new DateTime(2025, 1, 3, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Email = "user2@fpt.edu.vn",
                             FullName = "User 2",
+                            Password = "123",
                             Phone = "0123456702"
                         },
                         new
@@ -1216,6 +1223,7 @@ namespace WPF_SERVER.Migrations
                             CreatedAt = new DateTime(2025, 1, 4, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Email = "user3@fpt.edu.vn",
                             FullName = "User 3",
+                            Password = "123",
                             Phone = "0123456703"
                         },
                         new
@@ -1225,6 +1233,7 @@ namespace WPF_SERVER.Migrations
                             CreatedAt = new DateTime(2025, 1, 5, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Email = "user4@fpt.edu.vn",
                             FullName = "User 4",
+                            Password = "123",
                             Phone = "0123456704"
                         },
                         new
@@ -1234,6 +1243,7 @@ namespace WPF_SERVER.Migrations
                             CreatedAt = new DateTime(2025, 1, 6, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Email = "user5@fpt.edu.vn",
                             FullName = "User 5",
+                            Password = "123",
                             Phone = "0123456705"
                         },
                         new
@@ -1243,6 +1253,7 @@ namespace WPF_SERVER.Migrations
                             CreatedAt = new DateTime(2025, 1, 7, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Email = "user6@fpt.edu.vn",
                             FullName = "User 6",
+                            Password = "123",
                             Phone = "0123456706"
                         },
                         new
@@ -1252,6 +1263,7 @@ namespace WPF_SERVER.Migrations
                             CreatedAt = new DateTime(2025, 1, 8, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Email = "user7@fpt.edu.vn",
                             FullName = "User 7",
+                            Password = "123",
                             Phone = "0123456707"
                         },
                         new
@@ -1261,6 +1273,7 @@ namespace WPF_SERVER.Migrations
                             CreatedAt = new DateTime(2025, 1, 9, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Email = "user8@fpt.edu.vn",
                             FullName = "User 8",
+                            Password = "123",
                             Phone = "0123456708"
                         },
                         new
@@ -1270,6 +1283,7 @@ namespace WPF_SERVER.Migrations
                             CreatedAt = new DateTime(2025, 1, 10, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Email = "user9@fpt.edu.vn",
                             FullName = "User 9",
+                            Password = "123",
                             Phone = "0123456709"
                         },
                         new
@@ -1279,6 +1293,7 @@ namespace WPF_SERVER.Migrations
                             CreatedAt = new DateTime(2025, 1, 11, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Email = "user10@fpt.edu.vn",
                             FullName = "User 10",
+                            Password = "123",
                             Phone = "0123456710"
                         },
                         new
@@ -1288,6 +1303,7 @@ namespace WPF_SERVER.Migrations
                             CreatedAt = new DateTime(2025, 1, 12, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Email = "user11@fpt.edu.vn",
                             FullName = "User 11",
+                            Password = "123",
                             Phone = "0123456711"
                         },
                         new
@@ -1297,6 +1313,7 @@ namespace WPF_SERVER.Migrations
                             CreatedAt = new DateTime(2025, 1, 13, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Email = "user12@fpt.edu.vn",
                             FullName = "User 12",
+                            Password = "123",
                             Phone = "0123456712"
                         },
                         new
@@ -1306,6 +1323,7 @@ namespace WPF_SERVER.Migrations
                             CreatedAt = new DateTime(2025, 1, 14, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Email = "user13@fpt.edu.vn",
                             FullName = "User 13",
+                            Password = "123",
                             Phone = "0123456713"
                         },
                         new
@@ -1315,6 +1333,7 @@ namespace WPF_SERVER.Migrations
                             CreatedAt = new DateTime(2025, 1, 15, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Email = "user14@fpt.edu.vn",
                             FullName = "User 14",
+                            Password = "123",
                             Phone = "0123456714"
                         },
                         new
@@ -1324,6 +1343,7 @@ namespace WPF_SERVER.Migrations
                             CreatedAt = new DateTime(2025, 1, 16, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Email = "user15@fpt.edu.vn",
                             FullName = "User 15",
+                            Password = "123",
                             Phone = "0123456715"
                         },
                         new
@@ -1333,6 +1353,7 @@ namespace WPF_SERVER.Migrations
                             CreatedAt = new DateTime(2025, 1, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Email = "user16@fpt.edu.vn",
                             FullName = "User 16",
+                            Password = "123",
                             Phone = "0123456716"
                         },
                         new
@@ -1342,6 +1363,7 @@ namespace WPF_SERVER.Migrations
                             CreatedAt = new DateTime(2025, 1, 18, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Email = "user17@fpt.edu.vn",
                             FullName = "User 17",
+                            Password = "123",
                             Phone = "0123456717"
                         },
                         new
@@ -1351,6 +1373,7 @@ namespace WPF_SERVER.Migrations
                             CreatedAt = new DateTime(2025, 1, 19, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Email = "user18@fpt.edu.vn",
                             FullName = "User 18",
+                            Password = "123",
                             Phone = "0123456718"
                         },
                         new
@@ -1360,6 +1383,7 @@ namespace WPF_SERVER.Migrations
                             CreatedAt = new DateTime(2025, 1, 20, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Email = "user19@fpt.edu.vn",
                             FullName = "User 19",
+                            Password = "123",
                             Phone = "0123456719"
                         },
                         new
@@ -1369,40 +1393,9 @@ namespace WPF_SERVER.Migrations
                             CreatedAt = new DateTime(2025, 1, 21, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Email = "user20@fpt.edu.vn",
                             FullName = "User 20",
+                            Password = "123",
                             Phone = "0123456720"
                         });
-                });
-
-            modelBuilder.Entity("WPF_SERVER.Models.UserAccount", b =>
-                {
-                    b.Property<int>("Id")
-                        .ValueGeneratedOnAdd()
-                        .HasColumnType("int");
-
-                    SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("Id"));
-
-                    b.Property<string>("Password")
-                        .IsRequired()
-                        .HasColumnType("nvarchar(max)");
-
-                    b.Property<int?>("RoleID")
-                        .HasColumnType("int");
-
-                    b.Property<int>("UserId")
-                        .HasColumnType("int");
-
-                    b.Property<string>("UserName")
-                        .IsRequired()
-                        .HasColumnType("nvarchar(max)");
-
-                    b.HasKey("Id");
-
-                    b.HasIndex("RoleID");
-
-                    b.HasIndex("UserId")
-                        .IsUnique();
-
-                    b.ToTable("UserAccounts");
                 });
 
             modelBuilder.Entity("WPF_SERVER.Models.Book", b =>
@@ -1492,27 +1485,11 @@ namespace WPF_SERVER.Migrations
 
             modelBuilder.Entity("WPF_SERVER.Models.User", b =>
                 {
-                    b.HasOne("WPF_SERVER.Models.Role", null)
+                    b.HasOne("WPF_SERVER.Models.Role", "Role")
                         .WithMany("Users")
                         .HasForeignKey("RoleID");
-                });
-
-            modelBuilder.Entity("WPF_SERVER.Models.UserAccount", b =>
-                {
-                    b.HasOne("WPF_SERVER.Models.Role", "Role")
-                        .WithMany()
-                        .HasForeignKey("RoleID")
-                        .OnDelete(DeleteBehavior.SetNull);
-
-                    b.HasOne("WPF_SERVER.Models.User", "User")
-                        .WithOne()
-                        .HasForeignKey("WPF_SERVER.Models.UserAccount", "UserId")
-                        .OnDelete(DeleteBehavior.Cascade)
-                        .IsRequired();
 
                     b.Navigation("Role");
-
-                    b.Navigation("User");
                 });
 
             modelBuilder.Entity("WPF_SERVER.Models.Book", b =>

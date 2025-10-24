@@ -17,26 +17,25 @@ namespace MVC_Client.Services
                 using (TcpClient client = new TcpClient())
                 {
                     await client.ConnectAsync(_serverIp, _port);
-                    NetworkStream stream = client.GetStream();
-
-                    // Gửi dữ liệu
-                    byte[] data = Encoding.UTF8.GetBytes(request);
-                    await stream.WriteAsync(data, 0, data.Length);
-
-                    // Nhận dữ liệu trả về (đọc nhiều lần)
-                    byte[] buffer = new byte[4096];
-                    StringBuilder responseBuilder = new StringBuilder();
-                    int bytesRead;
-
-                    do
+                    using (NetworkStream stream = client.GetStream())
                     {
-                        bytesRead = await stream.ReadAsync(buffer, 0, buffer.Length);
-                        responseBuilder.Append(Encoding.UTF8.GetString(buffer, 0, bytesRead));
-                    }
-                    while (stream.DataAvailable); // tiếp tục đọc cho đến khi hết dữ liệu
+                        // --- Gửi dữ liệu ---
+                        byte[] data = Encoding.UTF8.GetBytes(request);
+                        await stream.WriteAsync(data, 0, data.Length);
+                        await stream.FlushAsync();
 
-                    string response = responseBuilder.ToString();
-                    return response;
+                        // --- Nhận dữ liệu ---
+                        byte[] buffer = new byte[4096];
+                        StringBuilder responseBuilder = new StringBuilder();
+                        int bytesRead;
+
+                        while ((bytesRead = await stream.ReadAsync(buffer, 0, buffer.Length)) > 0)
+                        {
+                            responseBuilder.Append(Encoding.UTF8.GetString(buffer, 0, bytesRead));
+                        }
+
+                        return responseBuilder.ToString();
+                    }
                 }
             }
             catch (Exception ex)

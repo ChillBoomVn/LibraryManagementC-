@@ -19,7 +19,7 @@ namespace MVC_Client.Controllers
         public async Task<IActionResult> Index()
         {
             // Lấy danh sách sách
-            string bookResponse = await _tcpClientService.SendRequestAsync("GET_ALL_BOOKS");
+            string bookResponse = await _tcpClientService.SendRequestAsync("BOOK|GET_ALL_BOOKS");
             List<Book> books = new();
 
             if (!bookResponse.StartsWith("ERROR"))
@@ -35,7 +35,7 @@ namespace MVC_Client.Controllers
             }
 
             // ✅ Lấy thêm danh sách category
-            string categoryResponse = await _tcpClientService.SendRequestAsync("GET_ALL_CATEGORIES");
+            string categoryResponse = await _tcpClientService.SendRequestAsync("BOOK|GET_ALL_CATEGORIES");
             List<Category> categories = new();
 
             if (!categoryResponse.StartsWith("ERROR"))
