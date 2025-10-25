@@ -1,0 +1,159 @@
+﻿@{
+    ViewData["Title"] = "Báo cáo doanh thu thư viện";
+    Layout = "~/Views/Accountant/_AccountantLayout.cshtml";
+}
+<div class="container-fluid px-4 py-4 bg-light rounded-3 shadow-sm">
+    <div class="d-flex justify-content-between align-items-center mb-4">
+        <h2 class="fw-bold text-primary mb-0">
+            📊 Báo cáo doanh thu thư viện
+        </h2>
+        <div>
+            <button class="btn btn-success me-2">
+                ⬇️ Xuất Excel
+            </button>
+            <button class="btn btn-danger">
+                🧾 Xuất PDF
+            </button>
+        </div>
+    </div>
+
+    <!-- Bộ lọc thời gian -->
+    <div class="card border-0 shadow-sm mb-4">
+        <div class="card-body">
+            <form method="get" class="row g-3 align-items-end">
+                <div class="col-md-4">
+                    <label class="form-label fw-semibold">Từ ngày</label>
+                    <input type="date" class="form-control" />
+                </div>
+                <div class="col-md-4">
+                    <label class="form-label fw-semibold">Đến ngày</label>
+                    <input type="date" class="form-control" />
+                </div>
+                <div class="col-md-4">
+                    <button type="submit" class="btn btn-primary w-100">
+                        🔍 Lọc báo cáo
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Thống kê nhanh -->
+    <div class="row mb-4 text-center">
+        <div class="col-md-4">
+            <div class="p-4 bg-white shadow-sm rounded-3">
+                <h6 class="text-muted">Tổng phí mượn sách</h6>
+                <h3 class="text-success fw-bold">₫35,000</h3>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="p-4 bg-white shadow-sm rounded-3">
+                <h6 class="text-muted">Tổng tiền phạt</h6>
+                <h3 class="text-danger fw-bold">₫18,000</h3>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="p-4 bg-white shadow-sm rounded-3">
+                <h6 class="text-muted">Tổng doanh thu</h6>
+                <h3 class="text-primary fw-bold">₫53,000</h3>
+            </div>
+        </div>
+    </div>
+
+    <!-- Biểu đồ -->
+    <div class="row">
+        <div class="col-lg-7 mb-4">
+            <div class="card border-0 shadow-sm">
+                <div class="card-header bg-primary text-white fw-semibold">
+                    💰 Doanh thu theo tháng
+                </div>
+                <div class="card-body">
+                    <canvas id="monthlyRevenueChart"></canvas>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-lg-5 mb-4">
+            <div class="card border-0 shadow-sm">
+                <div class="card-header bg-info text-white fw-semibold">
+                    📈 Tỷ lệ doanh thu theo loại
+                </div>
+                <div class="card-body">
+                    <canvas id="revenueTypeChart"></canvas>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <script>
+        // ====== Dữ liệu demo ======
+        const months = ['Tháng 7', 'Tháng 8', 'Tháng 9', 'Tháng 10'];
+        const borrowFees = [10000, 12000, 8000, 5000];
+        const fineFees = [4000, 6000, 3000, 5000];
+
+        // ====== Biểu đồ cột: Doanh thu theo tháng ======
+        new Chart(document.getElementById('monthlyRevenueChart'), {
+            type: 'bar',
+            data: {
+                labels: months,
+                datasets: [
+                    {
+                        label: 'Phí mượn sách (VNĐ)',
+                        data: borrowFees,
+                        backgroundColor: '#27AE60'
+                    },
+                    {
+                        label: 'Tiền phạt (VNĐ)',
+                        data: fineFees,
+                        backgroundColor: '#E74C3C'
+                    }
+                ]
+            },
+            options: {
+                responsive: true,
+                plugins: {
+                    title: {
+                        display: true,
+                        text: 'Doanh thu theo tháng'
+                    },
+                    legend: {
+                        position: 'bottom'
+                    }
+                },
+                scales: {
+                    y: {
+                        beginAtZero: true
+                    }
+                }
+            }
+        });
+
+        // ====== Biểu đồ tròn: Tỷ lệ doanh thu theo loại ======
+        const totalBorrow = borrowFees.reduce((a, b) => a + b, 0);
+        const totalFine = fineFees.reduce((a, b) => a + b, 0);
+
+        new Chart(document.getElementById('revenueTypeChart'), {
+            type: 'doughnut',
+            data: {
+                labels: ['Phí mượn sách', 'Tiền phạt'],
+                datasets: [{
+                    data: [totalBorrow, totalFine],
+                    backgroundColor: ['#2ECC71', '#E74C3C']
+                }]
+            },
+            options: {
+                plugins: {
+                    legend: { position: 'bottom' },
+                    title: {
+                        display: true,
+                        text: 'Tỷ lệ doanh thu theo loại phí'
+                    }
+                }
+            }
+        });
+    </script>
+    }

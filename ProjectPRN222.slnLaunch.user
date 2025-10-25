@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "MVC-Client\\MVC-Client.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "WPF-SERVER\\WPF-SERVER.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

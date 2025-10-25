@@ -1,0 +1,672 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Acer Nitro Tiger\\Desktop\\FALL25\\PRN_GR3\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|c:\\users\\acer nitro tiger\\desktop\\fall25\\prn_gr3\\mvc-client\\views\\accountant\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|solutionrelative:mvc-client\\views\\accountant\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|c:\\users\\acer nitro tiger\\desktop\\fall25\\prn_gr3\\mvc-client\\views\\accountant\\fees.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|solutionrelative:mvc-client\\views\\accountant\\fees.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|c:\\users\\acer nitro tiger\\desktop\\fall25\\prn_gr3\\mvc-client\\controllers\\accountantcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|solutionrelative:mvc-client\\controllers\\accountantcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{48C712F1-E257-F5DE-0408-7B2FC87CF822}|WPF-SERVER\\WPF-SERVER.csproj|c:\\users\\acer nitro tiger\\desktop\\fall25\\prn_gr3\\wpf-server\\services\\servicemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{48C712F1-E257-F5DE-0408-7B2FC87CF822}|WPF-SERVER\\WPF-SERVER.csproj|solutionrelative:wpf-server\\services\\servicemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{48C712F1-E257-F5DE-0408-7B2FC87CF822}|WPF-SERVER\\WPF-SERVER.csproj|c:\\users\\acer nitro tiger\\desktop\\fall25\\prn_gr3\\wpf-server\\services\\interfaces\\ibookservice_hoangson.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{48C712F1-E257-F5DE-0408-7B2FC87CF822}|WPF-SERVER\\WPF-SERVER.csproj|solutionrelative:wpf-server\\services\\interfaces\\ibookservice_hoangson.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{48C712F1-E257-F5DE-0408-7B2FC87CF822}|WPF-SERVER\\WPF-SERVER.csproj|c:\\users\\acer nitro tiger\\desktop\\fall25\\prn_gr3\\wpf-server\\services\\implementations\\accountantservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{48C712F1-E257-F5DE-0408-7B2FC87CF822}|WPF-SERVER\\WPF-SERVER.csproj|solutionrelative:wpf-server\\services\\implementations\\accountantservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|c:\\users\\acer nitro tiger\\desktop\\fall25\\prn_gr3\\mvc-client\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|solutionrelative:mvc-client\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|c:\\users\\acer nitro tiger\\desktop\\fall25\\prn_gr3\\mvc-client\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|solutionrelative:mvc-client\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|c:\\users\\acer nitro tiger\\desktop\\fall25\\prn_gr3\\mvc-client\\models\\cartitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|solutionrelative:mvc-client\\models\\cartitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|c:\\users\\acer nitro tiger\\desktop\\fall25\\prn_gr3\\mvc-client\\models\\cart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|solutionrelative:mvc-client\\models\\cart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|c:\\users\\acer nitro tiger\\desktop\\fall25\\prn_gr3\\mvc-client\\models\\card.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|solutionrelative:mvc-client\\models\\card.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|c:\\users\\acer nitro tiger\\desktop\\fall25\\prn_gr3\\mvc-client\\models\\borrowcartitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|solutionrelative:mvc-client\\models\\borrowcartitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|c:\\users\\acer nitro tiger\\desktop\\fall25\\prn_gr3\\mvc-client\\models\\borrowcard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|solutionrelative:mvc-client\\models\\borrowcard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|c:\\users\\acer nitro tiger\\desktop\\fall25\\prn_gr3\\mvc-client\\models\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|solutionrelative:mvc-client\\models\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|c:\\users\\acer nitro tiger\\desktop\\fall25\\prn_gr3\\mvc-client\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|solutionrelative:mvc-client\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{48C712F1-E257-F5DE-0408-7B2FC87CF822}|WPF-SERVER\\WPF-SERVER.csproj|c:\\users\\acer nitro tiger\\desktop\\fall25\\prn_gr3\\wpf-server\\services\\implementations\\bookservice_hoangson.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{48C712F1-E257-F5DE-0408-7B2FC87CF822}|WPF-SERVER\\WPF-SERVER.csproj|solutionrelative:wpf-server\\services\\implementations\\bookservice_hoangson.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{48C712F1-E257-F5DE-0408-7B2FC87CF822}|WPF-SERVER\\WPF-SERVER.csproj|c:\\users\\acer nitro tiger\\desktop\\fall25\\prn_gr3\\wpf-server\\services\\implementations\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{48C712F1-E257-F5DE-0408-7B2FC87CF822}|WPF-SERVER\\WPF-SERVER.csproj|solutionrelative:wpf-server\\services\\implementations\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|c:\\users\\acer nitro tiger\\desktop\\fall25\\prn_gr3\\mvc-client\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|solutionrelative:mvc-client\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|c:\\users\\acer nitro tiger\\desktop\\fall25\\prn_gr3\\mvc-client\\views\\accountant\\_accountantlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|solutionrelative:mvc-client\\views\\accountant\\_accountantlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|c:\\users\\acer nitro tiger\\desktop\\fall25\\prn_gr3\\mvc-client\\views\\accountant\\payments.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|solutionrelative:mvc-client\\views\\accountant\\payments.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|c:\\users\\acer nitro tiger\\desktop\\fall25\\prn_gr3\\mvc-client\\views\\accountant\\penalties.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|solutionrelative:mvc-client\\views\\accountant\\penalties.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|c:\\users\\acer nitro tiger\\desktop\\fall25\\prn_gr3\\mvc-client\\views\\accountant\\reports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|solutionrelative:mvc-client\\views\\accountant\\reports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|c:\\users\\acer nitro tiger\\desktop\\fall25\\prn_gr3\\mvc-client\\views\\users\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|solutionrelative:mvc-client\\views\\users\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{48C712F1-E257-F5DE-0408-7B2FC87CF822}|WPF-SERVER\\WPF-SERVER.csproj|c:\\users\\acer nitro tiger\\desktop\\fall25\\prn_gr3\\wpf-server\\data\\databaseinitializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{48C712F1-E257-F5DE-0408-7B2FC87CF822}|WPF-SERVER\\WPF-SERVER.csproj|solutionrelative:wpf-server\\data\\databaseinitializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{48C712F1-E257-F5DE-0408-7B2FC87CF822}|WPF-SERVER\\WPF-SERVER.csproj|c:\\users\\acer nitro tiger\\desktop\\fall25\\prn_gr3\\wpf-server\\data\\librarycontextfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{48C712F1-E257-F5DE-0408-7B2FC87CF822}|WPF-SERVER\\WPF-SERVER.csproj|solutionrelative:wpf-server\\data\\librarycontextfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{48C712F1-E257-F5DE-0408-7B2FC87CF822}|WPF-SERVER\\WPF-SERVER.csproj|c:\\users\\acer nitro tiger\\desktop\\fall25\\prn_gr3\\wpf-server\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{48C712F1-E257-F5DE-0408-7B2FC87CF822}|WPF-SERVER\\WPF-SERVER.csproj|solutionrelative:wpf-server\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{48C712F1-E257-F5DE-0408-7B2FC87CF822}|WPF-SERVER\\WPF-SERVER.csproj|c:\\users\\acer nitro tiger\\desktop\\fall25\\prn_gr3\\wpf-server\\models\\borrowcard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{48C712F1-E257-F5DE-0408-7B2FC87CF822}|WPF-SERVER\\WPF-SERVER.csproj|solutionrelative:wpf-server\\models\\borrowcard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{48C712F1-E257-F5DE-0408-7B2FC87CF822}|WPF-SERVER\\WPF-SERVER.csproj|c:\\users\\acer nitro tiger\\desktop\\fall25\\prn_gr3\\wpf-server\\data\\librarycontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{48C712F1-E257-F5DE-0408-7B2FC87CF822}|WPF-SERVER\\WPF-SERVER.csproj|solutionrelative:wpf-server\\data\\librarycontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{48C712F1-E257-F5DE-0408-7B2FC87CF822}|WPF-SERVER\\WPF-SERVER.csproj|c:\\users\\acer nitro tiger\\desktop\\fall25\\prn_gr3\\wpf-server\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{48C712F1-E257-F5DE-0408-7B2FC87CF822}|WPF-SERVER\\WPF-SERVER.csproj|solutionrelative:wpf-server\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{48C712F1-E257-F5DE-0408-7B2FC87CF822}|WPF-SERVER\\WPF-SERVER.csproj|c:\\users\\acer nitro tiger\\desktop\\fall25\\prn_gr3\\wpf-server\\models\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{48C712F1-E257-F5DE-0408-7B2FC87CF822}|WPF-SERVER\\WPF-SERVER.csproj|solutionrelative:wpf-server\\models\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{48C712F1-E257-F5DE-0408-7B2FC87CF822}|WPF-SERVER\\WPF-SERVER.csproj|c:\\users\\acer nitro tiger\\desktop\\fall25\\prn_gr3\\wpf-server\\services\\interfaces\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{48C712F1-E257-F5DE-0408-7B2FC87CF822}|WPF-SERVER\\WPF-SERVER.csproj|solutionrelative:wpf-server\\services\\interfaces\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|c:\\users\\acer nitro tiger\\desktop\\fall25\\prn_gr3\\mvc-client\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|solutionrelative:mvc-client\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|c:\\users\\acer nitro tiger\\desktop\\fall25\\prn_gr3\\mvc-client\\controllers\\bookscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|solutionrelative:mvc-client\\controllers\\bookscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{48C712F1-E257-F5DE-0408-7B2FC87CF822}|WPF-SERVER\\WPF-SERVER.csproj|c:\\users\\acer nitro tiger\\desktop\\fall25\\prn_gr3\\wpf-server\\network\\tcpprotocol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{48C712F1-E257-F5DE-0408-7B2FC87CF822}|WPF-SERVER\\WPF-SERVER.csproj|solutionrelative:wpf-server\\network\\tcpprotocol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{48C712F1-E257-F5DE-0408-7B2FC87CF822}|WPF-SERVER\\WPF-SERVER.csproj|c:\\users\\acer nitro tiger\\desktop\\fall25\\prn_gr3\\wpf-server\\network\\tcpserver.cs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{48C712F1-E257-F5DE-0408-7B2FC87CF822}|WPF-SERVER\\WPF-SERVER.csproj|solutionrelative:wpf-server\\network\\tcpserver.cs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{48C712F1-E257-F5DE-0408-7B2FC87CF822}|WPF-SERVER\\WPF-SERVER.csproj|c:\\users\\acer nitro tiger\\desktop\\fall25\\prn_gr3\\wpf-server\\network\\clienthandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{48C712F1-E257-F5DE-0408-7B2FC87CF822}|WPF-SERVER\\WPF-SERVER.csproj|solutionrelative:wpf-server\\network\\clienthandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|c:\\users\\acer nitro tiger\\desktop\\fall25\\prn_gr3\\mvc-client\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|solutionrelative:mvc-client\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|c:\\users\\acer nitro tiger\\desktop\\fall25\\prn_gr3\\mvc-client\\views\\books\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|solutionrelative:mvc-client\\views\\books\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 18,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Book.cs",
+              "DocumentMoniker": "C:\\Users\\Acer Nitro Tiger\\Desktop\\FALL25\\PRN_GR3\\WPF-SERVER\\Models\\Book.cs",
+              "RelativeDocumentMoniker": "WPF-SERVER\\Models\\Book.cs",
+              "ToolTip": "C:\\Users\\Acer Nitro Tiger\\Desktop\\FALL25\\PRN_GR3\\WPF-SERVER\\Models\\Book.cs",
+              "RelativeToolTip": "WPF-SERVER\\Models\\Book.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T04:19:28.015Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Acer Nitro Tiger\\Desktop\\FALL25\\PRN_GR3\\MVC-Client\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "MVC-Client\\Models\\ErrorViewModel.cs",
+              "ToolTip": "C:\\Users\\Acer Nitro Tiger\\Desktop\\FALL25\\PRN_GR3\\MVC-Client\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "MVC-Client\\Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T04:50:13.096Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CartItem.cs",
+              "DocumentMoniker": "C:\\Users\\Acer Nitro Tiger\\Desktop\\FALL25\\PRN_GR3\\MVC-Client\\Models\\CartItem.cs",
+              "RelativeDocumentMoniker": "MVC-Client\\Models\\CartItem.cs",
+              "ToolTip": "C:\\Users\\Acer Nitro Tiger\\Desktop\\FALL25\\PRN_GR3\\MVC-Client\\Models\\CartItem.cs",
+              "RelativeToolTip": "MVC-Client\\Models\\CartItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T04:50:11.596Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\Acer Nitro Tiger\\Desktop\\FALL25\\PRN_GR3\\MVC-Client\\Models\\User.cs",
+              "RelativeDocumentMoniker": "MVC-Client\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\Acer Nitro Tiger\\Desktop\\FALL25\\PRN_GR3\\MVC-Client\\Models\\User.cs",
+              "RelativeToolTip": "MVC-Client\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T04:46:13.697Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Cart.cs",
+              "DocumentMoniker": "C:\\Users\\Acer Nitro Tiger\\Desktop\\FALL25\\PRN_GR3\\MVC-Client\\Models\\Cart.cs",
+              "RelativeDocumentMoniker": "MVC-Client\\Models\\Cart.cs",
+              "ToolTip": "C:\\Users\\Acer Nitro Tiger\\Desktop\\FALL25\\PRN_GR3\\MVC-Client\\Models\\Cart.cs",
+              "RelativeToolTip": "MVC-Client\\Models\\Cart.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T04:46:11.047Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Card.cs",
+              "DocumentMoniker": "C:\\Users\\Acer Nitro Tiger\\Desktop\\FALL25\\PRN_GR3\\MVC-Client\\Models\\Card.cs",
+              "RelativeDocumentMoniker": "MVC-Client\\Models\\Card.cs",
+              "ToolTip": "C:\\Users\\Acer Nitro Tiger\\Desktop\\FALL25\\PRN_GR3\\MVC-Client\\Models\\Card.cs",
+              "RelativeToolTip": "MVC-Client\\Models\\Card.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T04:45:08.229Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AccountantController.cs",
+              "DocumentMoniker": "C:\\Users\\Acer Nitro Tiger\\Desktop\\FALL25\\PRN_GR3\\MVC-Client\\Controllers\\AccountantController.cs",
+              "RelativeDocumentMoniker": "MVC-Client\\Controllers\\AccountantController.cs",
+              "ToolTip": "C:\\Users\\Acer Nitro Tiger\\Desktop\\FALL25\\PRN_GR3\\MVC-Client\\Controllers\\AccountantController.cs",
+              "RelativeToolTip": "MVC-Client\\Controllers\\AccountantController.cs",
+              "ViewState": "AgIAAGoAAAAAAAAAAAAQwLAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T04:33:05.631Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ServiceManager.cs",
+              "DocumentMoniker": "C:\\Users\\Acer Nitro Tiger\\Desktop\\FALL25\\PRN_GR3\\WPF-SERVER\\Services\\ServiceManager.cs",
+              "RelativeDocumentMoniker": "WPF-SERVER\\Services\\ServiceManager.cs",
+              "ToolTip": "C:\\Users\\Acer Nitro Tiger\\Desktop\\FALL25\\PRN_GR3\\WPF-SERVER\\Services\\ServiceManager.cs",
+              "RelativeToolTip": "WPF-SERVER\\Services\\ServiceManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwCAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T14:04:03.495Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AccountantService.cs",
+              "DocumentMoniker": "C:\\Users\\Acer Nitro Tiger\\Desktop\\FALL25\\PRN_GR3\\WPF-SERVER\\Services\\Implementations\\AccountantService.cs",
+              "RelativeDocumentMoniker": "WPF-SERVER\\Services\\Implementations\\AccountantService.cs",
+              "ToolTip": "C:\\Users\\Acer Nitro Tiger\\Desktop\\FALL25\\PRN_GR3\\WPF-SERVER\\Services\\Implementations\\AccountantService.cs",
+              "RelativeToolTip": "WPF-SERVER\\Services\\Implementations\\AccountantService.cs",
+              "ViewState": "AgIAAFEAAAAAAAAAAAApwAMAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T04:27:36.448Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IBookService_HoangSon.cs",
+              "DocumentMoniker": "C:\\Users\\Acer Nitro Tiger\\Desktop\\FALL25\\PRN_GR3\\WPF-SERVER\\Services\\Interfaces\\IBookService_HoangSon.cs",
+              "RelativeDocumentMoniker": "WPF-SERVER\\Services\\Interfaces\\IBookService_HoangSon.cs",
+              "ToolTip": "C:\\Users\\Acer Nitro Tiger\\Desktop\\FALL25\\PRN_GR3\\WPF-SERVER\\Services\\Interfaces\\IBookService_HoangSon.cs",
+              "RelativeToolTip": "WPF-SERVER\\Services\\Interfaces\\IBookService_HoangSon.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T14:00:13.803Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Fees.cshtml",
+              "DocumentMoniker": "C:\\Users\\Acer Nitro Tiger\\Desktop\\FALL25\\PRN_GR3\\MVC-Client\\Views\\Accountant\\Fees.cshtml",
+              "RelativeDocumentMoniker": "MVC-Client\\Views\\Accountant\\Fees.cshtml",
+              "ToolTip": "C:\\Users\\Acer Nitro Tiger\\Desktop\\FALL25\\PRN_GR3\\MVC-Client\\Views\\Accountant\\Fees.cshtml",
+              "RelativeToolTip": "MVC-Client\\Views\\Accountant\\Fees.cshtml",
+              "ViewState": "AgIAAGgAAAAAAAAAAIAwwA8AAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-25T04:36:06.131Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Acer Nitro Tiger\\Desktop\\FALL25\\PRN_GR3\\MVC-Client\\Views\\Accountant\\Index.cshtml",
+              "RelativeDocumentMoniker": "MVC-Client\\Views\\Accountant\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Acer Nitro Tiger\\Desktop\\FALL25\\PRN_GR3\\MVC-Client\\Views\\Accountant\\Index.cshtml",
+              "RelativeToolTip": "MVC-Client\\Views\\Accountant\\Index.cshtml",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAACoAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-25T04:36:23.202Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "BorrowCartItem.cs",
+              "DocumentMoniker": "C:\\Users\\Acer Nitro Tiger\\Desktop\\FALL25\\PRN_GR3\\MVC-Client\\Models\\BorrowCartItem.cs",
+              "RelativeDocumentMoniker": "MVC-Client\\Models\\BorrowCartItem.cs",
+              "ToolTip": "C:\\Users\\Acer Nitro Tiger\\Desktop\\FALL25\\PRN_GR3\\MVC-Client\\Models\\BorrowCartItem.cs",
+              "RelativeToolTip": "MVC-Client\\Models\\BorrowCartItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T04:47:30.84Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "BorrowCard.cs",
+              "DocumentMoniker": "C:\\Users\\Acer Nitro Tiger\\Desktop\\FALL25\\PRN_GR3\\MVC-Client\\Models\\BorrowCard.cs",
+              "RelativeDocumentMoniker": "MVC-Client\\Models\\BorrowCard.cs",
+              "ToolTip": "C:\\Users\\Acer Nitro Tiger\\Desktop\\FALL25\\PRN_GR3\\MVC-Client\\Models\\BorrowCard.cs",
+              "RelativeToolTip": "MVC-Client\\Models\\BorrowCard.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T04:44:27.01Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Book.cs",
+              "DocumentMoniker": "C:\\Users\\Acer Nitro Tiger\\Desktop\\FALL25\\PRN_GR3\\MVC-Client\\Models\\Book.cs",
+              "RelativeDocumentMoniker": "MVC-Client\\Models\\Book.cs",
+              "ToolTip": "C:\\Users\\Acer Nitro Tiger\\Desktop\\FALL25\\PRN_GR3\\MVC-Client\\Models\\Book.cs",
+              "RelativeToolTip": "MVC-Client\\Models\\Book.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T04:45:23.491Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "_AccountantLayout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Acer Nitro Tiger\\Desktop\\FALL25\\PRN_GR3\\MVC-Client\\Views\\Accountant\\_AccountantLayout.cshtml",
+              "RelativeDocumentMoniker": "MVC-Client\\Views\\Accountant\\_AccountantLayout.cshtml",
+              "ToolTip": "C:\\Users\\Acer Nitro Tiger\\Desktop\\FALL25\\PRN_GR3\\MVC-Client\\Views\\Accountant\\_AccountantLayout.cshtml",
+              "RelativeToolTip": "MVC-Client\\Views\\Accountant\\_AccountantLayout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-25T04:36:02.051Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Acer Nitro Tiger\\Desktop\\FALL25\\PRN_GR3\\MVC-Client\\Program.cs",
+              "RelativeDocumentMoniker": "MVC-Client\\Program.cs",
+              "ToolTip": "C:\\Users\\Acer Nitro Tiger\\Desktop\\FALL25\\PRN_GR3\\MVC-Client\\Program.cs",
+              "RelativeToolTip": "MVC-Client\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T14:30:08.566Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "BookService_HoangSon.cs",
+              "DocumentMoniker": "C:\\Users\\Acer Nitro Tiger\\Desktop\\FALL25\\PRN_GR3\\WPF-SERVER\\Services\\Implementations\\BookService_HoangSon.cs",
+              "RelativeDocumentMoniker": "WPF-SERVER\\Services\\Implementations\\BookService_HoangSon.cs",
+              "ToolTip": "C:\\Users\\Acer Nitro Tiger\\Desktop\\FALL25\\PRN_GR3\\WPF-SERVER\\Services\\Implementations\\BookService_HoangSon.cs",
+              "RelativeToolTip": "WPF-SERVER\\Services\\Implementations\\BookService_HoangSon.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T13:56:48.827Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "C:\\Users\\Acer Nitro Tiger\\Desktop\\FALL25\\PRN_GR3\\WPF-SERVER\\Services\\Implementations\\AuthService.cs",
+              "RelativeDocumentMoniker": "WPF-SERVER\\Services\\Implementations\\AuthService.cs",
+              "ToolTip": "C:\\Users\\Acer Nitro Tiger\\Desktop\\FALL25\\PRN_GR3\\WPF-SERVER\\Services\\Implementations\\AuthService.cs",
+              "RelativeToolTip": "WPF-SERVER\\Services\\Implementations\\AuthService.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAADkAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T13:55:25.386Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\Acer Nitro Tiger\\Desktop\\FALL25\\PRN_GR3\\MVC-Client\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "MVC-Client\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\Acer Nitro Tiger\\Desktop\\FALL25\\PRN_GR3\\MVC-Client\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "MVC-Client\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAADwvzYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T14:14:49.395Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Payments.cshtml",
+              "DocumentMoniker": "C:\\Users\\Acer Nitro Tiger\\Desktop\\FALL25\\PRN_GR3\\MVC-Client\\Views\\Accountant\\Payments.cshtml",
+              "RelativeDocumentMoniker": "MVC-Client\\Views\\Accountant\\Payments.cshtml",
+              "ToolTip": "C:\\Users\\Acer Nitro Tiger\\Desktop\\FALL25\\PRN_GR3\\MVC-Client\\Views\\Accountant\\Payments.cshtml",
+              "RelativeToolTip": "MVC-Client\\Views\\Accountant\\Payments.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-25T04:36:25.804Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Penalties.cshtml",
+              "DocumentMoniker": "C:\\Users\\Acer Nitro Tiger\\Desktop\\FALL25\\PRN_GR3\\MVC-Client\\Views\\Accountant\\Penalties.cshtml",
+              "RelativeDocumentMoniker": "MVC-Client\\Views\\Accountant\\Penalties.cshtml",
+              "ToolTip": "C:\\Users\\Acer Nitro Tiger\\Desktop\\FALL25\\PRN_GR3\\MVC-Client\\Views\\Accountant\\Penalties.cshtml",
+              "RelativeToolTip": "MVC-Client\\Views\\Accountant\\Penalties.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-25T04:36:28.093Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Reports.cshtml",
+              "DocumentMoniker": "C:\\Users\\Acer Nitro Tiger\\Desktop\\FALL25\\PRN_GR3\\MVC-Client\\Views\\Accountant\\Reports.cshtml",
+              "RelativeDocumentMoniker": "MVC-Client\\Views\\Accountant\\Reports.cshtml",
+              "ToolTip": "C:\\Users\\Acer Nitro Tiger\\Desktop\\FALL25\\PRN_GR3\\MVC-Client\\Views\\Accountant\\Reports.cshtml",
+              "RelativeToolTip": "MVC-Client\\Views\\Accountant\\Reports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-25T04:36:30.853Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\Acer Nitro Tiger\\Desktop\\FALL25\\PRN_GR3\\MVC-Client\\Views\\Users\\Login.cshtml",
+              "RelativeDocumentMoniker": "MVC-Client\\Views\\Users\\Login.cshtml",
+              "ToolTip": "C:\\Users\\Acer Nitro Tiger\\Desktop\\FALL25\\PRN_GR3\\MVC-Client\\Views\\Users\\Login.cshtml",
+              "RelativeToolTip": "MVC-Client\\Views\\Users\\Login.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-25T04:25:51.3Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "DatabaseInitializer.cs",
+              "DocumentMoniker": "C:\\Users\\Acer Nitro Tiger\\Desktop\\FALL25\\PRN_GR3\\WPF-SERVER\\Data\\DatabaseInitializer.cs",
+              "RelativeDocumentMoniker": "WPF-SERVER\\Data\\DatabaseInitializer.cs",
+              "ToolTip": "C:\\Users\\Acer Nitro Tiger\\Desktop\\FALL25\\PRN_GR3\\WPF-SERVER\\Data\\DatabaseInitializer.cs",
+              "RelativeToolTip": "WPF-SERVER\\Data\\DatabaseInitializer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T04:22:48.508Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "LibraryContextFactory.cs",
+              "DocumentMoniker": "C:\\Users\\Acer Nitro Tiger\\Desktop\\FALL25\\PRN_GR3\\WPF-SERVER\\Data\\LibraryContextFactory.cs",
+              "RelativeDocumentMoniker": "WPF-SERVER\\Data\\LibraryContextFactory.cs",
+              "ToolTip": "C:\\Users\\Acer Nitro Tiger\\Desktop\\FALL25\\PRN_GR3\\WPF-SERVER\\Data\\LibraryContextFactory.cs",
+              "RelativeToolTip": "WPF-SERVER\\Data\\LibraryContextFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T04:22:42.002Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Acer Nitro Tiger\\Desktop\\FALL25\\PRN_GR3\\WPF-SERVER\\appsettings.json",
+              "RelativeDocumentMoniker": "WPF-SERVER\\appsettings.json",
+              "ToolTip": "C:\\Users\\Acer Nitro Tiger\\Desktop\\FALL25\\PRN_GR3\\WPF-SERVER\\appsettings.json",
+              "RelativeToolTip": "WPF-SERVER\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-25T04:22:16.761Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "BorrowCard.cs",
+              "DocumentMoniker": "C:\\Users\\Acer Nitro Tiger\\Desktop\\FALL25\\PRN_GR3\\WPF-SERVER\\Models\\BorrowCard.cs",
+              "RelativeDocumentMoniker": "WPF-SERVER\\Models\\BorrowCard.cs",
+              "ToolTip": "C:\\Users\\Acer Nitro Tiger\\Desktop\\FALL25\\PRN_GR3\\WPF-SERVER\\Models\\BorrowCard.cs",
+              "RelativeToolTip": "WPF-SERVER\\Models\\BorrowCard.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T04:19:58.761Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Acer Nitro Tiger\\Desktop\\FALL25\\PRN_GR3\\WPF-SERVER\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "WPF-SERVER\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\Acer Nitro Tiger\\Desktop\\FALL25\\PRN_GR3\\WPF-SERVER\\MainWindow.xaml.cs",
+              "RelativeToolTip": "WPF-SERVER\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAkwCUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T13:55:27.734Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "IAuthService.cs",
+              "DocumentMoniker": "C:\\Users\\Acer Nitro Tiger\\Desktop\\FALL25\\PRN_GR3\\WPF-SERVER\\Services\\Interfaces\\IAuthService.cs",
+              "RelativeDocumentMoniker": "WPF-SERVER\\Services\\Interfaces\\IAuthService.cs",
+              "ToolTip": "C:\\Users\\Acer Nitro Tiger\\Desktop\\FALL25\\PRN_GR3\\WPF-SERVER\\Services\\Interfaces\\IAuthService.cs",
+              "RelativeToolTip": "WPF-SERVER\\Services\\Interfaces\\IAuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T14:02:16.616Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "UsersController.cs",
+              "DocumentMoniker": "C:\\Users\\Acer Nitro Tiger\\Desktop\\FALL25\\PRN_GR3\\MVC-Client\\Controllers\\UsersController.cs",
+              "RelativeDocumentMoniker": "MVC-Client\\Controllers\\UsersController.cs",
+              "ToolTip": "C:\\Users\\Acer Nitro Tiger\\Desktop\\FALL25\\PRN_GR3\\MVC-Client\\Controllers\\UsersController.cs",
+              "RelativeToolTip": "MVC-Client\\Controllers\\UsersController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T14:06:46.481Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "LibraryContext.cs",
+              "DocumentMoniker": "C:\\Users\\Acer Nitro Tiger\\Desktop\\FALL25\\PRN_GR3\\WPF-SERVER\\Data\\LibraryContext.cs",
+              "RelativeDocumentMoniker": "WPF-SERVER\\Data\\LibraryContext.cs",
+              "ToolTip": "C:\\Users\\Acer Nitro Tiger\\Desktop\\FALL25\\PRN_GR3\\WPF-SERVER\\Data\\LibraryContext.cs",
+              "RelativeToolTip": "WPF-SERVER\\Data\\LibraryContext.cs",
+              "ViewState": "AgIAAE8BAAAAAAAAAAAgwGoBAACYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T03:54:42.084Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "BooksController.cs",
+              "DocumentMoniker": "C:\\Users\\Acer Nitro Tiger\\Desktop\\FALL25\\PRN_GR3\\MVC-Client\\Controllers\\BooksController.cs",
+              "RelativeDocumentMoniker": "MVC-Client\\Controllers\\BooksController.cs",
+              "ToolTip": "C:\\Users\\Acer Nitro Tiger\\Desktop\\FALL25\\PRN_GR3\\MVC-Client\\Controllers\\BooksController.cs",
+              "RelativeToolTip": "MVC-Client\\Controllers\\BooksController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACUAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T14:07:04.445Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "TcpProtocol.cs",
+              "DocumentMoniker": "C:\\Users\\Acer Nitro Tiger\\Desktop\\FALL25\\PRN_GR3\\WPF-SERVER\\Network\\TcpProtocol.cs",
+              "RelativeDocumentMoniker": "WPF-SERVER\\Network\\TcpProtocol.cs",
+              "ToolTip": "C:\\Users\\Acer Nitro Tiger\\Desktop\\FALL25\\PRN_GR3\\WPF-SERVER\\Network\\TcpProtocol.cs",
+              "RelativeToolTip": "WPF-SERVER\\Network\\TcpProtocol.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T13:55:23.239Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "TcpServer.cs.cs",
+              "DocumentMoniker": "C:\\Users\\Acer Nitro Tiger\\Desktop\\FALL25\\PRN_GR3\\WPF-SERVER\\Network\\TcpServer.cs.cs",
+              "RelativeDocumentMoniker": "WPF-SERVER\\Network\\TcpServer.cs.cs",
+              "ToolTip": "C:\\Users\\Acer Nitro Tiger\\Desktop\\FALL25\\PRN_GR3\\WPF-SERVER\\Network\\TcpServer.cs.cs",
+              "RelativeToolTip": "WPF-SERVER\\Network\\TcpServer.cs.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAA3wBwAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T13:54:09.564Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "ClientHandler.cs",
+              "DocumentMoniker": "C:\\Users\\Acer Nitro Tiger\\Desktop\\FALL25\\PRN_GR3\\WPF-SERVER\\Network\\ClientHandler.cs",
+              "RelativeDocumentMoniker": "WPF-SERVER\\Network\\ClientHandler.cs",
+              "ToolTip": "C:\\Users\\Acer Nitro Tiger\\Desktop\\FALL25\\PRN_GR3\\WPF-SERVER\\Network\\ClientHandler.cs",
+              "RelativeToolTip": "WPF-SERVER\\Network\\ClientHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T13:23:17.082Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Acer Nitro Tiger\\Desktop\\FALL25\\PRN_GR3\\MVC-Client\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "MVC-Client\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Acer Nitro Tiger\\Desktop\\FALL25\\PRN_GR3\\MVC-Client\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "MVC-Client\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-24T14:30:21.214Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Acer Nitro Tiger\\Desktop\\FALL25\\PRN_GR3\\MVC-Client\\Views\\Books\\Index.cshtml",
+              "RelativeDocumentMoniker": "MVC-Client\\Views\\Books\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Acer Nitro Tiger\\Desktop\\FALL25\\PRN_GR3\\MVC-Client\\Views\\Books\\Index.cshtml",
+              "RelativeToolTip": "MVC-Client\\Views\\Books\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-24T14:10:01.913Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
