@@ -1,0 +1,34 @@
+﻿@model List< MVC_Client.Models.Book>
+
+<h2>📚 Book List</h2>
+
+@if (ViewBag.Error != null)
+{
+    <div style="color:red">@ViewBag.Error</div>
+}
+else
+{
+    <table border="1" cellpadding="8">
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Title</th>
+                <th>Author</th>
+                <th>Year</th>
+                <th>Category</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var book in Model)
+            {
+                <tr>
+                    <td>@book.BookID</td>
+                    <td>@book.Title</td>
+                    <td>@book.Author</td>
+                    <td>@book.Author</td>
+                    <td>@book.Category?.CategoryName</td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}
