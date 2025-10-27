@@ -49,6 +49,8 @@ app.UseSession();
 app.UseAuthorization();
 
 app.MapStaticAssets();
+builder.Services.AddHttpContextAccessor();
+
 
 app.MapControllerRoute(
     name: "default",

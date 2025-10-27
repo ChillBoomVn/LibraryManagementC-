@@ -36,13 +36,17 @@ namespace MVC_Client.Controllers
                         string token = parts[1];
                         int userId = int.Parse(parts[2]);
                         string role = parts[3];
+                        string username = parts.Length > 4 ? parts[4] : model.Email.Split('@')[0];
 
-                        /*HttpContext.Session.SetString("AuthToken", token);
+                        // ✅ Lưu vào Session
+                        HttpContext.Session.SetString("AuthToken", token);
                         HttpContext.Session.SetInt32("UserId", userId);
-                        HttpContext.Session.SetString("Role", role);*/
+                        HttpContext.Session.SetString("Role", role);
+                        HttpContext.Session.SetString("Username", username);
 
                         return RedirectToAction("Index", "Home");
                     }
+
                     else
                     {
                         ModelState.AddModelError("", "Email hoặc mật khẩu không đúng!");

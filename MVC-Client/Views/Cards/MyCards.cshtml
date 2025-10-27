@@ -1,0 +1,134 @@
+﻿@model List<MVC_Client.Models.CardWithBooksViewModel>
+@{
+    Layout = "_headerandfooter";
+    ViewData["Title"] = "Thẻ mượn của tôi";
+}
+
+<section class="hero-section text-center text-white d-flex align-items-center justify-content-center">
+    <div>
+        <h1 class="fw-bold mb-2">💳 Thẻ mượn của bạn</h1>
+        <p class="text-light">Theo dõi các thẻ và sách đang mượn</p>
+    </div>
+</section>
+
+<section class="py-5" style="background-color:#f8fafc;">
+    <div class="container">
+        <div class="card shadow-lg border-0 rounded-4 overflow-hidden p-4 bg-white">
+
+            @if (TempData["Message"] != null)
+            {
+                var msg = TempData["Message"].ToString();
+                var isError = msg.Contains("❌");
+                <div class="alert @(isError ? "alert-danger" : "alert-success") text-center fw-semibold rounded-pill py-2 mb-4">
+                    @msg
+                </div>
+            }
+
+            @if (Model.Any())
+            {
+                foreach (var card in Model)
+                {
+                    <div class="mb-5 border-bottom pb-3">
+                        <div class="d-flex justify-content-between align-items-center mb-3">
+                            <h5 class="fw-bold text-primary">Thẻ #@card.CardID</h5>
+                            <span class="badge @(card.Status == "Active" ? "bg-success" : "bg-secondary")">
+                                @card.Status
+                            </span>
+                        </div>
+
+                        @if (card.BorrowedBooks.Any())
+                        {
+                            <table class="table table-striped text-center align-middle">
+                                <thead class="table-primary">
+                                    <tr>
+                                        <th>Ảnh</th>
+                                        <th>Tên sách</th>
+                                        <th>Ngày mượn</th>
+                                        <th>Hạn trả</th>
+                                        <th>Trạng thái</th>
+                                        <th>Thao tác</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    @foreach (var b in card.BorrowedBooks)
+                                    {
+                                        <tr>
+                                            <td>
+                                                <img src="@(string.IsNullOrEmpty(b.ImagePath) ? Url.Content("~/Static/img/book/default.jpg") : Url.Content("~/" + b.ImagePath))"
+                                                     style="width:70px; height:100px; object-fit:cover; border-radius:6px;" />
+                                            </td>
+                                            <td>@b.Title</td>
+                                            <td>@b.BorrowDate.ToString("dd/MM/yyyy")</td>
+                                            <td>@b.DueDate.ToString("dd/MM/yyyy")</td>
+                                            <td>
+                                                <span class="badge @(b.Status == "Borrowed" ? "bg-success" : "bg-secondary")">
+                                                    @b.Status
+                                                </span>
+
+                                            </td>
+                                            <td>
+                                                @if (b.Status == "Borrowed")
+                                                {
+                                                    <form asp-action="RequestExtension" method="post" class="d-inline">
+                                                        <input type="hidden" name="borrowId" value="@b.BorrowId" />
+                                                        <button type="submit" class="btn btn-warning btn-sm rounded-pill">
+                                                            🔁 Gia hạn
+                                                        </button>
+                                                    </form>
+                                                }
+                                                else if (b.Status == "Pending")
+                                                {
+                                                    <form asp-action="DeleteBorrowRequest" method="post" class="d-inline"
+                                                          onsubmit="return confirm('Bạn có chắc muốn hủy yêu cầu mượn sách này không?');">
+                                                        <input type="hidden" name="borrowId" value="@b.BorrowId" />
+                                                        <button type="submit" class="btn btn-danger btn-sm rounded-pill">
+                                                            🗑️ Xóa
+                                                        </button>
+                                                    </form>
+                                                }
+                                            </td>
+
+                                        </tr>
+                                    }
+                                </tbody>
+                            </table>
+                        }
+                        else
+                        {
+                            <p class="text-muted fst-italic">Không có sách nào đang mượn.</p>
+                        }
+                    </div>
+                }
+            }
+            else
+            {
+                <div class="text-center py-5">
+                    <img src="~/Static/img/empty.png" style="width:120px;" class="mb-3" />
+                    <p class="text-muted">Bạn chưa có thẻ mượn nào.</p>
+                    <form asp-action="CreateCard" method="post">
+                        <button class="btn btn-primary rounded-pill px-4">
+                            ➕ Tạo thẻ mượn mới
+                        </button>
+                    </form>
+                </div>
+            }
+        </div>
+    </div>
+</section>
+
+@section Styles {
+    <style>
+        .hero-section {
+            background: linear-gradient(90deg, #007bff, #00b4d8);
+            padding: 100px 0 30px;
+        }
+
+        table {
+            font-size: 0.95rem;
+        }
+
+        th {
+            font-weight: 600;
+        }
+    </style>
+}

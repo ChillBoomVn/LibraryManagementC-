@@ -1,6 +1,7 @@
 ﻿using Microsoft.EntityFrameworkCore;
 using WPF_SERVER.Models;
 using System;
+using System.Collections.Generic;
 
 namespace WPF_SERVER.Data
 {
@@ -10,8 +11,6 @@ namespace WPF_SERVER.Data
             : base(options)
         {
         }
-
-        // DbSet cho từng bảng
 
         public DbSet<Role> Roles { get; set; }
         public DbSet<User> Users { get; set; }
@@ -23,7 +22,6 @@ namespace WPF_SERVER.Data
         public DbSet<CartItem> CartItems { get; set; }
         public DbSet<BookCopy> BookCopies { get; set; }
 
-
         protected override void OnModelCreating(ModelBuilder modelBuilder)
         {
             base.OnModelCreating(modelBuilder);
@@ -31,17 +29,14 @@ namespace WPF_SERVER.Data
             // ----- Role -----
             modelBuilder.Entity<Role>()
                 .HasKey(r => r.RoleID);
-
             modelBuilder.Entity<Role>()
                 .Property(r => r.RoleName)
                 .IsRequired()
                 .HasMaxLength(50);
 
-
             // ----- User -----
             modelBuilder.Entity<User>()
                 .HasKey(u => u.UserID);
-
             modelBuilder.Entity<User>()
                 .Property(u => u.Password)
                 .IsRequired()
@@ -50,7 +45,6 @@ namespace WPF_SERVER.Data
             // ----- Card -----
             modelBuilder.Entity<Card>()
                 .HasKey(c => c.CardID);
-
             modelBuilder.Entity<Card>()
                 .HasOne(c => c.User)
                 .WithMany(u => u.Cards)
@@ -64,34 +58,47 @@ namespace WPF_SERVER.Data
             // ----- Book -----
             modelBuilder.Entity<Book>()
                 .HasKey(b => b.BookID);
-
             modelBuilder.Entity<Book>()
                 .HasOne(b => b.Category)
                 .WithMany(c => c.Books)
                 .HasForeignKey(b => b.CategoryID)
                 .OnDelete(DeleteBehavior.SetNull);
 
-            // ----- BorrowCard -----
+            // ======================================================
+            // ✅ BorrowCard (phiên bản kết hợp)
+            // ======================================================
             modelBuilder.Entity<BorrowCard>()
                 .HasKey(bc => bc.BorrowID);
 
+            // Quan hệ với Card
             modelBuilder.Entity<BorrowCard>()
                 .HasOne(bc => bc.Card)
                 .WithMany(c => c.BorrowCards)
                 .HasForeignKey(bc => bc.CardID)
                 .OnDelete(DeleteBehavior.Cascade);
 
+            // Quan hệ với Book
+            modelBuilder.Entity<BorrowCard>()
+                .HasOne(bc => bc.Book)
+                .WithMany()
+                .HasForeignKey(bc => bc.BookID)
+                .OnDelete(DeleteBehavior.Restrict);
+
+            // Quan hệ với BookCopy
             modelBuilder.Entity<BorrowCard>()
                 .HasOne(bc => bc.BookCopy)
                 .WithMany(bc2 => bc2.BorrowCards)
                 .HasForeignKey(bc => bc.CopyID)
-                .OnDelete(DeleteBehavior.Cascade);
+                .OnDelete(DeleteBehavior.SetNull);
 
+            // Trạng thái
+            modelBuilder.Entity<BorrowCard>()
+                .Property(bc => bc.Status)
+                .HasMaxLength(20);
 
             // ----- Cart -----
             modelBuilder.Entity<Cart>()
                 .HasKey(c => c.CartID);
-
             modelBuilder.Entity<Cart>()
                 .HasOne(c => c.User)
                 .WithMany(u => u.Carts)
@@ -101,43 +108,38 @@ namespace WPF_SERVER.Data
             // ----- CartItem -----
             modelBuilder.Entity<CartItem>()
                 .HasKey(ci => ci.CartItemID);
-
             modelBuilder.Entity<CartItem>()
                 .HasOne(ci => ci.Cart)
                 .WithMany(c => c.Items)
                 .HasForeignKey(ci => ci.CartID)
                 .OnDelete(DeleteBehavior.Cascade);
-
             modelBuilder.Entity<CartItem>()
                 .HasOne(ci => ci.Book)
                 .WithMany(b => b.CartItems)
                 .HasForeignKey(ci => ci.BookID)
                 .OnDelete(DeleteBehavior.Cascade);
 
-            // ----- Enum/Status -----
-            modelBuilder.Entity<BorrowCard>()
-                .Property(bc => bc.Status)
-                .HasMaxLength(20);
+            // ----- BookCopy -----
+            modelBuilder.Entity<BookCopy>()
+                .HasKey(bc => bc.CopyID);
 
+            // ----- Enum/Status -----
             modelBuilder.Entity<Card>()
                 .Property(c => c.Status)
                 .HasMaxLength(20);
 
-            // =====================
-            // 🔹 DỮ LIỆU MẪU (SEED)
-            // =====================
-
-            // Roles
+            // ======================================================
+            // SEED DATA
+            // ======================================================
             modelBuilder.Entity<Role>().HasData(
-    new Role { RoleID = 1, RoleName = "User" },
-    new Role { RoleID = 2, RoleName = "Librarian" },
-    new Role { RoleID = 3, RoleName = "Secretary" },
-    new Role { RoleID = 4, RoleName = "Manager" },
-    new Role { RoleID = 5, RoleName = "Admin" }
-);
+                new Role { RoleID = 1, RoleName = "User" },
+                new Role { RoleID = 2, RoleName = "Librarian" },
+                new Role { RoleID = 3, RoleName = "Secretary" },
+                new Role { RoleID = 4, RoleName = "Manager" },
+                new Role { RoleID = 5, RoleName = "Admin" }
+            );
 
-            // Roles
-            // ==================================================================================================
+            // Users
             var users = new List<User>();
             for (int i = 1; i <= 20; i++)
             {
@@ -149,79 +151,31 @@ namespace WPF_SERVER.Data
                     Password = "123",
                     Phone = $"01234567{i:D2}",
                     Address = $"Address {i}",
-                    //RoleID = ((i - 1) % 5) + 1,
                     CreatedAt = new DateTime(2025, 1, i % 28 + 1)
                 });
             }
             modelBuilder.Entity<User>().HasData(users);
-            // ==================================================================================================
+
+            // Categories
+            var categories = new List<Category>
+            {
+                new Category { CategoryID = 1, CategoryName = "Tiểu thuyết", ImagePath = "Static/img/book/Tieuthuyet.jpg" },
+                new Category { CategoryID = 2, CategoryName = "Lập trình", ImagePath = "Static/img/book/Laptrinh.jpg" }
+            };
+            modelBuilder.Entity<Category>().HasData(categories);
+
+            // Books
             var books = new List<Book>
-    {
-        new Book
-        {
-            BookID = 1,
-            Title = "Clean Code",
-            Author = "Robert C. Martin",
-            Publisher = "Prentice Hall",
-            YearPublished = 2008,
-            CategoryID = 1,
-            Quantity = 10,
-            Desctiption = "A handbook of agile software craftsmanship.",
-            ImagePath = "Static/img/book/DNT.png"
-        },
-        new Book
-        {
-            BookID = 2,
-            Title = "The Pragmatic Programmer",
-            Author = "Andrew Hunt, David Thomas",
-            Publisher = "Addison-Wesley",
-            YearPublished = 1999,
-            CategoryID = 1,
-            Quantity = 8,
-            Desctiption = "Practical advice for programmers.",
-            ImagePath = "Static/img/book/GOT.jpg"
-        },
-        new Book
-        {
-            BookID = 3,
-            Title = "Harry Potter and the Sorcerer's Stone",
-            Author = "J.K. Rowling",
-            Publisher = "Bloomsbury",
-            YearPublished = 1997,
-            CategoryID = 1,
-            Quantity = 15,
-            Desctiption = "The first book in the Harry Potter series.",
-            ImagePath = "Static/img/book/GOT2.jpg"
-        },
-        new Book
-        {
-            BookID = 4,
-            Title = "Deep Learning with Python",
-            Author = "François Chollet",
-            Publisher = "Manning",
-            YearPublished = 2017,
-            CategoryID = 1,
-            Quantity = 5,
-            Desctiption = "Guide to deep learning using Keras.",
-            ImagePath = "Static/img/book/GOT3.jpg"
-        },
-        new Book
-        {
-            BookID = 5,
-            Title = "The Art of War",
-            Author = "Sun Tzu",
-            Publisher = "Unknown",
-            YearPublished = -500,
-            CategoryID = 1,
-            Quantity = 7,
-            Desctiption = "Ancient Chinese military treatise.",
-            ImagePath = "Static/img/book/Laptrinh.jpg"
-        }
-    };
+            {
+                new Book { BookID = 1, Title = "Clean Code", Author = "Robert C. Martin", Publisher = "Prentice Hall", YearPublished = 2008, CategoryID = 1, Quantity = 10, Desctiption = "A handbook of agile software craftsmanship.", ImagePath = "Static/img/book/DNT.png" },
+                new Book { BookID = 2, Title = "The Pragmatic Programmer", Author = "Andrew Hunt, David Thomas", Publisher = "Addison-Wesley", YearPublished = 1999, CategoryID = 1, Quantity = 8, Desctiption = "Practical advice for programmers.", ImagePath = "Static/img/book/GOT.jpg" },
+                new Book { BookID = 3, Title = "Harry Potter and the Sorcerer's Stone", Author = "J.K. Rowling", Publisher = "Bloomsbury", YearPublished = 1997, CategoryID = 1, Quantity = 15, Desctiption = "The first book in the Harry Potter series.", ImagePath = "Static/img/book/GOT2.jpg" },
+                new Book { BookID = 4, Title = "Deep Learning with Python", Author = "François Chollet", Publisher = "Manning", YearPublished = 2017, CategoryID = 1, Quantity = 5, Desctiption = "Guide to deep learning using Keras.", ImagePath = "Static/img/book/GOT3.jpg" },
+                new Book { BookID = 5, Title = "The Art of War", Author = "Sun Tzu", Publisher = "Unknown", YearPublished = -500, CategoryID = 1, Quantity = 7, Desctiption = "Ancient Chinese military treatise.", ImagePath = "Static/img/book/Laptrinh.jpg" }
+            };
             modelBuilder.Entity<Book>().HasData(books);
 
-
-            // ==================================================================================================
+            // BookCopies
             var bookCopies = new List<BookCopy>();
             for (int i = 1; i <= 20; i++)
             {
@@ -229,7 +183,6 @@ namespace WPF_SERVER.Data
                 {
                     CopyID = i,
                     BookID = ((i - 1) % 5) + 1,
-
                     Barcode = $"BC-{i:D3}",
                     Status = (i % 3 == 0) ? "Borrowed" : "Available",
                     Location = $"Shelf-{i % 5 + 1}",
@@ -238,8 +191,7 @@ namespace WPF_SERVER.Data
             }
             modelBuilder.Entity<BookCopy>().HasData(bookCopies);
 
-
-            // ==================================================================================================
+            // Cards
             var cards = new List<Card>();
             for (int i = 1; i <= 20; i++)
             {
@@ -254,7 +206,8 @@ namespace WPF_SERVER.Data
             }
             modelBuilder.Entity<Card>().HasData(cards);
 
-            // ==================================================================================================
+            // ✅ BorrowCards (phiên bản của bản 2)
+            var statuses = new[] { "Pending", "Approved", "Borrowed", "Overdue", "Returned", "Cancelled" };
             var borrowCards = new List<BorrowCard>();
             for (int i = 1; i <= 20; i++)
             {
@@ -262,17 +215,17 @@ namespace WPF_SERVER.Data
                 {
                     BorrowID = i,
                     CardID = i,
+                    BookID = ((i - 1) % 5) + 1,
                     CopyID = i,
                     BorrowDate = new DateTime(2025, 2, (i % 28) + 1),
                     DueDate = new DateTime(2025, 3, (i % 28) + 1),
                     ReturnDate = (i % 2 == 0) ? new DateTime(2025, 3, (i % 28) + 1) : null,
-                    Status = (i % 2 == 0) ? "Returned" : "Borrowed"
+                    Status = statuses[i % statuses.Length]
                 });
             }
             modelBuilder.Entity<BorrowCard>().HasData(borrowCards);
 
-            // ==================================================================================================
-
+            // Carts
             var carts = new List<Cart>();
             for (int i = 1; i <= 20; i++)
             {
@@ -284,7 +237,8 @@ namespace WPF_SERVER.Data
                 });
             }
             modelBuilder.Entity<Cart>().HasData(carts);
-            // ==================================================================================================
+
+            // CartItems
             var cartItems = new List<CartItem>();
             for (int i = 1; i <= 20; i++)
             {
@@ -293,32 +247,10 @@ namespace WPF_SERVER.Data
                     CartItemID = i,
                     CartID = i,
                     BookID = ((i - 1) % 5) + 1,
-
                     Quantity = (i % 3) + 1
                 });
             }
             modelBuilder.Entity<CartItem>().HasData(cartItems);
-
-            // ==================================================================================================
-            var categories = new List<Category>
-{
-    new Category
-    {
-        CategoryID = 1,
-        CategoryName = "Tiểu thuyết",
-        ImagePath = "Static/img/book/Tieuthuyet.jpg"
-    },
-    new Category
-    {
-        CategoryID = 2,
-        CategoryName = "Lập trình",
-        ImagePath = "Static/img/book/Laptrinh.jpg"
-    }
-};
-
-            modelBuilder.Entity<Category>().HasData(categories);
-
-
         }
     }
 }
