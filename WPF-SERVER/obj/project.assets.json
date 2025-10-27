@@ -4712,23 +4712,39 @@
     ]
   },
   "packageFolders": {
+<<<<<<< HEAD
     "C:\\Users\\admin\\.nuget\\packages\\": {},
+=======
+    "C:\\Users\\Acer Nitro Tiger\\.nuget\\packages\\": {},
+>>>>>>> 04a192a9da84c0a101cbca7c09f16aa4f16e9526
     "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
+<<<<<<< HEAD
       "projectUniqueName": "D:\\nguyen_dang_nguyen\\Term7_FALL2025\\PRN222\\PRN222_ProjectFinal\\prn222_g3\\WPF-SERVER\\WPF-SERVER.csproj",
       "projectName": "WPF-SERVER",
       "projectPath": "D:\\nguyen_dang_nguyen\\Term7_FALL2025\\PRN222\\PRN222_ProjectFinal\\prn222_g3\\WPF-SERVER\\WPF-SERVER.csproj",
       "packagesPath": "C:\\Users\\admin\\.nuget\\packages\\",
       "outputPath": "D:\\nguyen_dang_nguyen\\Term7_FALL2025\\PRN222\\PRN222_ProjectFinal\\prn222_g3\\WPF-SERVER\\obj\\",
+=======
+      "projectUniqueName": "C:\\Users\\Acer Nitro Tiger\\Desktop\\FALL25\\prn222_g3-DNguyen\\WPF-SERVER\\WPF-SERVER.csproj",
+      "projectName": "WPF-SERVER",
+      "projectPath": "C:\\Users\\Acer Nitro Tiger\\Desktop\\FALL25\\prn222_g3-DNguyen\\WPF-SERVER\\WPF-SERVER.csproj",
+      "packagesPath": "C:\\Users\\Acer Nitro Tiger\\.nuget\\packages\\",
+      "outputPath": "C:\\Users\\Acer Nitro Tiger\\Desktop\\FALL25\\prn222_g3-DNguyen\\WPF-SERVER\\obj\\",
+>>>>>>> 04a192a9da84c0a101cbca7c09f16aa4f16e9526
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
       ],
       "configFilePaths": [
+<<<<<<< HEAD
         "C:\\Users\\admin\\AppData\\Roaming\\NuGet\\NuGet.Config",
+=======
+        "C:\\Users\\Acer Nitro Tiger\\AppData\\Roaming\\NuGet\\NuGet.Config",
+>>>>>>> 04a192a9da84c0a101cbca7c09f16aa4f16e9526
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
       ],
@@ -4755,7 +4771,11 @@
         "auditLevel": "low",
         "auditMode": "direct"
       },
+<<<<<<< HEAD
       "SdkAnalysisLevel": "9.0.300"
+=======
+      "SdkAnalysisLevel": "9.0.100"
+>>>>>>> 04a192a9da84c0a101cbca7c09f16aa4f16e9526
     },
     "frameworks": {
       "net9.0-windows7.0": {
@@ -4801,7 +4821,11 @@
             "privateAssets": "none"
           }
         },
+<<<<<<< HEAD
         "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.302/PortableRuntimeIdentifierGraph.json"
+=======
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.101/PortableRuntimeIdentifierGraph.json"
+>>>>>>> 04a192a9da84c0a101cbca7c09f16aa4f16e9526
       }
     }
   }

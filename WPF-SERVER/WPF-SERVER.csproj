@@ -22,8 +22,11 @@
     </PackageReference>
   </ItemGroup>
 
+<<<<<<< HEAD
   <ItemGroup>
     <Folder Include="Migrations\" />
   </ItemGroup>
 
+=======
+>>>>>>> 04a192a9da84c0a101cbca7c09f16aa4f16e9526
 </Project>

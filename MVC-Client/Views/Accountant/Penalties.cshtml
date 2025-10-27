@@ -1,0 +1,271 @@
+﻿@model IEnumerable<MVC_Client.Models.BorrowCard>
+
+@{
+	ViewData["Title"] = "Quản lý tiền phạt";
+    Layout = "~/Views/Accountant/_AccountantLayout.cshtml";
+}
+<style>
+    /* Tổng thể */
+    .fines-dashboard {
+        background: linear-gradient(135deg, #fff5f5, #ffeaea);
+        padding: 2rem;
+        border-radius: 12px;
+    }
+
+    .header-title {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 2rem;
+    }
+
+        .header-title h2 {
+            color: #d63031;
+            font-weight: 800;
+        }
+
+    .btn-add {
+        background: linear-gradient(45deg, #e74c3c, #ff7675);
+        border: none;
+        color: white;
+        padding: 10px 20px;
+        border-radius: 8px;
+        transition: 0.2s;
+    }
+
+        .btn-add:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 10px rgba(231, 76, 60, 0.4);
+        }
+
+    /* Card và form */
+    .card {
+        border: none;
+        border-radius: 12px;
+        box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    }
+
+    .card-header {
+        background: #e74c3c;
+        color: white;
+        font-weight: 600;
+        padding: 10px 16px;
+        border-top-left-radius: 12px;
+        border-top-right-radius: 12px;
+    }
+
+    .form-label {
+        font-weight: 600;
+    }
+
+    /* Table */
+    table.table {
+        border-radius: 10px;
+        overflow: hidden;
+    }
+
+    thead {
+        background-color: #fab1a0;
+        color: #2d3436;
+        font-weight: 600;
+    }
+
+    tbody tr:hover {
+        background-color: #fff0f0;
+    }
+
+    /* Nút hành động */
+    .btn-sm {
+        border-radius: 6px;
+        padding: 3px 10px;
+    }
+
+    .btn-edit {
+        color: #0984e3;
+        border: 1px solid #0984e3;
+    }
+
+    .btn-delete {
+        color: #d63031;
+        border: 1px solid #d63031;
+    }
+
+    .btn-edit:hover {
+        background: #0984e3;
+        color: white;
+    }
+
+    .btn-delete:hover {
+        background: #d63031;
+        color: white;
+    }
+
+</style>
+
+<div class="fines-dashboard">
+    <div class="header-title">
+        <h2>⚖️ Quản lý tiền phạt</h2>
+        <button class="btn-add">➕ Thêm tiền phạt mới</button>
+    </div>
+
+    <!-- Bộ lọc -->
+    <div class="card mb-4">
+        <div class="card-body">
+            <form method="get" class="row g-3 align-items-end">
+                <div class="col-md-3">
+                    <label class="form-label">Tên khách hàng</label>
+                    <input type="text" name="CustomerName" class="form-control" placeholder="Nhập tên..." />
+                </div>
+                <div class="col-md-3">
+                    <label class="form-label">Mã sách</label>
+                    <input type="text" name="BookCode" class="form-control" placeholder="VD: BK101..." />
+                </div>
+                <div class="col-md-3">
+                    <label class="form-label">Trạng thái</label>
+                    <select name="Status" class="form-select">
+                        <option value="">-- Tất cả --</option>
+                        <option value="Paid">Đã thanh toán</option>
+                        <option value="Unpaid">Chưa thanh toán</option>
+                    </select>
+                </div>
+                <div class="col-md-3">
+                    <button type="submit" class="btn btn-danger w-100">🔍 Tìm kiếm</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Biểu đồ -->
+    <div class="row mb-4">
+        <div class="col-md-6">
+            <div class="card">
+                <div class="card-header">💰 Tổng tiền phạt theo khách hàng</div>
+                <div class="card-body">
+                    <canvas id="fineChart"></canvas>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-6">
+            <div class="card">
+                <div class="card-header">📊 Tỷ lệ thanh toán tiền phạt</div>
+                <div class="card-body">
+                    <canvas id="fineStatusChart"></canvas>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Danh sách tiền phạt -->
+    <div class="card">
+        <div class="card-header">Danh sách tiền phạt</div>
+        <div class="card-body p-0">
+            <table class="table table-striped text-center mb-0">
+                <thead>
+                    <tr>
+                        <th>#</th>
+                        <th>Tên khách hàng</th>
+                        <th>Mã sách</th>
+                        <th>Lý do</th>
+                        <th>Ngày phạt</th>
+                        <th>Số tiền (VNĐ)</th>
+                        <th>Trạng thái</th>
+                        <th>Thao tác</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @if (Model != null && Model.Any())
+                    {
+                        int i = 1;
+                        foreach (var p in Model)
+                        {
+                            <tr>
+                                <td>@i</td>
+                                <td>@p.Card.User.FullName</td>
+                                <td>@p.Book.Title</td>
+                                <td></td>
+                                <td>@p.ReturnDate?.ToString("dd/MM/yyyy")</td>
+                                <td></td>
+                                <td>
+                                    @if (p.Status == "Returned")
+                                    {
+                                        <span class="badge bg-success">Đã thanh toán</span>
+                                    }
+                                    else if (p.Status == "Borrowed")
+                                    {
+                                        <span class="badge bg-warning text-dark">Chưa thanh toán</span>
+                                    }
+                                    else
+                                    {
+                                        <span class="badge bg-secondary">Không có</span>
+                                    }
+                                </td>
+                                <td>
+                                    <button class="btn btn-sm btn-edit">✏️</button>
+                                    <button class="btn btn-sm btn-delete">🗑️</button>
+                                </td>
+                            </tr>
+                            i++;
+                        }
+                    }
+                    else
+                    {
+                        <tr>
+                            <td colspan="8" class="text-center text-muted">Không có dữ liệu tiền phạt</td>
+                        </tr>
+                    }
+                </tbody>
+
+            </table>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <script>
+        const customers = ['Nguyễn Văn A', 'Trần Thị B'];
+        const totalFines = [10000, 15000];
+        const paid = 1;
+        const unpaid = 1;
+
+        // Biểu đồ cột
+        new Chart(document.getElementById('fineChart'), {
+            type: 'bar',
+            data: {
+                labels: customers,
+                datasets: [{
+                    label: 'Tổng tiền phạt (VNĐ)',
+                    data: totalFines,
+                    backgroundColor: ['#e74c3c', '#ff7675']
+                }]
+            },
+            options: {
+                plugins: {
+                    legend: { display: false },
+                    title: { display: true, text: 'Tổng tiền phạt theo khách hàng' }
+                },
+                scales: { y: { beginAtZero: true } }
+            }
+        });
+
+        // Biểu đồ doughnut
+        new Chart(document.getElementById('fineStatusChart'), {
+            type: 'doughnut',
+            data: {
+                labels: ['Đã thanh toán', 'Chưa thanh toán'],
+                datasets: [{
+                    data: [paid, unpaid],
+                    backgroundColor: ['#27ae60', '#f39c12']
+                }]
+            },
+            options: {
+                plugins: {
+                    legend: { position: 'bottom' },
+                    title: { display: true, text: 'Tỷ lệ thanh toán' }
+                }
+            }
+        });
+    </script>
+    }

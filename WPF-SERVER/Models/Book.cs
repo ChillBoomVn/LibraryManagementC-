@@ -15,6 +15,11 @@
 
         public string? Desctiption { get; set; }
         public string? ImagePath { get; set; }  // Lưu đường dẫn (vd: "Static/img/book/DNT.jpg")
+<<<<<<< HEAD
+=======
+        public string? Description { get; set; }
+
+>>>>>>> 04a192a9da84c0a101cbca7c09f16aa4f16e9526
 
         // Quan he
         public Category? Category { get; set; }

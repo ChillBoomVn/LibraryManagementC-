@@ -4,6 +4,7 @@
 winexe
 C#
 .cs
+<<<<<<< HEAD
 D:\nguyen_dang_nguyen\Term7_FALL2025\PRN222\PRN222_ProjectFinal\prn222_g3\WPF-SERVER\obj\Debug\net9.0-windows\
 WPF_SERVER
 none
@@ -14,6 +15,18 @@ D:\nguyen_dang_nguyen\Term7_FALL2025\PRN222\PRN222_ProjectFinal\prn222_g3\WPF-SE
 
 30-2093600943
 229-894128660
+=======
+C:\Users\Acer Nitro Tiger\Desktop\FALL25\prn222_g3-DNguyen\WPF-SERVER\obj\Debug\net9.0-windows\
+WPF_SERVER
+none
+false
+TRACE;DEBUG;NET;NET9_0;NETCOREAPP
+C:\Users\Acer Nitro Tiger\Desktop\FALL25\prn222_g3-DNguyen\WPF-SERVER\App.xaml
+11407045341
+
+31-343850879
+2301382421668
+>>>>>>> 04a192a9da84c0a101cbca7c09f16aa4f16e9526
 MainWindow.xaml;
 
 False
