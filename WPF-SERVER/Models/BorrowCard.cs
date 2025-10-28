@@ -1,45 +1,32 @@
-﻿using System;
-using System.ComponentModel.DataAnnotations;
+﻿using System.ComponentModel.DataAnnotations;
 using System.ComponentModel.DataAnnotations.Schema;
+using WPF_SERVER.Models;
 
-namespace WPF_SERVER.Models
+public class BorrowCard
 {
-    public class BorrowCard
-    {
-        [Key]
-        public int BorrowID { get; set; }   
+    [Key]
+    public int BorrowID { get; set; }
 
-        [ForeignKey("Card")]
-        public int CardID { get; set; }
+    public int CardID { get; set; }
 
-        [ForeignKey("BookCopy")]
-        public int CopyID { get; set; }
+    public int BookID { get; set; }
 
-<<<<<<< HEAD
-=======
-        public int BookID { get; set; }
+    public int? CopyID { get; set; }
 
+    public DateTime BorrowDate { get; set; }
+    public DateTime DueDate { get; set; }
+    public DateTime? ReturnDate { get; set; }
 
->>>>>>> 04a192a9da84c0a101cbca7c09f16aa4f16e9526
-        public DateTime BorrowDate { get; set; }
-        public DateTime DueDate { get; set; }
-        public DateTime? ReturnDate { get; set; }
+    [MaxLength(50)]
+    public string Status { get; set; }
 
-        [MaxLength(50)]
-<<<<<<< HEAD
-        public string Status { get; set; }
-=======
-        public string Status { get; set; }//borrowed,returned,overdue
->>>>>>> 04a192a9da84c0a101cbca7c09f16aa4f16e9526
+    // Navigation Properties
+    [ForeignKey("CardID")]
+    public Card Card { get; set; }
 
-        // 🔹 Navigation Properties
-        public Card Card { get; set; }
-        public BookCopy BookCopy { get; set; }
-<<<<<<< HEAD
-=======
+    [ForeignKey("BookID")]
+    public Book Book { get; set; }
 
-        public Book Book { get; set; } 
-
->>>>>>> 04a192a9da84c0a101cbca7c09f16aa4f16e9526
-    }
+    [ForeignKey("CopyID")]
+    public BookCopy BookCopy { get; set; }
 }

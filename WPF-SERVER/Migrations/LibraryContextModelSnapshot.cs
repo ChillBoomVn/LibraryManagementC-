@@ -22,6 +22,635 @@ namespace WPF_SERVER.Migrations
 
             SqlServerModelBuilderExtensions.UseIdentityColumns(modelBuilder);
 
+            modelBuilder.Entity("BorrowCard", b =>
+                {
+                    b.Property<int>("BorrowID")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int");
+
+                    SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("BorrowID"));
+
+                    b.Property<int>("BookID")
+                        .HasColumnType("int");
+
+                    b.Property<int?>("BookID1")
+                        .HasColumnType("int");
+
+                    b.Property<DateTime>("BorrowDate")
+                        .HasColumnType("datetime2");
+
+                    b.Property<int>("CardID")
+                        .HasColumnType("int");
+
+                    b.Property<int?>("CopyID")
+                        .HasColumnType("int");
+
+                    b.Property<DateTime>("DueDate")
+                        .HasColumnType("datetime2");
+
+                    b.Property<DateTime?>("ReturnDate")
+                        .HasColumnType("datetime2");
+
+                    b.Property<string>("Status")
+                        .IsRequired()
+                        .HasMaxLength(20)
+                        .HasColumnType("nvarchar(20)");
+
+                    b.HasKey("BorrowID");
+
+                    b.HasIndex("BookID");
+
+                    b.HasIndex("BookID1");
+
+                    b.HasIndex("CardID");
+
+                    b.HasIndex("CopyID");
+
+                    b.ToTable("BorrowCards");
+
+                    b.HasData(
+                        new
+                        {
+                            BorrowID = 1,
+                            BookID = 1,
+                            BorrowDate = new DateTime(2025, 1, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            CardID = 1,
+                            CopyID = 1,
+                            DueDate = new DateTime(2025, 1, 15, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Status = "Borrowed"
+                        },
+                        new
+                        {
+                            BorrowID = 2,
+                            BookID = 2,
+                            BorrowDate = new DateTime(2025, 1, 2, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            CardID = 2,
+                            CopyID = 2,
+                            DueDate = new DateTime(2025, 1, 16, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Status = "Borrowed"
+                        },
+                        new
+                        {
+                            BorrowID = 3,
+                            BookID = 3,
+                            BorrowDate = new DateTime(2025, 1, 3, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            CardID = 3,
+                            CopyID = 3,
+                            DueDate = new DateTime(2025, 1, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Status = "Borrowed"
+                        },
+                        new
+                        {
+                            BorrowID = 4,
+                            BookID = 4,
+                            BorrowDate = new DateTime(2025, 1, 4, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            CardID = 4,
+                            CopyID = 4,
+                            DueDate = new DateTime(2025, 1, 18, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Status = "Borrowed"
+                        },
+                        new
+                        {
+                            BorrowID = 5,
+                            BookID = 5,
+                            BorrowDate = new DateTime(2025, 1, 5, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            CardID = 5,
+                            CopyID = 5,
+                            DueDate = new DateTime(2025, 1, 19, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Status = "Borrowed"
+                        },
+                        new
+                        {
+                            BorrowID = 6,
+                            BookID = 6,
+                            BorrowDate = new DateTime(2025, 1, 6, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            CardID = 6,
+                            CopyID = 6,
+                            DueDate = new DateTime(2025, 1, 20, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Status = "Borrowed"
+                        },
+                        new
+                        {
+                            BorrowID = 7,
+                            BookID = 7,
+                            BorrowDate = new DateTime(2025, 1, 7, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            CardID = 7,
+                            CopyID = 7,
+                            DueDate = new DateTime(2025, 1, 21, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Status = "Borrowed"
+                        },
+                        new
+                        {
+                            BorrowID = 8,
+                            BookID = 8,
+                            BorrowDate = new DateTime(2025, 1, 8, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            CardID = 8,
+                            CopyID = 8,
+                            DueDate = new DateTime(2025, 1, 22, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Status = "Borrowed"
+                        },
+                        new
+                        {
+                            BorrowID = 9,
+                            BookID = 9,
+                            BorrowDate = new DateTime(2025, 1, 9, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            CardID = 9,
+                            CopyID = 9,
+                            DueDate = new DateTime(2025, 1, 23, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Status = "Borrowed"
+                        },
+                        new
+                        {
+                            BorrowID = 10,
+                            BookID = 10,
+                            BorrowDate = new DateTime(2025, 1, 10, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            CardID = 10,
+                            CopyID = 10,
+                            DueDate = new DateTime(2025, 1, 24, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Status = "Borrowed"
+                        },
+                        new
+                        {
+                            BorrowID = 11,
+                            BookID = 11,
+                            BorrowDate = new DateTime(2025, 1, 11, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            CardID = 1,
+                            CopyID = 11,
+                            DueDate = new DateTime(2025, 1, 25, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            ReturnDate = new DateTime(2025, 1, 20, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Status = "Returned"
+                        },
+                        new
+                        {
+                            BorrowID = 12,
+                            BookID = 12,
+                            BorrowDate = new DateTime(2025, 1, 12, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            CardID = 2,
+                            CopyID = 12,
+                            DueDate = new DateTime(2025, 1, 26, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            ReturnDate = new DateTime(2025, 1, 24, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Status = "Returned"
+                        },
+                        new
+                        {
+                            BorrowID = 13,
+                            BookID = 13,
+                            BorrowDate = new DateTime(2025, 1, 13, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            CardID = 3,
+                            CopyID = 13,
+                            DueDate = new DateTime(2025, 1, 27, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            ReturnDate = new DateTime(2025, 1, 25, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Status = "Returned"
+                        },
+                        new
+                        {
+                            BorrowID = 14,
+                            BookID = 14,
+                            BorrowDate = new DateTime(2025, 1, 14, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            CardID = 4,
+                            CopyID = 14,
+                            DueDate = new DateTime(2025, 1, 28, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            ReturnDate = new DateTime(2025, 1, 26, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Status = "Returned"
+                        },
+                        new
+                        {
+                            BorrowID = 15,
+                            BookID = 15,
+                            BorrowDate = new DateTime(2025, 1, 15, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            CardID = 5,
+                            CopyID = 15,
+                            DueDate = new DateTime(2025, 1, 29, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            ReturnDate = new DateTime(2025, 1, 27, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Status = "Returned"
+                        },
+                        new
+                        {
+                            BorrowID = 16,
+                            BookID = 16,
+                            BorrowDate = new DateTime(2025, 1, 16, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            CardID = 6,
+                            CopyID = 16,
+                            DueDate = new DateTime(2025, 1, 30, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            ReturnDate = new DateTime(2025, 1, 28, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Status = "Returned"
+                        },
+                        new
+                        {
+                            BorrowID = 17,
+                            BookID = 17,
+                            BorrowDate = new DateTime(2025, 1, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            CardID = 7,
+                            CopyID = 17,
+                            DueDate = new DateTime(2025, 1, 31, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            ReturnDate = new DateTime(2025, 1, 29, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Status = "Returned"
+                        },
+                        new
+                        {
+                            BorrowID = 18,
+                            BookID = 18,
+                            BorrowDate = new DateTime(2025, 1, 18, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            CardID = 8,
+                            CopyID = 18,
+                            DueDate = new DateTime(2025, 2, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            ReturnDate = new DateTime(2025, 1, 30, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Status = "Returned"
+                        },
+                        new
+                        {
+                            BorrowID = 19,
+                            BookID = 19,
+                            BorrowDate = new DateTime(2025, 1, 19, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            CardID = 9,
+                            CopyID = 19,
+                            DueDate = new DateTime(2025, 2, 2, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            ReturnDate = new DateTime(2025, 1, 31, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Status = "Returned"
+                        },
+                        new
+                        {
+                            BorrowID = 20,
+                            BookID = 20,
+                            BorrowDate = new DateTime(2025, 1, 20, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            CardID = 10,
+                            CopyID = 20,
+                            DueDate = new DateTime(2025, 2, 3, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            ReturnDate = new DateTime(2025, 2, 2, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Status = "Returned"
+                        },
+                        new
+                        {
+                            BorrowID = 21,
+                            BookID = 21,
+                            BorrowDate = new DateTime(2024, 12, 20, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            CardID = 11,
+                            CopyID = 21,
+                            DueDate = new DateTime(2025, 1, 3, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Status = "Overdue"
+                        },
+                        new
+                        {
+                            BorrowID = 22,
+                            BookID = 22,
+                            BorrowDate = new DateTime(2024, 12, 21, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            CardID = 12,
+                            CopyID = 22,
+                            DueDate = new DateTime(2025, 1, 4, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Status = "Overdue"
+                        },
+                        new
+                        {
+                            BorrowID = 23,
+                            BookID = 23,
+                            BorrowDate = new DateTime(2024, 12, 22, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            CardID = 13,
+                            CopyID = 23,
+                            DueDate = new DateTime(2025, 1, 5, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Status = "Overdue"
+                        },
+                        new
+                        {
+                            BorrowID = 24,
+                            BookID = 24,
+                            BorrowDate = new DateTime(2024, 12, 23, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            CardID = 14,
+                            CopyID = 24,
+                            DueDate = new DateTime(2025, 1, 6, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Status = "Overdue"
+                        },
+                        new
+                        {
+                            BorrowID = 25,
+                            BookID = 25,
+                            BorrowDate = new DateTime(2024, 12, 24, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            CardID = 15,
+                            CopyID = 25,
+                            DueDate = new DateTime(2025, 1, 7, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Status = "Overdue"
+                        },
+                        new
+                        {
+                            BorrowID = 26,
+                            BookID = 26,
+                            BorrowDate = new DateTime(2024, 12, 25, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            CardID = 16,
+                            CopyID = 26,
+                            DueDate = new DateTime(2025, 1, 8, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Status = "Overdue"
+                        },
+                        new
+                        {
+                            BorrowID = 27,
+                            BookID = 27,
+                            BorrowDate = new DateTime(2024, 12, 26, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            CardID = 17,
+                            CopyID = 27,
+                            DueDate = new DateTime(2025, 1, 9, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Status = "Overdue"
+                        },
+                        new
+                        {
+                            BorrowID = 28,
+                            BookID = 28,
+                            BorrowDate = new DateTime(2024, 12, 27, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            CardID = 18,
+                            CopyID = 28,
+                            DueDate = new DateTime(2025, 1, 10, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Status = "Overdue"
+                        },
+                        new
+                        {
+                            BorrowID = 29,
+                            BookID = 29,
+                            BorrowDate = new DateTime(2024, 12, 28, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            CardID = 19,
+                            CopyID = 29,
+                            DueDate = new DateTime(2025, 1, 11, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Status = "Overdue"
+                        },
+                        new
+                        {
+                            BorrowID = 30,
+                            BookID = 30,
+                            BorrowDate = new DateTime(2024, 12, 29, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            CardID = 20,
+                            CopyID = 30,
+                            DueDate = new DateTime(2025, 1, 12, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Status = "Overdue"
+                        },
+                        new
+                        {
+                            BorrowID = 31,
+                            BookID = 31,
+                            BorrowDate = new DateTime(2025, 2, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            CardID = 21,
+                            CopyID = 31,
+                            DueDate = new DateTime(2025, 2, 15, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Status = "Borrowed"
+                        },
+                        new
+                        {
+                            BorrowID = 32,
+                            BookID = 32,
+                            BorrowDate = new DateTime(2025, 2, 2, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            CardID = 22,
+                            CopyID = 32,
+                            DueDate = new DateTime(2025, 2, 16, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Status = "Borrowed"
+                        },
+                        new
+                        {
+                            BorrowID = 33,
+                            BookID = 33,
+                            BorrowDate = new DateTime(2025, 2, 3, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            CardID = 23,
+                            CopyID = 33,
+                            DueDate = new DateTime(2025, 2, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Status = "Borrowed"
+                        },
+                        new
+                        {
+                            BorrowID = 34,
+                            BookID = 34,
+                            BorrowDate = new DateTime(2025, 2, 4, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            CardID = 24,
+                            CopyID = 34,
+                            DueDate = new DateTime(2025, 2, 18, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Status = "Borrowed"
+                        },
+                        new
+                        {
+                            BorrowID = 35,
+                            BookID = 35,
+                            BorrowDate = new DateTime(2025, 2, 5, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            CardID = 25,
+                            CopyID = 35,
+                            DueDate = new DateTime(2025, 2, 19, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Status = "Borrowed"
+                        },
+                        new
+                        {
+                            BorrowID = 36,
+                            BookID = 36,
+                            BorrowDate = new DateTime(2025, 2, 6, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            CardID = 26,
+                            CopyID = 36,
+                            DueDate = new DateTime(2025, 2, 20, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Status = "Borrowed"
+                        },
+                        new
+                        {
+                            BorrowID = 37,
+                            BookID = 37,
+                            BorrowDate = new DateTime(2025, 2, 7, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            CardID = 27,
+                            CopyID = 37,
+                            DueDate = new DateTime(2025, 2, 21, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Status = "Borrowed"
+                        },
+                        new
+                        {
+                            BorrowID = 38,
+                            BookID = 38,
+                            BorrowDate = new DateTime(2025, 2, 8, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            CardID = 28,
+                            CopyID = 38,
+                            DueDate = new DateTime(2025, 2, 22, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Status = "Borrowed"
+                        },
+                        new
+                        {
+                            BorrowID = 39,
+                            BookID = 39,
+                            BorrowDate = new DateTime(2025, 2, 9, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            CardID = 29,
+                            CopyID = 39,
+                            DueDate = new DateTime(2025, 2, 23, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Status = "Borrowed"
+                        },
+                        new
+                        {
+                            BorrowID = 40,
+                            BookID = 40,
+                            BorrowDate = new DateTime(2025, 2, 10, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            CardID = 30,
+                            CopyID = 40,
+                            DueDate = new DateTime(2025, 2, 24, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Status = "Borrowed"
+                        },
+                        new
+                        {
+                            BorrowID = 41,
+                            BookID = 41,
+                            BorrowDate = new DateTime(2025, 2, 11, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            CardID = 31,
+                            CopyID = 41,
+                            DueDate = new DateTime(2025, 2, 25, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            ReturnDate = new DateTime(2025, 2, 20, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Status = "Returned"
+                        },
+                        new
+                        {
+                            BorrowID = 42,
+                            BookID = 42,
+                            BorrowDate = new DateTime(2025, 2, 12, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            CardID = 32,
+                            CopyID = 42,
+                            DueDate = new DateTime(2025, 2, 26, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            ReturnDate = new DateTime(2025, 2, 22, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Status = "Returned"
+                        },
+                        new
+                        {
+                            BorrowID = 43,
+                            BookID = 43,
+                            BorrowDate = new DateTime(2025, 2, 13, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            CardID = 33,
+                            CopyID = 43,
+                            DueDate = new DateTime(2025, 2, 27, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            ReturnDate = new DateTime(2025, 2, 24, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Status = "Returned"
+                        },
+                        new
+                        {
+                            BorrowID = 44,
+                            BookID = 44,
+                            BorrowDate = new DateTime(2025, 2, 14, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            CardID = 34,
+                            CopyID = 44,
+                            DueDate = new DateTime(2025, 2, 28, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            ReturnDate = new DateTime(2025, 2, 26, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Status = "Returned"
+                        },
+                        new
+                        {
+                            BorrowID = 45,
+                            BookID = 45,
+                            BorrowDate = new DateTime(2025, 2, 15, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            CardID = 35,
+                            CopyID = 45,
+                            DueDate = new DateTime(2025, 3, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            ReturnDate = new DateTime(2025, 2, 27, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Status = "Returned"
+                        },
+                        new
+                        {
+                            BorrowID = 46,
+                            BookID = 46,
+                            BorrowDate = new DateTime(2025, 2, 16, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            CardID = 36,
+                            CopyID = 46,
+                            DueDate = new DateTime(2025, 3, 2, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            ReturnDate = new DateTime(2025, 2, 28, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Status = "Returned"
+                        },
+                        new
+                        {
+                            BorrowID = 47,
+                            BookID = 47,
+                            BorrowDate = new DateTime(2025, 2, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            CardID = 37,
+                            CopyID = 47,
+                            DueDate = new DateTime(2025, 3, 3, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            ReturnDate = new DateTime(2025, 3, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Status = "Returned"
+                        },
+                        new
+                        {
+                            BorrowID = 48,
+                            BookID = 48,
+                            BorrowDate = new DateTime(2025, 2, 18, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            CardID = 38,
+                            CopyID = 48,
+                            DueDate = new DateTime(2025, 3, 4, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            ReturnDate = new DateTime(2025, 3, 2, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Status = "Returned"
+                        },
+                        new
+                        {
+                            BorrowID = 49,
+                            BookID = 49,
+                            BorrowDate = new DateTime(2025, 2, 19, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            CardID = 39,
+                            CopyID = 49,
+                            DueDate = new DateTime(2025, 3, 5, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            ReturnDate = new DateTime(2025, 3, 3, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Status = "Returned"
+                        },
+                        new
+                        {
+                            BorrowID = 50,
+                            BookID = 50,
+                            BorrowDate = new DateTime(2025, 2, 20, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            CardID = 40,
+                            CopyID = 50,
+                            DueDate = new DateTime(2025, 3, 6, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            ReturnDate = new DateTime(2025, 3, 4, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Status = "Returned"
+                        },
+                        new
+                        {
+                            BorrowID = 51,
+                            BookID = 1,
+                            BorrowDate = new DateTime(2025, 1, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            CardID = 41,
+                            CopyID = 51,
+                            DueDate = new DateTime(2025, 1, 15, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Status = "Overdue"
+                        },
+                        new
+                        {
+                            BorrowID = 52,
+                            BookID = 2,
+                            BorrowDate = new DateTime(2025, 1, 2, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            CardID = 42,
+                            CopyID = 52,
+                            DueDate = new DateTime(2025, 1, 16, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Status = "Overdue"
+                        },
+                        new
+                        {
+                            BorrowID = 53,
+                            BookID = 3,
+                            BorrowDate = new DateTime(2025, 1, 3, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            CardID = 43,
+                            CopyID = 53,
+                            DueDate = new DateTime(2025, 1, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Status = "Overdue"
+                        },
+                        new
+                        {
+                            BorrowID = 54,
+                            BookID = 4,
+                            BorrowDate = new DateTime(2025, 1, 4, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            CardID = 44,
+                            CopyID = 54,
+                            DueDate = new DateTime(2025, 1, 18, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Status = "Overdue"
+                        },
+                        new
+                        {
+                            BorrowID = 55,
+                            BookID = 5,
+                            BorrowDate = new DateTime(2025, 1, 5, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            CardID = 45,
+                            CopyID = 55,
+                            DueDate = new DateTime(2025, 1, 19, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Status = "Overdue"
+                        },
+                        new
+                        {
+                            BorrowID = 56,
+                            BookID = 6,
+                            BorrowDate = new DateTime(2025, 1, 6, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            CardID = 46,
+                            CopyID = 56,
+                            DueDate = new DateTime(2025, 1, 20, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Status = "Overdue"
+                        });
+                });
+
             modelBuilder.Entity("WPF_SERVER.Models.Book", b =>
                 {
                     b.Property<int>("BookID")
@@ -36,12 +665,9 @@ namespace WPF_SERVER.Migrations
                     b.Property<int?>("CategoryID")
                         .HasColumnType("int");
 
-<<<<<<< HEAD
-=======
                     b.Property<string>("Description")
                         .HasColumnType("nvarchar(max)");
 
->>>>>>> 04a192a9da84c0a101cbca7c09f16aa4f16e9526
                     b.Property<string>("Desctiption")
                         .HasColumnType("nvarchar(max)");
 
@@ -71,16 +697,6 @@ namespace WPF_SERVER.Migrations
                         new
                         {
                             BookID = 1,
-<<<<<<< HEAD
-                            Author = "Robert C. Martin",
-                            CategoryID = 1,
-                            Desctiption = "A handbook of agile software craftsmanship.",
-                            ImagePath = "Static/img/book/DNT.png",
-                            Publisher = "Prentice Hall",
-                            Quantity = 10,
-                            Title = "Clean Code",
-                            YearPublished = 2008
-=======
                             Author = "Nguyễn Văn An",
                             CategoryID = 1,
                             Description = "Hướng dẫn lập trình C# từ cơ bản đến nâng cao.",
@@ -89,21 +705,10 @@ namespace WPF_SERVER.Migrations
                             Quantity = 10,
                             Title = "Lập Trình C# Cơ Bản",
                             YearPublished = 2020
->>>>>>> 04a192a9da84c0a101cbca7c09f16aa4f16e9526
                         },
                         new
                         {
                             BookID = 2,
-<<<<<<< HEAD
-                            Author = "Andrew Hunt, David Thomas",
-                            CategoryID = 1,
-                            Desctiption = "Practical advice for programmers.",
-                            ImagePath = "Static/img/book/GOT.jpg",
-                            Publisher = "Addison-Wesley",
-                            Quantity = 8,
-                            Title = "The Pragmatic Programmer",
-                            YearPublished = 1999
-=======
                             Author = "Trần Minh Bảo",
                             CategoryID = 1,
                             Description = "Nhập môn lập trình Java cho sinh viên CNTT.",
@@ -112,21 +717,10 @@ namespace WPF_SERVER.Migrations
                             Quantity = 12,
                             Title = "Java Cho Người Mới Bắt Đầu",
                             YearPublished = 2019
->>>>>>> 04a192a9da84c0a101cbca7c09f16aa4f16e9526
                         },
                         new
                         {
                             BookID = 3,
-<<<<<<< HEAD
-                            Author = "J.K. Rowling",
-                            CategoryID = 1,
-                            Desctiption = "The first book in the Harry Potter series.",
-                            ImagePath = "Static/img/book/GOT2.jpg",
-                            Publisher = "Bloomsbury",
-                            Quantity = 15,
-                            Title = "Harry Potter and the Sorcerer's Stone",
-                            YearPublished = 1997
-=======
                             Author = "Lê Thị Cúc",
                             CategoryID = 1,
                             Description = "Khám phá ngôn ngữ Python qua ví dụ thực tế.",
@@ -135,21 +729,10 @@ namespace WPF_SERVER.Migrations
                             Quantity = 8,
                             Title = "Python Toàn Tập",
                             YearPublished = 2021
->>>>>>> 04a192a9da84c0a101cbca7c09f16aa4f16e9526
                         },
                         new
                         {
                             BookID = 4,
-<<<<<<< HEAD
-                            Author = "François Chollet",
-                            CategoryID = 1,
-                            Desctiption = "Guide to deep learning using Keras.",
-                            ImagePath = "Static/img/book/GOT3.jpg",
-                            Publisher = "Manning",
-                            Quantity = 5,
-                            Title = "Deep Learning with Python",
-                            YearPublished = 2017
-=======
                             Author = "Phạm Quốc Dũng",
                             CategoryID = 1,
                             Description = "Cẩm nang thuật toán và cấu trúc dữ liệu cho lập trình viên.",
@@ -158,21 +741,10 @@ namespace WPF_SERVER.Migrations
                             Quantity = 6,
                             Title = "Cấu Trúc Dữ Liệu & Giải Thuật",
                             YearPublished = 2022
->>>>>>> 04a192a9da84c0a101cbca7c09f16aa4f16e9526
                         },
                         new
                         {
                             BookID = 5,
-<<<<<<< HEAD
-                            Author = "Sun Tzu",
-                            CategoryID = 1,
-                            Desctiption = "Ancient Chinese military treatise.",
-                            ImagePath = "Static/img/book/Laptrinh.jpg",
-                            Publisher = "Unknown",
-                            Quantity = 7,
-                            Title = "The Art of War",
-                            YearPublished = -500
-=======
                             Author = "Đỗ Văn Em",
                             CategoryID = 1,
                             Description = "Xây dựng website động bằng ASP.NET Core MVC.",
@@ -721,7 +1293,6 @@ namespace WPF_SERVER.Migrations
                             Quantity = 8,
                             Title = "Lịch Sử Nghệ Thuật Thế Giới",
                             YearPublished = 2017
->>>>>>> 04a192a9da84c0a101cbca7c09f16aa4f16e9526
                         });
                 });
 
@@ -763,322 +1334,177 @@ namespace WPF_SERVER.Migrations
                         new
                         {
                             CopyID = 1,
-<<<<<<< HEAD
-                            Barcode = "BC-001",
-                            BookID = 1,
-                            CreatedAt = new DateTime(2025, 1, 2, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Location = "Shelf-2",
-=======
                             Barcode = "BC-01-001",
                             BookID = 1,
                             CreatedAt = new DateTime(2025, 1, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Location = "Shelf 3",
->>>>>>> 04a192a9da84c0a101cbca7c09f16aa4f16e9526
                             Status = "Available"
                         },
                         new
                         {
                             CopyID = 2,
-<<<<<<< HEAD
-                            Barcode = "BC-002",
-                            BookID = 2,
-                            CreatedAt = new DateTime(2025, 1, 3, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Location = "Shelf-3",
-=======
                             Barcode = "BC-01-002",
                             BookID = 1,
                             CreatedAt = new DateTime(2025, 1, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Location = "Shelf 4",
->>>>>>> 04a192a9da84c0a101cbca7c09f16aa4f16e9526
                             Status = "Available"
                         },
                         new
                         {
                             CopyID = 3,
-<<<<<<< HEAD
-                            Barcode = "BC-003",
-                            BookID = 3,
-                            CreatedAt = new DateTime(2025, 1, 4, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Location = "Shelf-4",
-                            Status = "Borrowed"
-=======
                             Barcode = "BC-01-003",
                             BookID = 1,
                             CreatedAt = new DateTime(2025, 1, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Location = "Shelf 5",
                             Status = "Available"
->>>>>>> 04a192a9da84c0a101cbca7c09f16aa4f16e9526
                         },
                         new
                         {
                             CopyID = 4,
-<<<<<<< HEAD
-                            Barcode = "BC-004",
-                            BookID = 4,
-                            CreatedAt = new DateTime(2025, 1, 5, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Location = "Shelf-5",
-=======
                             Barcode = "BC-01-004",
                             BookID = 1,
                             CreatedAt = new DateTime(2025, 1, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Location = "Shelf 6",
->>>>>>> 04a192a9da84c0a101cbca7c09f16aa4f16e9526
                             Status = "Available"
                         },
                         new
                         {
                             CopyID = 5,
-<<<<<<< HEAD
-                            Barcode = "BC-005",
-                            BookID = 5,
-                            CreatedAt = new DateTime(2025, 1, 6, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Location = "Shelf-1",
-=======
                             Barcode = "BC-01-005",
                             BookID = 1,
                             CreatedAt = new DateTime(2025, 1, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Location = "Shelf 7",
->>>>>>> 04a192a9da84c0a101cbca7c09f16aa4f16e9526
                             Status = "Available"
                         },
                         new
                         {
                             CopyID = 6,
-<<<<<<< HEAD
-                            Barcode = "BC-006",
-                            BookID = 1,
-                            CreatedAt = new DateTime(2025, 1, 7, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Location = "Shelf-2",
-                            Status = "Borrowed"
-=======
                             Barcode = "BC-01-006",
                             BookID = 1,
                             CreatedAt = new DateTime(2025, 1, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Location = "Shelf 8",
                             Status = "Available"
->>>>>>> 04a192a9da84c0a101cbca7c09f16aa4f16e9526
                         },
                         new
                         {
                             CopyID = 7,
-<<<<<<< HEAD
-                            Barcode = "BC-007",
-                            BookID = 2,
-                            CreatedAt = new DateTime(2025, 1, 8, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Location = "Shelf-3",
-=======
                             Barcode = "BC-01-007",
                             BookID = 1,
                             CreatedAt = new DateTime(2025, 1, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Location = "Shelf 9",
->>>>>>> 04a192a9da84c0a101cbca7c09f16aa4f16e9526
                             Status = "Available"
                         },
                         new
                         {
                             CopyID = 8,
-<<<<<<< HEAD
-                            Barcode = "BC-008",
-                            BookID = 3,
-                            CreatedAt = new DateTime(2025, 1, 9, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Location = "Shelf-4",
-=======
                             Barcode = "BC-01-008",
                             BookID = 1,
                             CreatedAt = new DateTime(2025, 1, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Location = "Shelf 10",
->>>>>>> 04a192a9da84c0a101cbca7c09f16aa4f16e9526
                             Status = "Available"
                         },
                         new
                         {
                             CopyID = 9,
-<<<<<<< HEAD
-                            Barcode = "BC-009",
-                            BookID = 4,
-                            CreatedAt = new DateTime(2025, 1, 10, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Location = "Shelf-5",
-                            Status = "Borrowed"
-=======
                             Barcode = "BC-01-009",
                             BookID = 1,
                             CreatedAt = new DateTime(2025, 1, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Location = "Shelf 1",
                             Status = "Available"
->>>>>>> 04a192a9da84c0a101cbca7c09f16aa4f16e9526
                         },
                         new
                         {
                             CopyID = 10,
-<<<<<<< HEAD
-                            Barcode = "BC-010",
-                            BookID = 5,
-                            CreatedAt = new DateTime(2025, 1, 11, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Location = "Shelf-1",
-=======
                             Barcode = "BC-01-010",
                             BookID = 1,
                             CreatedAt = new DateTime(2025, 1, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Location = "Shelf 2",
->>>>>>> 04a192a9da84c0a101cbca7c09f16aa4f16e9526
                             Status = "Available"
                         },
                         new
                         {
                             CopyID = 11,
-<<<<<<< HEAD
-                            Barcode = "BC-011",
-                            BookID = 1,
-                            CreatedAt = new DateTime(2025, 1, 12, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Location = "Shelf-2",
-=======
                             Barcode = "BC-02-001",
                             BookID = 2,
                             CreatedAt = new DateTime(2025, 1, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Location = "Shelf 4",
->>>>>>> 04a192a9da84c0a101cbca7c09f16aa4f16e9526
                             Status = "Available"
                         },
                         new
                         {
                             CopyID = 12,
-<<<<<<< HEAD
-                            Barcode = "BC-012",
-                            BookID = 2,
-                            CreatedAt = new DateTime(2025, 1, 13, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Location = "Shelf-3",
-                            Status = "Borrowed"
-=======
                             Barcode = "BC-02-002",
                             BookID = 2,
                             CreatedAt = new DateTime(2025, 1, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Location = "Shelf 5",
                             Status = "Available"
->>>>>>> 04a192a9da84c0a101cbca7c09f16aa4f16e9526
                         },
                         new
                         {
                             CopyID = 13,
-<<<<<<< HEAD
-                            Barcode = "BC-013",
-                            BookID = 3,
-                            CreatedAt = new DateTime(2025, 1, 14, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Location = "Shelf-4",
-=======
                             Barcode = "BC-02-003",
                             BookID = 2,
                             CreatedAt = new DateTime(2025, 1, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Location = "Shelf 6",
->>>>>>> 04a192a9da84c0a101cbca7c09f16aa4f16e9526
                             Status = "Available"
                         },
                         new
                         {
                             CopyID = 14,
-<<<<<<< HEAD
-                            Barcode = "BC-014",
-                            BookID = 4,
-                            CreatedAt = new DateTime(2025, 1, 15, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Location = "Shelf-5",
-=======
                             Barcode = "BC-02-004",
                             BookID = 2,
                             CreatedAt = new DateTime(2025, 1, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Location = "Shelf 7",
->>>>>>> 04a192a9da84c0a101cbca7c09f16aa4f16e9526
                             Status = "Available"
                         },
                         new
                         {
                             CopyID = 15,
-<<<<<<< HEAD
-                            Barcode = "BC-015",
-                            BookID = 5,
-                            CreatedAt = new DateTime(2025, 1, 16, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Location = "Shelf-1",
-                            Status = "Borrowed"
-=======
                             Barcode = "BC-02-005",
                             BookID = 2,
                             CreatedAt = new DateTime(2025, 1, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Location = "Shelf 8",
                             Status = "Available"
->>>>>>> 04a192a9da84c0a101cbca7c09f16aa4f16e9526
                         },
                         new
                         {
                             CopyID = 16,
-<<<<<<< HEAD
-                            Barcode = "BC-016",
-                            BookID = 1,
-                            CreatedAt = new DateTime(2025, 1, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Location = "Shelf-2",
-=======
                             Barcode = "BC-02-006",
                             BookID = 2,
                             CreatedAt = new DateTime(2025, 1, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Location = "Shelf 9",
->>>>>>> 04a192a9da84c0a101cbca7c09f16aa4f16e9526
                             Status = "Available"
                         },
                         new
                         {
                             CopyID = 17,
-<<<<<<< HEAD
-                            Barcode = "BC-017",
-                            BookID = 2,
-                            CreatedAt = new DateTime(2025, 1, 18, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Location = "Shelf-3",
-=======
                             Barcode = "BC-02-007",
                             BookID = 2,
                             CreatedAt = new DateTime(2025, 1, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Location = "Shelf 10",
->>>>>>> 04a192a9da84c0a101cbca7c09f16aa4f16e9526
                             Status = "Available"
                         },
                         new
                         {
                             CopyID = 18,
-<<<<<<< HEAD
-                            Barcode = "BC-018",
-                            BookID = 3,
-                            CreatedAt = new DateTime(2025, 1, 19, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Location = "Shelf-4",
-                            Status = "Borrowed"
-=======
                             Barcode = "BC-02-008",
                             BookID = 2,
                             CreatedAt = new DateTime(2025, 1, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Location = "Shelf 1",
                             Status = "Available"
->>>>>>> 04a192a9da84c0a101cbca7c09f16aa4f16e9526
                         },
                         new
                         {
                             CopyID = 19,
-<<<<<<< HEAD
-                            Barcode = "BC-019",
-                            BookID = 4,
-                            CreatedAt = new DateTime(2025, 1, 20, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Location = "Shelf-5",
-=======
                             Barcode = "BC-02-009",
                             BookID = 2,
                             CreatedAt = new DateTime(2025, 1, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Location = "Shelf 2",
->>>>>>> 04a192a9da84c0a101cbca7c09f16aa4f16e9526
                             Status = "Available"
                         },
                         new
                         {
                             CopyID = 20,
-<<<<<<< HEAD
-                            Barcode = "BC-020",
-                            BookID = 5,
-                            CreatedAt = new DateTime(2025, 1, 21, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Location = "Shelf-1",
-=======
                             Barcode = "BC-02-010",
                             BookID = 2,
                             CreatedAt = new DateTime(2025, 1, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
@@ -6087,798 +6513,7 @@ namespace WPF_SERVER.Migrations
                             BookID = 50,
                             CreatedAt = new DateTime(2025, 1, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Location = "Shelf 9",
->>>>>>> 04a192a9da84c0a101cbca7c09f16aa4f16e9526
                             Status = "Available"
-                        });
-                });
-
-            modelBuilder.Entity("WPF_SERVER.Models.BorrowCard", b =>
-                {
-                    b.Property<int>("BorrowID")
-                        .ValueGeneratedOnAdd()
-                        .HasColumnType("int");
-
-                    SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("BorrowID"));
-
-<<<<<<< HEAD
-                    b.Property<int?>("BookID")
-=======
-                    b.Property<int>("BookID")
->>>>>>> 04a192a9da84c0a101cbca7c09f16aa4f16e9526
-                        .HasColumnType("int");
-
-                    b.Property<DateTime>("BorrowDate")
-                        .HasColumnType("datetime2");
-
-                    b.Property<int>("CardID")
-                        .HasColumnType("int");
-
-                    b.Property<int>("CopyID")
-                        .HasColumnType("int");
-
-                    b.Property<DateTime>("DueDate")
-                        .HasColumnType("datetime2");
-
-                    b.Property<DateTime?>("ReturnDate")
-                        .HasColumnType("datetime2");
-
-                    b.Property<string>("Status")
-                        .IsRequired()
-                        .HasMaxLength(20)
-                        .HasColumnType("nvarchar(20)");
-
-                    b.HasKey("BorrowID");
-
-                    b.HasIndex("BookID");
-
-                    b.HasIndex("CardID");
-
-                    b.HasIndex("CopyID");
-
-                    b.ToTable("BorrowCards");
-
-                    b.HasData(
-                        new
-                        {
-                            BorrowID = 1,
-<<<<<<< HEAD
-                            BorrowDate = new DateTime(2025, 2, 2, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            CardID = 1,
-                            CopyID = 1,
-                            DueDate = new DateTime(2025, 3, 2, 0, 0, 0, 0, DateTimeKind.Unspecified),
-=======
-                            BookID = 1,
-                            BorrowDate = new DateTime(2025, 1, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            CardID = 1,
-                            CopyID = 1,
-                            DueDate = new DateTime(2025, 1, 15, 0, 0, 0, 0, DateTimeKind.Unspecified),
->>>>>>> 04a192a9da84c0a101cbca7c09f16aa4f16e9526
-                            Status = "Borrowed"
-                        },
-                        new
-                        {
-                            BorrowID = 2,
-<<<<<<< HEAD
-                            BorrowDate = new DateTime(2025, 2, 3, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            CardID = 2,
-                            CopyID = 2,
-                            DueDate = new DateTime(2025, 3, 3, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            ReturnDate = new DateTime(2025, 3, 3, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Status = "Returned"
-=======
-                            BookID = 2,
-                            BorrowDate = new DateTime(2025, 1, 2, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            CardID = 2,
-                            CopyID = 2,
-                            DueDate = new DateTime(2025, 1, 16, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Status = "Borrowed"
->>>>>>> 04a192a9da84c0a101cbca7c09f16aa4f16e9526
-                        },
-                        new
-                        {
-                            BorrowID = 3,
-<<<<<<< HEAD
-                            BorrowDate = new DateTime(2025, 2, 4, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            CardID = 3,
-                            CopyID = 3,
-                            DueDate = new DateTime(2025, 3, 4, 0, 0, 0, 0, DateTimeKind.Unspecified),
-=======
-                            BookID = 3,
-                            BorrowDate = new DateTime(2025, 1, 3, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            CardID = 3,
-                            CopyID = 3,
-                            DueDate = new DateTime(2025, 1, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
->>>>>>> 04a192a9da84c0a101cbca7c09f16aa4f16e9526
-                            Status = "Borrowed"
-                        },
-                        new
-                        {
-                            BorrowID = 4,
-<<<<<<< HEAD
-                            BorrowDate = new DateTime(2025, 2, 5, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            CardID = 4,
-                            CopyID = 4,
-                            DueDate = new DateTime(2025, 3, 5, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            ReturnDate = new DateTime(2025, 3, 5, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Status = "Returned"
-=======
-                            BookID = 4,
-                            BorrowDate = new DateTime(2025, 1, 4, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            CardID = 4,
-                            CopyID = 4,
-                            DueDate = new DateTime(2025, 1, 18, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Status = "Borrowed"
->>>>>>> 04a192a9da84c0a101cbca7c09f16aa4f16e9526
-                        },
-                        new
-                        {
-                            BorrowID = 5,
-<<<<<<< HEAD
-                            BorrowDate = new DateTime(2025, 2, 6, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            CardID = 5,
-                            CopyID = 5,
-                            DueDate = new DateTime(2025, 3, 6, 0, 0, 0, 0, DateTimeKind.Unspecified),
-=======
-                            BookID = 5,
-                            BorrowDate = new DateTime(2025, 1, 5, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            CardID = 5,
-                            CopyID = 5,
-                            DueDate = new DateTime(2025, 1, 19, 0, 0, 0, 0, DateTimeKind.Unspecified),
->>>>>>> 04a192a9da84c0a101cbca7c09f16aa4f16e9526
-                            Status = "Borrowed"
-                        },
-                        new
-                        {
-                            BorrowID = 6,
-<<<<<<< HEAD
-                            BorrowDate = new DateTime(2025, 2, 7, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            CardID = 6,
-                            CopyID = 6,
-                            DueDate = new DateTime(2025, 3, 7, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            ReturnDate = new DateTime(2025, 3, 7, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Status = "Returned"
-=======
-                            BookID = 6,
-                            BorrowDate = new DateTime(2025, 1, 6, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            CardID = 6,
-                            CopyID = 6,
-                            DueDate = new DateTime(2025, 1, 20, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Status = "Borrowed"
->>>>>>> 04a192a9da84c0a101cbca7c09f16aa4f16e9526
-                        },
-                        new
-                        {
-                            BorrowID = 7,
-<<<<<<< HEAD
-                            BorrowDate = new DateTime(2025, 2, 8, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            CardID = 7,
-                            CopyID = 7,
-                            DueDate = new DateTime(2025, 3, 8, 0, 0, 0, 0, DateTimeKind.Unspecified),
-=======
-                            BookID = 7,
-                            BorrowDate = new DateTime(2025, 1, 7, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            CardID = 7,
-                            CopyID = 7,
-                            DueDate = new DateTime(2025, 1, 21, 0, 0, 0, 0, DateTimeKind.Unspecified),
->>>>>>> 04a192a9da84c0a101cbca7c09f16aa4f16e9526
-                            Status = "Borrowed"
-                        },
-                        new
-                        {
-                            BorrowID = 8,
-<<<<<<< HEAD
-                            BorrowDate = new DateTime(2025, 2, 9, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            CardID = 8,
-                            CopyID = 8,
-                            DueDate = new DateTime(2025, 3, 9, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            ReturnDate = new DateTime(2025, 3, 9, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Status = "Returned"
-=======
-                            BookID = 8,
-                            BorrowDate = new DateTime(2025, 1, 8, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            CardID = 8,
-                            CopyID = 8,
-                            DueDate = new DateTime(2025, 1, 22, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Status = "Borrowed"
->>>>>>> 04a192a9da84c0a101cbca7c09f16aa4f16e9526
-                        },
-                        new
-                        {
-                            BorrowID = 9,
-<<<<<<< HEAD
-                            BorrowDate = new DateTime(2025, 2, 10, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            CardID = 9,
-                            CopyID = 9,
-                            DueDate = new DateTime(2025, 3, 10, 0, 0, 0, 0, DateTimeKind.Unspecified),
-=======
-                            BookID = 9,
-                            BorrowDate = new DateTime(2025, 1, 9, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            CardID = 9,
-                            CopyID = 9,
-                            DueDate = new DateTime(2025, 1, 23, 0, 0, 0, 0, DateTimeKind.Unspecified),
->>>>>>> 04a192a9da84c0a101cbca7c09f16aa4f16e9526
-                            Status = "Borrowed"
-                        },
-                        new
-                        {
-                            BorrowID = 10,
-<<<<<<< HEAD
-                            BorrowDate = new DateTime(2025, 2, 11, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            CardID = 10,
-                            CopyID = 10,
-                            DueDate = new DateTime(2025, 3, 11, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            ReturnDate = new DateTime(2025, 3, 11, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Status = "Returned"
-                        },
-                        new
-                        {
-                            BorrowID = 11,
-                            BorrowDate = new DateTime(2025, 2, 12, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            CardID = 11,
-                            CopyID = 11,
-                            DueDate = new DateTime(2025, 3, 12, 0, 0, 0, 0, DateTimeKind.Unspecified),
-=======
-                            BookID = 10,
-                            BorrowDate = new DateTime(2025, 1, 10, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            CardID = 10,
-                            CopyID = 10,
-                            DueDate = new DateTime(2025, 1, 24, 0, 0, 0, 0, DateTimeKind.Unspecified),
->>>>>>> 04a192a9da84c0a101cbca7c09f16aa4f16e9526
-                            Status = "Borrowed"
-                        },
-                        new
-                        {
-<<<<<<< HEAD
-                            BorrowID = 12,
-                            BorrowDate = new DateTime(2025, 2, 13, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            CardID = 12,
-                            CopyID = 12,
-                            DueDate = new DateTime(2025, 3, 13, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            ReturnDate = new DateTime(2025, 3, 13, 0, 0, 0, 0, DateTimeKind.Unspecified),
-=======
-                            BorrowID = 11,
-                            BookID = 11,
-                            BorrowDate = new DateTime(2025, 1, 11, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            CardID = 1,
-                            CopyID = 11,
-                            DueDate = new DateTime(2025, 1, 25, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            ReturnDate = new DateTime(2025, 1, 20, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Status = "Returned"
-                        },
-                        new
-                        {
-                            BorrowID = 12,
-                            BookID = 12,
-                            BorrowDate = new DateTime(2025, 1, 12, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            CardID = 2,
-                            CopyID = 12,
-                            DueDate = new DateTime(2025, 1, 26, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            ReturnDate = new DateTime(2025, 1, 24, 0, 0, 0, 0, DateTimeKind.Unspecified),
->>>>>>> 04a192a9da84c0a101cbca7c09f16aa4f16e9526
-                            Status = "Returned"
-                        },
-                        new
-                        {
-                            BorrowID = 13,
-<<<<<<< HEAD
-                            BorrowDate = new DateTime(2025, 2, 14, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            CardID = 13,
-                            CopyID = 13,
-                            DueDate = new DateTime(2025, 3, 14, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Status = "Borrowed"
-=======
-                            BookID = 13,
-                            BorrowDate = new DateTime(2025, 1, 13, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            CardID = 3,
-                            CopyID = 13,
-                            DueDate = new DateTime(2025, 1, 27, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            ReturnDate = new DateTime(2025, 1, 25, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Status = "Returned"
->>>>>>> 04a192a9da84c0a101cbca7c09f16aa4f16e9526
-                        },
-                        new
-                        {
-                            BorrowID = 14,
-<<<<<<< HEAD
-                            BorrowDate = new DateTime(2025, 2, 15, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            CardID = 14,
-                            CopyID = 14,
-                            DueDate = new DateTime(2025, 3, 15, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            ReturnDate = new DateTime(2025, 3, 15, 0, 0, 0, 0, DateTimeKind.Unspecified),
-=======
-                            BookID = 14,
-                            BorrowDate = new DateTime(2025, 1, 14, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            CardID = 4,
-                            CopyID = 14,
-                            DueDate = new DateTime(2025, 1, 28, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            ReturnDate = new DateTime(2025, 1, 26, 0, 0, 0, 0, DateTimeKind.Unspecified),
->>>>>>> 04a192a9da84c0a101cbca7c09f16aa4f16e9526
-                            Status = "Returned"
-                        },
-                        new
-                        {
-                            BorrowID = 15,
-<<<<<<< HEAD
-                            BorrowDate = new DateTime(2025, 2, 16, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            CardID = 15,
-                            CopyID = 15,
-                            DueDate = new DateTime(2025, 3, 16, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Status = "Borrowed"
-=======
-                            BookID = 15,
-                            BorrowDate = new DateTime(2025, 1, 15, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            CardID = 5,
-                            CopyID = 15,
-                            DueDate = new DateTime(2025, 1, 29, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            ReturnDate = new DateTime(2025, 1, 27, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Status = "Returned"
->>>>>>> 04a192a9da84c0a101cbca7c09f16aa4f16e9526
-                        },
-                        new
-                        {
-                            BorrowID = 16,
-<<<<<<< HEAD
-                            BorrowDate = new DateTime(2025, 2, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            CardID = 16,
-                            CopyID = 16,
-                            DueDate = new DateTime(2025, 3, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            ReturnDate = new DateTime(2025, 3, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-=======
-                            BookID = 16,
-                            BorrowDate = new DateTime(2025, 1, 16, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            CardID = 6,
-                            CopyID = 16,
-                            DueDate = new DateTime(2025, 1, 30, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            ReturnDate = new DateTime(2025, 1, 28, 0, 0, 0, 0, DateTimeKind.Unspecified),
->>>>>>> 04a192a9da84c0a101cbca7c09f16aa4f16e9526
-                            Status = "Returned"
-                        },
-                        new
-                        {
-                            BorrowID = 17,
-<<<<<<< HEAD
-                            BorrowDate = new DateTime(2025, 2, 18, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            CardID = 17,
-                            CopyID = 17,
-                            DueDate = new DateTime(2025, 3, 18, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Status = "Borrowed"
-=======
-                            BookID = 17,
-                            BorrowDate = new DateTime(2025, 1, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            CardID = 7,
-                            CopyID = 17,
-                            DueDate = new DateTime(2025, 1, 31, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            ReturnDate = new DateTime(2025, 1, 29, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Status = "Returned"
->>>>>>> 04a192a9da84c0a101cbca7c09f16aa4f16e9526
-                        },
-                        new
-                        {
-                            BorrowID = 18,
-<<<<<<< HEAD
-                            BorrowDate = new DateTime(2025, 2, 19, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            CardID = 18,
-                            CopyID = 18,
-                            DueDate = new DateTime(2025, 3, 19, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            ReturnDate = new DateTime(2025, 3, 19, 0, 0, 0, 0, DateTimeKind.Unspecified),
-=======
-                            BookID = 18,
-                            BorrowDate = new DateTime(2025, 1, 18, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            CardID = 8,
-                            CopyID = 18,
-                            DueDate = new DateTime(2025, 2, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            ReturnDate = new DateTime(2025, 1, 30, 0, 0, 0, 0, DateTimeKind.Unspecified),
->>>>>>> 04a192a9da84c0a101cbca7c09f16aa4f16e9526
-                            Status = "Returned"
-                        },
-                        new
-                        {
-                            BorrowID = 19,
-<<<<<<< HEAD
-                            BorrowDate = new DateTime(2025, 2, 20, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            CardID = 19,
-                            CopyID = 19,
-                            DueDate = new DateTime(2025, 3, 20, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Status = "Borrowed"
-=======
-                            BookID = 19,
-                            BorrowDate = new DateTime(2025, 1, 19, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            CardID = 9,
-                            CopyID = 19,
-                            DueDate = new DateTime(2025, 2, 2, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            ReturnDate = new DateTime(2025, 1, 31, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Status = "Returned"
->>>>>>> 04a192a9da84c0a101cbca7c09f16aa4f16e9526
-                        },
-                        new
-                        {
-                            BorrowID = 20,
-<<<<<<< HEAD
-                            BorrowDate = new DateTime(2025, 2, 21, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            CardID = 20,
-                            CopyID = 20,
-                            DueDate = new DateTime(2025, 3, 21, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            ReturnDate = new DateTime(2025, 3, 21, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Status = "Returned"
-=======
-                            BookID = 20,
-                            BorrowDate = new DateTime(2025, 1, 20, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            CardID = 10,
-                            CopyID = 20,
-                            DueDate = new DateTime(2025, 2, 3, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            ReturnDate = new DateTime(2025, 2, 2, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Status = "Returned"
-                        },
-                        new
-                        {
-                            BorrowID = 21,
-                            BookID = 21,
-                            BorrowDate = new DateTime(2024, 12, 20, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            CardID = 11,
-                            CopyID = 21,
-                            DueDate = new DateTime(2025, 1, 3, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Status = "Overdue"
-                        },
-                        new
-                        {
-                            BorrowID = 22,
-                            BookID = 22,
-                            BorrowDate = new DateTime(2024, 12, 21, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            CardID = 12,
-                            CopyID = 22,
-                            DueDate = new DateTime(2025, 1, 4, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Status = "Overdue"
-                        },
-                        new
-                        {
-                            BorrowID = 23,
-                            BookID = 23,
-                            BorrowDate = new DateTime(2024, 12, 22, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            CardID = 13,
-                            CopyID = 23,
-                            DueDate = new DateTime(2025, 1, 5, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Status = "Overdue"
-                        },
-                        new
-                        {
-                            BorrowID = 24,
-                            BookID = 24,
-                            BorrowDate = new DateTime(2024, 12, 23, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            CardID = 14,
-                            CopyID = 24,
-                            DueDate = new DateTime(2025, 1, 6, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Status = "Overdue"
-                        },
-                        new
-                        {
-                            BorrowID = 25,
-                            BookID = 25,
-                            BorrowDate = new DateTime(2024, 12, 24, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            CardID = 15,
-                            CopyID = 25,
-                            DueDate = new DateTime(2025, 1, 7, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Status = "Overdue"
-                        },
-                        new
-                        {
-                            BorrowID = 26,
-                            BookID = 26,
-                            BorrowDate = new DateTime(2024, 12, 25, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            CardID = 16,
-                            CopyID = 26,
-                            DueDate = new DateTime(2025, 1, 8, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Status = "Overdue"
-                        },
-                        new
-                        {
-                            BorrowID = 27,
-                            BookID = 27,
-                            BorrowDate = new DateTime(2024, 12, 26, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            CardID = 17,
-                            CopyID = 27,
-                            DueDate = new DateTime(2025, 1, 9, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Status = "Overdue"
-                        },
-                        new
-                        {
-                            BorrowID = 28,
-                            BookID = 28,
-                            BorrowDate = new DateTime(2024, 12, 27, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            CardID = 18,
-                            CopyID = 28,
-                            DueDate = new DateTime(2025, 1, 10, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Status = "Overdue"
-                        },
-                        new
-                        {
-                            BorrowID = 29,
-                            BookID = 29,
-                            BorrowDate = new DateTime(2024, 12, 28, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            CardID = 19,
-                            CopyID = 29,
-                            DueDate = new DateTime(2025, 1, 11, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Status = "Overdue"
-                        },
-                        new
-                        {
-                            BorrowID = 30,
-                            BookID = 30,
-                            BorrowDate = new DateTime(2024, 12, 29, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            CardID = 20,
-                            CopyID = 30,
-                            DueDate = new DateTime(2025, 1, 12, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Status = "Overdue"
-                        },
-                        new
-                        {
-                            BorrowID = 31,
-                            BookID = 31,
-                            BorrowDate = new DateTime(2025, 2, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            CardID = 21,
-                            CopyID = 31,
-                            DueDate = new DateTime(2025, 2, 15, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Status = "Borrowed"
-                        },
-                        new
-                        {
-                            BorrowID = 32,
-                            BookID = 32,
-                            BorrowDate = new DateTime(2025, 2, 2, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            CardID = 22,
-                            CopyID = 32,
-                            DueDate = new DateTime(2025, 2, 16, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Status = "Borrowed"
-                        },
-                        new
-                        {
-                            BorrowID = 33,
-                            BookID = 33,
-                            BorrowDate = new DateTime(2025, 2, 3, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            CardID = 23,
-                            CopyID = 33,
-                            DueDate = new DateTime(2025, 2, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Status = "Borrowed"
-                        },
-                        new
-                        {
-                            BorrowID = 34,
-                            BookID = 34,
-                            BorrowDate = new DateTime(2025, 2, 4, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            CardID = 24,
-                            CopyID = 34,
-                            DueDate = new DateTime(2025, 2, 18, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Status = "Borrowed"
-                        },
-                        new
-                        {
-                            BorrowID = 35,
-                            BookID = 35,
-                            BorrowDate = new DateTime(2025, 2, 5, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            CardID = 25,
-                            CopyID = 35,
-                            DueDate = new DateTime(2025, 2, 19, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Status = "Borrowed"
-                        },
-                        new
-                        {
-                            BorrowID = 36,
-                            BookID = 36,
-                            BorrowDate = new DateTime(2025, 2, 6, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            CardID = 26,
-                            CopyID = 36,
-                            DueDate = new DateTime(2025, 2, 20, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Status = "Borrowed"
-                        },
-                        new
-                        {
-                            BorrowID = 37,
-                            BookID = 37,
-                            BorrowDate = new DateTime(2025, 2, 7, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            CardID = 27,
-                            CopyID = 37,
-                            DueDate = new DateTime(2025, 2, 21, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Status = "Borrowed"
-                        },
-                        new
-                        {
-                            BorrowID = 38,
-                            BookID = 38,
-                            BorrowDate = new DateTime(2025, 2, 8, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            CardID = 28,
-                            CopyID = 38,
-                            DueDate = new DateTime(2025, 2, 22, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Status = "Borrowed"
-                        },
-                        new
-                        {
-                            BorrowID = 39,
-                            BookID = 39,
-                            BorrowDate = new DateTime(2025, 2, 9, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            CardID = 29,
-                            CopyID = 39,
-                            DueDate = new DateTime(2025, 2, 23, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Status = "Borrowed"
-                        },
-                        new
-                        {
-                            BorrowID = 40,
-                            BookID = 40,
-                            BorrowDate = new DateTime(2025, 2, 10, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            CardID = 30,
-                            CopyID = 40,
-                            DueDate = new DateTime(2025, 2, 24, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Status = "Borrowed"
-                        },
-                        new
-                        {
-                            BorrowID = 41,
-                            BookID = 41,
-                            BorrowDate = new DateTime(2025, 2, 11, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            CardID = 31,
-                            CopyID = 41,
-                            DueDate = new DateTime(2025, 2, 25, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            ReturnDate = new DateTime(2025, 2, 20, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Status = "Returned"
-                        },
-                        new
-                        {
-                            BorrowID = 42,
-                            BookID = 42,
-                            BorrowDate = new DateTime(2025, 2, 12, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            CardID = 32,
-                            CopyID = 42,
-                            DueDate = new DateTime(2025, 2, 26, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            ReturnDate = new DateTime(2025, 2, 22, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Status = "Returned"
-                        },
-                        new
-                        {
-                            BorrowID = 43,
-                            BookID = 43,
-                            BorrowDate = new DateTime(2025, 2, 13, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            CardID = 33,
-                            CopyID = 43,
-                            DueDate = new DateTime(2025, 2, 27, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            ReturnDate = new DateTime(2025, 2, 24, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Status = "Returned"
-                        },
-                        new
-                        {
-                            BorrowID = 44,
-                            BookID = 44,
-                            BorrowDate = new DateTime(2025, 2, 14, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            CardID = 34,
-                            CopyID = 44,
-                            DueDate = new DateTime(2025, 2, 28, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            ReturnDate = new DateTime(2025, 2, 26, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Status = "Returned"
-                        },
-                        new
-                        {
-                            BorrowID = 45,
-                            BookID = 45,
-                            BorrowDate = new DateTime(2025, 2, 15, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            CardID = 35,
-                            CopyID = 45,
-                            DueDate = new DateTime(2025, 3, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            ReturnDate = new DateTime(2025, 2, 27, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Status = "Returned"
-                        },
-                        new
-                        {
-                            BorrowID = 46,
-                            BookID = 46,
-                            BorrowDate = new DateTime(2025, 2, 16, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            CardID = 36,
-                            CopyID = 46,
-                            DueDate = new DateTime(2025, 3, 2, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            ReturnDate = new DateTime(2025, 2, 28, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Status = "Returned"
-                        },
-                        new
-                        {
-                            BorrowID = 47,
-                            BookID = 47,
-                            BorrowDate = new DateTime(2025, 2, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            CardID = 37,
-                            CopyID = 47,
-                            DueDate = new DateTime(2025, 3, 3, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            ReturnDate = new DateTime(2025, 3, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Status = "Returned"
-                        },
-                        new
-                        {
-                            BorrowID = 48,
-                            BookID = 48,
-                            BorrowDate = new DateTime(2025, 2, 18, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            CardID = 38,
-                            CopyID = 48,
-                            DueDate = new DateTime(2025, 3, 4, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            ReturnDate = new DateTime(2025, 3, 2, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Status = "Returned"
-                        },
-                        new
-                        {
-                            BorrowID = 49,
-                            BookID = 49,
-                            BorrowDate = new DateTime(2025, 2, 19, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            CardID = 39,
-                            CopyID = 49,
-                            DueDate = new DateTime(2025, 3, 5, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            ReturnDate = new DateTime(2025, 3, 3, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Status = "Returned"
-                        },
-                        new
-                        {
-                            BorrowID = 50,
-                            BookID = 50,
-                            BorrowDate = new DateTime(2025, 2, 20, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            CardID = 40,
-                            CopyID = 50,
-                            DueDate = new DateTime(2025, 3, 6, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            ReturnDate = new DateTime(2025, 3, 4, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Status = "Returned"
-                        },
-                        new
-                        {
-                            BorrowID = 51,
-                            BookID = 1,
-                            BorrowDate = new DateTime(2025, 1, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            CardID = 41,
-                            CopyID = 51,
-                            DueDate = new DateTime(2025, 1, 15, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Status = "Overdue"
-                        },
-                        new
-                        {
-                            BorrowID = 52,
-                            BookID = 2,
-                            BorrowDate = new DateTime(2025, 1, 2, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            CardID = 42,
-                            CopyID = 52,
-                            DueDate = new DateTime(2025, 1, 16, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Status = "Overdue"
-                        },
-                        new
-                        {
-                            BorrowID = 53,
-                            BookID = 3,
-                            BorrowDate = new DateTime(2025, 1, 3, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            CardID = 43,
-                            CopyID = 53,
-                            DueDate = new DateTime(2025, 1, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Status = "Overdue"
-                        },
-                        new
-                        {
-                            BorrowID = 54,
-                            BookID = 4,
-                            BorrowDate = new DateTime(2025, 1, 4, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            CardID = 44,
-                            CopyID = 54,
-                            DueDate = new DateTime(2025, 1, 18, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Status = "Overdue"
-                        },
-                        new
-                        {
-                            BorrowID = 55,
-                            BookID = 5,
-                            BorrowDate = new DateTime(2025, 1, 5, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            CardID = 45,
-                            CopyID = 55,
-                            DueDate = new DateTime(2025, 1, 19, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Status = "Overdue"
-                        },
-                        new
-                        {
-                            BorrowID = 56,
-                            BookID = 6,
-                            BorrowDate = new DateTime(2025, 1, 6, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            CardID = 46,
-                            CopyID = 56,
-                            DueDate = new DateTime(2025, 1, 20, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Status = "Overdue"
->>>>>>> 04a192a9da84c0a101cbca7c09f16aa4f16e9526
                         });
                 });
 
@@ -6914,253 +6549,125 @@ namespace WPF_SERVER.Migrations
                         new
                         {
                             CardID = 1,
-<<<<<<< HEAD
-                            ExpiryDate = new DateTime(2026, 1, 6, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            IssueDate = new DateTime(2025, 1, 6, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Status = "Active",
-                            UserID = 1
-                        },
-                        new
-                        {
-                            CardID = 2,
-                            ExpiryDate = new DateTime(2026, 1, 7, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            IssueDate = new DateTime(2025, 1, 7, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Status = "Active",
-                            UserID = 2
-                        },
-                        new
-                        {
-                            CardID = 3,
-                            ExpiryDate = new DateTime(2026, 1, 8, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            IssueDate = new DateTime(2025, 1, 8, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Status = "Active",
-                            UserID = 3
-                        },
-                        new
-                        {
-                            CardID = 4,
-                            ExpiryDate = new DateTime(2026, 1, 9, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            IssueDate = new DateTime(2025, 1, 9, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Status = "Active",
-                            UserID = 4
-                        },
-                        new
-                        {
-                            CardID = 5,
-                            ExpiryDate = new DateTime(2026, 1, 10, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            IssueDate = new DateTime(2025, 1, 10, 0, 0, 0, 0, DateTimeKind.Unspecified),
-=======
                             ExpiryDate = new DateTime(2026, 1, 5, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             IssueDate = new DateTime(2025, 1, 5, 0, 0, 0, 0, DateTimeKind.Unspecified),
->>>>>>> 04a192a9da84c0a101cbca7c09f16aa4f16e9526
                             Status = "Active",
                             UserID = 5
                         },
                         new
                         {
-<<<<<<< HEAD
-                            CardID = 6,
-                            ExpiryDate = new DateTime(2026, 1, 11, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            IssueDate = new DateTime(2025, 1, 11, 0, 0, 0, 0, DateTimeKind.Unspecified),
-=======
                             CardID = 2,
                             ExpiryDate = new DateTime(2026, 1, 6, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             IssueDate = new DateTime(2025, 1, 6, 0, 0, 0, 0, DateTimeKind.Unspecified),
->>>>>>> 04a192a9da84c0a101cbca7c09f16aa4f16e9526
                             Status = "Active",
                             UserID = 6
                         },
                         new
                         {
-<<<<<<< HEAD
-                            CardID = 7,
-                            ExpiryDate = new DateTime(2026, 1, 12, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            IssueDate = new DateTime(2025, 1, 12, 0, 0, 0, 0, DateTimeKind.Unspecified),
-=======
                             CardID = 3,
                             ExpiryDate = new DateTime(2026, 1, 7, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             IssueDate = new DateTime(2025, 1, 7, 0, 0, 0, 0, DateTimeKind.Unspecified),
->>>>>>> 04a192a9da84c0a101cbca7c09f16aa4f16e9526
                             Status = "Active",
                             UserID = 7
                         },
                         new
                         {
-<<<<<<< HEAD
-                            CardID = 8,
-                            ExpiryDate = new DateTime(2026, 1, 13, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            IssueDate = new DateTime(2025, 1, 13, 0, 0, 0, 0, DateTimeKind.Unspecified),
-=======
                             CardID = 4,
                             ExpiryDate = new DateTime(2026, 1, 8, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             IssueDate = new DateTime(2025, 1, 8, 0, 0, 0, 0, DateTimeKind.Unspecified),
->>>>>>> 04a192a9da84c0a101cbca7c09f16aa4f16e9526
                             Status = "Active",
                             UserID = 8
                         },
                         new
                         {
-<<<<<<< HEAD
-                            CardID = 9,
-                            ExpiryDate = new DateTime(2026, 1, 14, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            IssueDate = new DateTime(2025, 1, 14, 0, 0, 0, 0, DateTimeKind.Unspecified),
-=======
                             CardID = 5,
                             ExpiryDate = new DateTime(2026, 1, 9, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             IssueDate = new DateTime(2025, 1, 9, 0, 0, 0, 0, DateTimeKind.Unspecified),
->>>>>>> 04a192a9da84c0a101cbca7c09f16aa4f16e9526
                             Status = "Active",
                             UserID = 9
                         },
                         new
                         {
-<<<<<<< HEAD
-                            CardID = 10,
-                            ExpiryDate = new DateTime(2026, 1, 15, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            IssueDate = new DateTime(2025, 1, 15, 0, 0, 0, 0, DateTimeKind.Unspecified),
-=======
                             CardID = 6,
                             ExpiryDate = new DateTime(2026, 1, 10, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             IssueDate = new DateTime(2025, 1, 10, 0, 0, 0, 0, DateTimeKind.Unspecified),
->>>>>>> 04a192a9da84c0a101cbca7c09f16aa4f16e9526
                             Status = "Active",
                             UserID = 10
                         },
                         new
                         {
-<<<<<<< HEAD
-                            CardID = 11,
-                            ExpiryDate = new DateTime(2026, 1, 16, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            IssueDate = new DateTime(2025, 1, 16, 0, 0, 0, 0, DateTimeKind.Unspecified),
-=======
                             CardID = 7,
                             ExpiryDate = new DateTime(2026, 1, 11, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             IssueDate = new DateTime(2025, 1, 11, 0, 0, 0, 0, DateTimeKind.Unspecified),
->>>>>>> 04a192a9da84c0a101cbca7c09f16aa4f16e9526
                             Status = "Active",
                             UserID = 11
                         },
                         new
                         {
-<<<<<<< HEAD
-                            CardID = 12,
-                            ExpiryDate = new DateTime(2026, 1, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            IssueDate = new DateTime(2025, 1, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-=======
                             CardID = 8,
                             ExpiryDate = new DateTime(2026, 1, 12, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             IssueDate = new DateTime(2025, 1, 12, 0, 0, 0, 0, DateTimeKind.Unspecified),
->>>>>>> 04a192a9da84c0a101cbca7c09f16aa4f16e9526
                             Status = "Active",
                             UserID = 12
                         },
                         new
                         {
-<<<<<<< HEAD
-                            CardID = 13,
-                            ExpiryDate = new DateTime(2026, 1, 18, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            IssueDate = new DateTime(2025, 1, 18, 0, 0, 0, 0, DateTimeKind.Unspecified),
-=======
                             CardID = 9,
                             ExpiryDate = new DateTime(2026, 1, 13, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             IssueDate = new DateTime(2025, 1, 13, 0, 0, 0, 0, DateTimeKind.Unspecified),
->>>>>>> 04a192a9da84c0a101cbca7c09f16aa4f16e9526
                             Status = "Active",
                             UserID = 13
                         },
                         new
                         {
-<<<<<<< HEAD
-                            CardID = 14,
-                            ExpiryDate = new DateTime(2026, 1, 19, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            IssueDate = new DateTime(2025, 1, 19, 0, 0, 0, 0, DateTimeKind.Unspecified),
-=======
                             CardID = 10,
                             ExpiryDate = new DateTime(2026, 1, 14, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             IssueDate = new DateTime(2025, 1, 14, 0, 0, 0, 0, DateTimeKind.Unspecified),
->>>>>>> 04a192a9da84c0a101cbca7c09f16aa4f16e9526
                             Status = "Active",
                             UserID = 14
                         },
                         new
                         {
-<<<<<<< HEAD
-                            CardID = 15,
-                            ExpiryDate = new DateTime(2026, 1, 20, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            IssueDate = new DateTime(2025, 1, 20, 0, 0, 0, 0, DateTimeKind.Unspecified),
-=======
                             CardID = 11,
                             ExpiryDate = new DateTime(2026, 1, 15, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             IssueDate = new DateTime(2025, 1, 15, 0, 0, 0, 0, DateTimeKind.Unspecified),
->>>>>>> 04a192a9da84c0a101cbca7c09f16aa4f16e9526
                             Status = "Active",
                             UserID = 15
                         },
                         new
                         {
-<<<<<<< HEAD
-                            CardID = 16,
-                            ExpiryDate = new DateTime(2026, 1, 21, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            IssueDate = new DateTime(2025, 1, 21, 0, 0, 0, 0, DateTimeKind.Unspecified),
-=======
                             CardID = 12,
                             ExpiryDate = new DateTime(2026, 1, 16, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             IssueDate = new DateTime(2025, 1, 16, 0, 0, 0, 0, DateTimeKind.Unspecified),
->>>>>>> 04a192a9da84c0a101cbca7c09f16aa4f16e9526
                             Status = "Active",
                             UserID = 16
                         },
                         new
                         {
-<<<<<<< HEAD
-                            CardID = 17,
-                            ExpiryDate = new DateTime(2026, 1, 22, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            IssueDate = new DateTime(2025, 1, 22, 0, 0, 0, 0, DateTimeKind.Unspecified),
-=======
                             CardID = 13,
                             ExpiryDate = new DateTime(2026, 1, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             IssueDate = new DateTime(2025, 1, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
->>>>>>> 04a192a9da84c0a101cbca7c09f16aa4f16e9526
                             Status = "Active",
                             UserID = 17
                         },
                         new
                         {
-<<<<<<< HEAD
-                            CardID = 18,
-                            ExpiryDate = new DateTime(2026, 1, 23, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            IssueDate = new DateTime(2025, 1, 23, 0, 0, 0, 0, DateTimeKind.Unspecified),
-=======
                             CardID = 14,
                             ExpiryDate = new DateTime(2026, 1, 18, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             IssueDate = new DateTime(2025, 1, 18, 0, 0, 0, 0, DateTimeKind.Unspecified),
->>>>>>> 04a192a9da84c0a101cbca7c09f16aa4f16e9526
                             Status = "Active",
                             UserID = 18
                         },
                         new
                         {
-<<<<<<< HEAD
-                            CardID = 19,
-                            ExpiryDate = new DateTime(2026, 1, 24, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            IssueDate = new DateTime(2025, 1, 24, 0, 0, 0, 0, DateTimeKind.Unspecified),
-=======
                             CardID = 15,
                             ExpiryDate = new DateTime(2026, 1, 19, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             IssueDate = new DateTime(2025, 1, 19, 0, 0, 0, 0, DateTimeKind.Unspecified),
->>>>>>> 04a192a9da84c0a101cbca7c09f16aa4f16e9526
                             Status = "Active",
                             UserID = 19
                         },
                         new
                         {
-<<<<<<< HEAD
-                            CardID = 20,
-                            ExpiryDate = new DateTime(2026, 1, 25, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            IssueDate = new DateTime(2025, 1, 25, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Status = "Active",
-                            UserID = 20
-=======
                             CardID = 16,
                             ExpiryDate = new DateTime(2026, 1, 20, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             IssueDate = new DateTime(2025, 1, 20, 0, 0, 0, 0, DateTimeKind.Unspecified),
@@ -7406,7 +6913,6 @@ namespace WPF_SERVER.Migrations
                             IssueDate = new DateTime(2025, 2, 20, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Status = "Active",
                             UserID = 50
->>>>>>> 04a192a9da84c0a101cbca7c09f16aa4f16e9526
                         });
                 });
 
@@ -7434,198 +6940,95 @@ namespace WPF_SERVER.Migrations
                         new
                         {
                             CartID = 1,
-<<<<<<< HEAD
-                            CreatedAt = new DateTime(2025, 1, 2, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            UserID = 1
-                        },
-                        new
-                        {
-                            CartID = 2,
-                            CreatedAt = new DateTime(2025, 1, 3, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            UserID = 2
-                        },
-                        new
-                        {
-                            CartID = 3,
-                            CreatedAt = new DateTime(2025, 1, 4, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            UserID = 3
-                        },
-                        new
-                        {
-                            CartID = 4,
-                            CreatedAt = new DateTime(2025, 1, 5, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            UserID = 4
-                        },
-                        new
-                        {
-                            CartID = 5,
-                            CreatedAt = new DateTime(2025, 1, 6, 0, 0, 0, 0, DateTimeKind.Unspecified),
-=======
                             CreatedAt = new DateTime(2025, 1, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
->>>>>>> 04a192a9da84c0a101cbca7c09f16aa4f16e9526
                             UserID = 5
                         },
                         new
                         {
-<<<<<<< HEAD
-                            CartID = 6,
-                            CreatedAt = new DateTime(2025, 1, 7, 0, 0, 0, 0, DateTimeKind.Unspecified),
-=======
                             CartID = 2,
                             CreatedAt = new DateTime(2025, 1, 2, 0, 0, 0, 0, DateTimeKind.Unspecified),
->>>>>>> 04a192a9da84c0a101cbca7c09f16aa4f16e9526
                             UserID = 6
                         },
                         new
                         {
-<<<<<<< HEAD
-                            CartID = 7,
-                            CreatedAt = new DateTime(2025, 1, 8, 0, 0, 0, 0, DateTimeKind.Unspecified),
-=======
                             CartID = 3,
                             CreatedAt = new DateTime(2025, 1, 3, 0, 0, 0, 0, DateTimeKind.Unspecified),
->>>>>>> 04a192a9da84c0a101cbca7c09f16aa4f16e9526
                             UserID = 7
                         },
                         new
                         {
-<<<<<<< HEAD
-                            CartID = 8,
-                            CreatedAt = new DateTime(2025, 1, 9, 0, 0, 0, 0, DateTimeKind.Unspecified),
-=======
                             CartID = 4,
                             CreatedAt = new DateTime(2025, 1, 4, 0, 0, 0, 0, DateTimeKind.Unspecified),
->>>>>>> 04a192a9da84c0a101cbca7c09f16aa4f16e9526
                             UserID = 8
                         },
                         new
                         {
-<<<<<<< HEAD
-                            CartID = 9,
-                            CreatedAt = new DateTime(2025, 1, 10, 0, 0, 0, 0, DateTimeKind.Unspecified),
-=======
                             CartID = 5,
                             CreatedAt = new DateTime(2025, 1, 5, 0, 0, 0, 0, DateTimeKind.Unspecified),
->>>>>>> 04a192a9da84c0a101cbca7c09f16aa4f16e9526
                             UserID = 9
                         },
                         new
                         {
-<<<<<<< HEAD
-                            CartID = 10,
-                            CreatedAt = new DateTime(2025, 1, 11, 0, 0, 0, 0, DateTimeKind.Unspecified),
-=======
                             CartID = 6,
                             CreatedAt = new DateTime(2025, 1, 6, 0, 0, 0, 0, DateTimeKind.Unspecified),
->>>>>>> 04a192a9da84c0a101cbca7c09f16aa4f16e9526
                             UserID = 10
                         },
                         new
                         {
-<<<<<<< HEAD
-                            CartID = 11,
-                            CreatedAt = new DateTime(2025, 1, 12, 0, 0, 0, 0, DateTimeKind.Unspecified),
-=======
                             CartID = 7,
                             CreatedAt = new DateTime(2025, 1, 7, 0, 0, 0, 0, DateTimeKind.Unspecified),
->>>>>>> 04a192a9da84c0a101cbca7c09f16aa4f16e9526
                             UserID = 11
                         },
                         new
                         {
-<<<<<<< HEAD
-                            CartID = 12,
-                            CreatedAt = new DateTime(2025, 1, 13, 0, 0, 0, 0, DateTimeKind.Unspecified),
-=======
                             CartID = 8,
                             CreatedAt = new DateTime(2025, 1, 8, 0, 0, 0, 0, DateTimeKind.Unspecified),
->>>>>>> 04a192a9da84c0a101cbca7c09f16aa4f16e9526
                             UserID = 12
                         },
                         new
                         {
-<<<<<<< HEAD
-                            CartID = 13,
-                            CreatedAt = new DateTime(2025, 1, 14, 0, 0, 0, 0, DateTimeKind.Unspecified),
-=======
                             CartID = 9,
                             CreatedAt = new DateTime(2025, 1, 9, 0, 0, 0, 0, DateTimeKind.Unspecified),
->>>>>>> 04a192a9da84c0a101cbca7c09f16aa4f16e9526
                             UserID = 13
                         },
                         new
                         {
-<<<<<<< HEAD
-                            CartID = 14,
-                            CreatedAt = new DateTime(2025, 1, 15, 0, 0, 0, 0, DateTimeKind.Unspecified),
-=======
                             CartID = 10,
                             CreatedAt = new DateTime(2025, 1, 10, 0, 0, 0, 0, DateTimeKind.Unspecified),
->>>>>>> 04a192a9da84c0a101cbca7c09f16aa4f16e9526
                             UserID = 14
                         },
                         new
                         {
-<<<<<<< HEAD
-                            CartID = 15,
-                            CreatedAt = new DateTime(2025, 1, 16, 0, 0, 0, 0, DateTimeKind.Unspecified),
-=======
                             CartID = 11,
                             CreatedAt = new DateTime(2025, 1, 11, 0, 0, 0, 0, DateTimeKind.Unspecified),
->>>>>>> 04a192a9da84c0a101cbca7c09f16aa4f16e9526
                             UserID = 15
                         },
                         new
                         {
-<<<<<<< HEAD
-                            CartID = 16,
-                            CreatedAt = new DateTime(2025, 1, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-=======
                             CartID = 12,
                             CreatedAt = new DateTime(2025, 1, 12, 0, 0, 0, 0, DateTimeKind.Unspecified),
->>>>>>> 04a192a9da84c0a101cbca7c09f16aa4f16e9526
                             UserID = 16
                         },
                         new
                         {
-<<<<<<< HEAD
-                            CartID = 17,
-                            CreatedAt = new DateTime(2025, 1, 18, 0, 0, 0, 0, DateTimeKind.Unspecified),
-=======
                             CartID = 13,
                             CreatedAt = new DateTime(2025, 1, 13, 0, 0, 0, 0, DateTimeKind.Unspecified),
->>>>>>> 04a192a9da84c0a101cbca7c09f16aa4f16e9526
                             UserID = 17
                         },
                         new
                         {
-<<<<<<< HEAD
-                            CartID = 18,
-                            CreatedAt = new DateTime(2025, 1, 19, 0, 0, 0, 0, DateTimeKind.Unspecified),
-=======
                             CartID = 14,
                             CreatedAt = new DateTime(2025, 1, 14, 0, 0, 0, 0, DateTimeKind.Unspecified),
->>>>>>> 04a192a9da84c0a101cbca7c09f16aa4f16e9526
                             UserID = 18
                         },
                         new
                         {
-<<<<<<< HEAD
-                            CartID = 19,
-                            CreatedAt = new DateTime(2025, 1, 20, 0, 0, 0, 0, DateTimeKind.Unspecified),
-=======
                             CartID = 15,
                             CreatedAt = new DateTime(2025, 1, 15, 0, 0, 0, 0, DateTimeKind.Unspecified),
->>>>>>> 04a192a9da84c0a101cbca7c09f16aa4f16e9526
                             UserID = 19
                         },
                         new
                         {
-<<<<<<< HEAD
-                            CartID = 20,
-                            CreatedAt = new DateTime(2025, 1, 21, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            UserID = 20
-=======
                             CartID = 16,
                             CreatedAt = new DateTime(2025, 1, 16, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             UserID = 20
@@ -7653,7 +7056,6 @@ namespace WPF_SERVER.Migrations
                             CartID = 20,
                             CreatedAt = new DateTime(2025, 1, 20, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             UserID = 8
->>>>>>> 04a192a9da84c0a101cbca7c09f16aa4f16e9526
                         });
                 });
 
@@ -7688,176 +7090,102 @@ namespace WPF_SERVER.Migrations
                             CartItemID = 1,
                             BookID = 1,
                             CartID = 1,
-<<<<<<< HEAD
-                            Quantity = 2
-=======
                             Quantity = 1
->>>>>>> 04a192a9da84c0a101cbca7c09f16aa4f16e9526
                         },
                         new
                         {
                             CartItemID = 2,
                             BookID = 2,
-<<<<<<< HEAD
-                            CartID = 2,
-                            Quantity = 3
-=======
                             CartID = 1,
                             Quantity = 2
->>>>>>> 04a192a9da84c0a101cbca7c09f16aa4f16e9526
                         },
                         new
                         {
                             CartItemID = 3,
                             BookID = 3,
-<<<<<<< HEAD
-                            CartID = 3,
-=======
                             CartID = 2,
->>>>>>> 04a192a9da84c0a101cbca7c09f16aa4f16e9526
                             Quantity = 1
                         },
                         new
                         {
                             CartItemID = 4,
                             BookID = 4,
-<<<<<<< HEAD
-                            CartID = 4,
-                            Quantity = 2
-=======
                             CartID = 2,
                             Quantity = 1
->>>>>>> 04a192a9da84c0a101cbca7c09f16aa4f16e9526
                         },
                         new
                         {
                             CartItemID = 5,
                             BookID = 5,
-<<<<<<< HEAD
-                            CartID = 5,
-                            Quantity = 3
-=======
                             CartID = 2,
                             Quantity = 1
->>>>>>> 04a192a9da84c0a101cbca7c09f16aa4f16e9526
                         },
                         new
                         {
                             CartItemID = 6,
-<<<<<<< HEAD
-                            BookID = 1,
-                            CartID = 6,
-=======
                             BookID = 6,
                             CartID = 3,
->>>>>>> 04a192a9da84c0a101cbca7c09f16aa4f16e9526
                             Quantity = 1
                         },
                         new
                         {
                             CartItemID = 7,
-<<<<<<< HEAD
-                            BookID = 2,
-                            CartID = 7,
-=======
                             BookID = 7,
                             CartID = 3,
->>>>>>> 04a192a9da84c0a101cbca7c09f16aa4f16e9526
                             Quantity = 2
                         },
                         new
                         {
                             CartItemID = 8,
-<<<<<<< HEAD
-                            BookID = 3,
-                            CartID = 8,
-                            Quantity = 3
-=======
                             BookID = 8,
                             CartID = 4,
                             Quantity = 1
->>>>>>> 04a192a9da84c0a101cbca7c09f16aa4f16e9526
                         },
                         new
                         {
                             CartItemID = 9,
-<<<<<<< HEAD
-                            BookID = 4,
-                            CartID = 9,
-=======
                             BookID = 9,
                             CartID = 4,
->>>>>>> 04a192a9da84c0a101cbca7c09f16aa4f16e9526
                             Quantity = 1
                         },
                         new
                         {
                             CartItemID = 10,
-<<<<<<< HEAD
-                            BookID = 5,
-                            CartID = 10,
-=======
                             BookID = 10,
                             CartID = 5,
->>>>>>> 04a192a9da84c0a101cbca7c09f16aa4f16e9526
                             Quantity = 2
                         },
                         new
                         {
                             CartItemID = 11,
-<<<<<<< HEAD
-                            BookID = 1,
-                            CartID = 11,
-                            Quantity = 3
-=======
                             BookID = 11,
                             CartID = 5,
                             Quantity = 1
->>>>>>> 04a192a9da84c0a101cbca7c09f16aa4f16e9526
                         },
                         new
                         {
                             CartItemID = 12,
-<<<<<<< HEAD
-                            BookID = 2,
-                            CartID = 12,
-=======
                             BookID = 12,
                             CartID = 6,
->>>>>>> 04a192a9da84c0a101cbca7c09f16aa4f16e9526
                             Quantity = 1
                         },
                         new
                         {
                             CartItemID = 13,
-<<<<<<< HEAD
-                            BookID = 3,
-                            CartID = 13,
-                            Quantity = 2
-=======
                             BookID = 13,
                             CartID = 6,
                             Quantity = 1
->>>>>>> 04a192a9da84c0a101cbca7c09f16aa4f16e9526
                         },
                         new
                         {
                             CartItemID = 14,
-<<<<<<< HEAD
-                            BookID = 4,
-                            CartID = 14,
-                            Quantity = 3
-=======
                             BookID = 14,
                             CartID = 7,
                             Quantity = 2
->>>>>>> 04a192a9da84c0a101cbca7c09f16aa4f16e9526
                         },
                         new
                         {
                             CartItemID = 15,
-<<<<<<< HEAD
-=======
                             BookID = 15,
                             CartID = 8,
                             Quantity = 1
@@ -7928,50 +7256,26 @@ namespace WPF_SERVER.Migrations
                         new
                         {
                             CartItemID = 25,
->>>>>>> 04a192a9da84c0a101cbca7c09f16aa4f16e9526
                             BookID = 5,
                             CartID = 15,
                             Quantity = 1
                         },
                         new
                         {
-<<<<<<< HEAD
-                            CartItemID = 16,
-                            BookID = 1,
-=======
                             CartItemID = 26,
                             BookID = 6,
->>>>>>> 04a192a9da84c0a101cbca7c09f16aa4f16e9526
                             CartID = 16,
                             Quantity = 2
                         },
                         new
                         {
-<<<<<<< HEAD
-                            CartItemID = 17,
-                            BookID = 2,
-                            CartID = 17,
-                            Quantity = 3
-                        },
-                        new
-                        {
-                            CartItemID = 18,
-                            BookID = 3,
-                            CartID = 18,
-=======
                             CartItemID = 27,
                             BookID = 7,
                             CartID = 16,
->>>>>>> 04a192a9da84c0a101cbca7c09f16aa4f16e9526
                             Quantity = 1
                         },
                         new
                         {
-<<<<<<< HEAD
-                            CartItemID = 19,
-                            BookID = 4,
-                            CartID = 19,
-=======
                             CartItemID = 28,
                             BookID = 8,
                             CartID = 17,
@@ -7989,17 +7293,10 @@ namespace WPF_SERVER.Migrations
                             CartItemID = 30,
                             BookID = 10,
                             CartID = 18,
->>>>>>> 04a192a9da84c0a101cbca7c09f16aa4f16e9526
                             Quantity = 2
                         },
                         new
                         {
-<<<<<<< HEAD
-                            CartItemID = 20,
-                            BookID = 5,
-                            CartID = 20,
-                            Quantity = 3
-=======
                             CartItemID = 31,
                             BookID = 11,
                             CartID = 19,
@@ -8025,7 +7322,6 @@ namespace WPF_SERVER.Migrations
                             BookID = 14,
                             CartID = 20,
                             Quantity = 1
->>>>>>> 04a192a9da84c0a101cbca7c09f16aa4f16e9526
                         });
                 });
 
@@ -8052,20 +7348,11 @@ namespace WPF_SERVER.Migrations
                         new
                         {
                             CategoryID = 1,
-<<<<<<< HEAD
-                            CategoryName = "Tiểu thuyết",
-                            ImagePath = "Static/img/book/Tieuthuyet.jpg"
-=======
                             CategoryName = "Lập trình"
->>>>>>> 04a192a9da84c0a101cbca7c09f16aa4f16e9526
                         },
                         new
                         {
                             CategoryID = 2,
-<<<<<<< HEAD
-                            CategoryName = "Lập trình",
-                            ImagePath = "Static/img/book/Laptrinh.jpg"
-=======
                             CategoryName = "Tiểu thuyết"
                         },
                         new
@@ -8107,7 +7394,6 @@ namespace WPF_SERVER.Migrations
                         {
                             CategoryID = 10,
                             CategoryName = "Nghệ thuật - Thiết kế"
->>>>>>> 04a192a9da84c0a101cbca7c09f16aa4f16e9526
                         });
                 });
 
@@ -8132,36 +7418,15 @@ namespace WPF_SERVER.Migrations
                         new
                         {
                             RoleID = 1,
-<<<<<<< HEAD
-                            RoleName = "User"
-=======
                             RoleName = "Admin"
->>>>>>> 04a192a9da84c0a101cbca7c09f16aa4f16e9526
                         },
                         new
                         {
                             RoleID = 2,
-<<<<<<< HEAD
-                            RoleName = "Librarian"
-                        },
-                        new
-                        {
-                            RoleID = 3,
-                            RoleName = "Secretary"
-                        },
-                        new
-                        {
-                            RoleID = 4,
-=======
->>>>>>> 04a192a9da84c0a101cbca7c09f16aa4f16e9526
                             RoleName = "Manager"
                         },
                         new
                         {
-<<<<<<< HEAD
-                            RoleID = 5,
-                            RoleName = "Admin"
-=======
                             RoleID = 3,
                             RoleName = "Librarian"
                         },
@@ -8174,7 +7439,6 @@ namespace WPF_SERVER.Migrations
                         {
                             RoleID = 5,
                             RoleName = "User"
->>>>>>> 04a192a9da84c0a101cbca7c09f16aa4f16e9526
                         });
                 });
 
@@ -8221,14 +7485,6 @@ namespace WPF_SERVER.Migrations
                         new
                         {
                             UserID = 1,
-<<<<<<< HEAD
-                            Address = "Address 1",
-                            CreatedAt = new DateTime(2025, 1, 2, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Email = "user1@fpt.edu.vn",
-                            FullName = "User 1",
-                            Password = "123",
-                            Phone = "0123456701"
-=======
                             Address = "Hà Nội",
                             CreatedAt = new DateTime(2025, 1, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Email = "vana@example.com",
@@ -8236,19 +7492,10 @@ namespace WPF_SERVER.Migrations
                             Password = "123456",
                             Phone = "0901234567",
                             RoleID = 1
->>>>>>> 04a192a9da84c0a101cbca7c09f16aa4f16e9526
                         },
                         new
                         {
                             UserID = 2,
-<<<<<<< HEAD
-                            Address = "Address 2",
-                            CreatedAt = new DateTime(2025, 1, 3, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Email = "user2@fpt.edu.vn",
-                            FullName = "User 2",
-                            Password = "123",
-                            Phone = "0123456702"
-=======
                             Address = "TP. Hồ Chí Minh",
                             CreatedAt = new DateTime(2025, 1, 2, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Email = "thib@example.com",
@@ -8256,19 +7503,10 @@ namespace WPF_SERVER.Migrations
                             Password = "123456",
                             Phone = "0912345678",
                             RoleID = 2
->>>>>>> 04a192a9da84c0a101cbca7c09f16aa4f16e9526
                         },
                         new
                         {
                             UserID = 3,
-<<<<<<< HEAD
-                            Address = "Address 3",
-                            CreatedAt = new DateTime(2025, 1, 4, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Email = "user3@fpt.edu.vn",
-                            FullName = "User 3",
-                            Password = "123",
-                            Phone = "0123456703"
-=======
                             Address = "Đà Nẵng",
                             CreatedAt = new DateTime(2025, 1, 3, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Email = "levanc@example.com",
@@ -8276,19 +7514,10 @@ namespace WPF_SERVER.Migrations
                             Password = "123456",
                             Phone = "0923456789",
                             RoleID = 3
->>>>>>> 04a192a9da84c0a101cbca7c09f16aa4f16e9526
                         },
                         new
                         {
                             UserID = 4,
-<<<<<<< HEAD
-                            Address = "Address 4",
-                            CreatedAt = new DateTime(2025, 1, 5, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Email = "user4@fpt.edu.vn",
-                            FullName = "User 4",
-                            Password = "123",
-                            Phone = "0123456704"
-=======
                             Address = "Cần Thơ",
                             CreatedAt = new DateTime(2025, 1, 4, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Email = "phamthid@example.com",
@@ -8296,19 +7525,10 @@ namespace WPF_SERVER.Migrations
                             Password = "123456",
                             Phone = "0934567890",
                             RoleID = 4
->>>>>>> 04a192a9da84c0a101cbca7c09f16aa4f16e9526
                         },
                         new
                         {
                             UserID = 5,
-<<<<<<< HEAD
-                            Address = "Address 5",
-                            CreatedAt = new DateTime(2025, 1, 6, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Email = "user5@fpt.edu.vn",
-                            FullName = "User 5",
-                            Password = "123",
-                            Phone = "0123456705"
-=======
                             Address = "Hải Phòng",
                             CreatedAt = new DateTime(2025, 1, 5, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Email = "hoange@example.com",
@@ -8316,19 +7536,10 @@ namespace WPF_SERVER.Migrations
                             Password = "123456",
                             Phone = "0945678901",
                             RoleID = 5
->>>>>>> 04a192a9da84c0a101cbca7c09f16aa4f16e9526
                         },
                         new
                         {
                             UserID = 6,
-<<<<<<< HEAD
-                            Address = "Address 6",
-                            CreatedAt = new DateTime(2025, 1, 7, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Email = "user6@fpt.edu.vn",
-                            FullName = "User 6",
-                            Password = "123",
-                            Phone = "0123456706"
-=======
                             Address = "Huế",
                             CreatedAt = new DateTime(2025, 1, 6, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Email = "buithif@example.com",
@@ -8336,19 +7547,10 @@ namespace WPF_SERVER.Migrations
                             Password = "123456",
                             Phone = "0956789012",
                             RoleID = 5
->>>>>>> 04a192a9da84c0a101cbca7c09f16aa4f16e9526
                         },
                         new
                         {
                             UserID = 7,
-<<<<<<< HEAD
-                            Address = "Address 7",
-                            CreatedAt = new DateTime(2025, 1, 8, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Email = "user7@fpt.edu.vn",
-                            FullName = "User 7",
-                            Password = "123",
-                            Phone = "0123456707"
-=======
                             Address = "Quảng Nam",
                             CreatedAt = new DateTime(2025, 1, 7, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Email = "dangvang@example.com",
@@ -8356,19 +7558,10 @@ namespace WPF_SERVER.Migrations
                             Password = "123456",
                             Phone = "0967890123",
                             RoleID = 5
->>>>>>> 04a192a9da84c0a101cbca7c09f16aa4f16e9526
                         },
                         new
                         {
                             UserID = 8,
-<<<<<<< HEAD
-                            Address = "Address 8",
-                            CreatedAt = new DateTime(2025, 1, 9, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Email = "user8@fpt.edu.vn",
-                            FullName = "User 8",
-                            Password = "123",
-                            Phone = "0123456708"
-=======
                             Address = "Nam Định",
                             CreatedAt = new DateTime(2025, 1, 8, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Email = "dothih@example.com",
@@ -8376,19 +7569,10 @@ namespace WPF_SERVER.Migrations
                             Password = "123456",
                             Phone = "0978901234",
                             RoleID = 5
->>>>>>> 04a192a9da84c0a101cbca7c09f16aa4f16e9526
                         },
                         new
                         {
                             UserID = 9,
-<<<<<<< HEAD
-                            Address = "Address 9",
-                            CreatedAt = new DateTime(2025, 1, 10, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Email = "user9@fpt.edu.vn",
-                            FullName = "User 9",
-                            Password = "123",
-                            Phone = "0123456709"
-=======
                             Address = "Hà Nam",
                             CreatedAt = new DateTime(2025, 1, 9, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Email = "nguyenvani@example.com",
@@ -8396,19 +7580,10 @@ namespace WPF_SERVER.Migrations
                             Password = "123456",
                             Phone = "0989012345",
                             RoleID = 5
->>>>>>> 04a192a9da84c0a101cbca7c09f16aa4f16e9526
                         },
                         new
                         {
                             UserID = 10,
-<<<<<<< HEAD
-                            Address = "Address 10",
-                            CreatedAt = new DateTime(2025, 1, 11, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Email = "user10@fpt.edu.vn",
-                            FullName = "User 10",
-                            Password = "123",
-                            Phone = "0123456710"
-=======
                             Address = "Ninh Bình",
                             CreatedAt = new DateTime(2025, 1, 10, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Email = "tranthij@example.com",
@@ -8416,19 +7591,10 @@ namespace WPF_SERVER.Migrations
                             Password = "123456",
                             Phone = "0990123456",
                             RoleID = 5
->>>>>>> 04a192a9da84c0a101cbca7c09f16aa4f16e9526
                         },
                         new
                         {
                             UserID = 11,
-<<<<<<< HEAD
-                            Address = "Address 11",
-                            CreatedAt = new DateTime(2025, 1, 12, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Email = "user11@fpt.edu.vn",
-                            FullName = "User 11",
-                            Password = "123",
-                            Phone = "0123456711"
-=======
                             Address = "Bắc Ninh",
                             CreatedAt = new DateTime(2025, 1, 11, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Email = "levank@example.com",
@@ -8436,19 +7602,10 @@ namespace WPF_SERVER.Migrations
                             Password = "123456",
                             Phone = "0901112233",
                             RoleID = 5
->>>>>>> 04a192a9da84c0a101cbca7c09f16aa4f16e9526
                         },
                         new
                         {
                             UserID = 12,
-<<<<<<< HEAD
-                            Address = "Address 12",
-                            CreatedAt = new DateTime(2025, 1, 13, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Email = "user12@fpt.edu.vn",
-                            FullName = "User 12",
-                            Password = "123",
-                            Phone = "0123456712"
-=======
                             Address = "Thanh Hóa",
                             CreatedAt = new DateTime(2025, 1, 12, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Email = "phamthil@example.com",
@@ -8456,19 +7613,10 @@ namespace WPF_SERVER.Migrations
                             Password = "123456",
                             Phone = "0911223344",
                             RoleID = 5
->>>>>>> 04a192a9da84c0a101cbca7c09f16aa4f16e9526
                         },
                         new
                         {
                             UserID = 13,
-<<<<<<< HEAD
-                            Address = "Address 13",
-                            CreatedAt = new DateTime(2025, 1, 14, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Email = "user13@fpt.edu.vn",
-                            FullName = "User 13",
-                            Password = "123",
-                            Phone = "0123456713"
-=======
                             Address = "Nghệ An",
                             CreatedAt = new DateTime(2025, 1, 13, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Email = "hoangm@example.com",
@@ -8476,19 +7624,10 @@ namespace WPF_SERVER.Migrations
                             Password = "123456",
                             Phone = "0922334455",
                             RoleID = 5
->>>>>>> 04a192a9da84c0a101cbca7c09f16aa4f16e9526
                         },
                         new
                         {
                             UserID = 14,
-<<<<<<< HEAD
-                            Address = "Address 14",
-                            CreatedAt = new DateTime(2025, 1, 15, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Email = "user14@fpt.edu.vn",
-                            FullName = "User 14",
-                            Password = "123",
-                            Phone = "0123456714"
-=======
                             Address = "Hà Tĩnh",
                             CreatedAt = new DateTime(2025, 1, 14, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Email = "buithin@example.com",
@@ -8496,19 +7635,10 @@ namespace WPF_SERVER.Migrations
                             Password = "123456",
                             Phone = "0933445566",
                             RoleID = 5
->>>>>>> 04a192a9da84c0a101cbca7c09f16aa4f16e9526
                         },
                         new
                         {
                             UserID = 15,
-<<<<<<< HEAD
-                            Address = "Address 15",
-                            CreatedAt = new DateTime(2025, 1, 16, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Email = "user15@fpt.edu.vn",
-                            FullName = "User 15",
-                            Password = "123",
-                            Phone = "0123456715"
-=======
                             Address = "Quảng Bình",
                             CreatedAt = new DateTime(2025, 1, 15, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Email = "dangvano@example.com",
@@ -8516,19 +7646,10 @@ namespace WPF_SERVER.Migrations
                             Password = "123456",
                             Phone = "0944556677",
                             RoleID = 5
->>>>>>> 04a192a9da84c0a101cbca7c09f16aa4f16e9526
                         },
                         new
                         {
                             UserID = 16,
-<<<<<<< HEAD
-                            Address = "Address 16",
-                            CreatedAt = new DateTime(2025, 1, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Email = "user16@fpt.edu.vn",
-                            FullName = "User 16",
-                            Password = "123",
-                            Phone = "0123456716"
-=======
                             Address = "Quảng Trị",
                             CreatedAt = new DateTime(2025, 1, 16, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Email = "dothip@example.com",
@@ -8536,19 +7657,10 @@ namespace WPF_SERVER.Migrations
                             Password = "123456",
                             Phone = "0955667788",
                             RoleID = 5
->>>>>>> 04a192a9da84c0a101cbca7c09f16aa4f16e9526
                         },
                         new
                         {
                             UserID = 17,
-<<<<<<< HEAD
-                            Address = "Address 17",
-                            CreatedAt = new DateTime(2025, 1, 18, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Email = "user17@fpt.edu.vn",
-                            FullName = "User 17",
-                            Password = "123",
-                            Phone = "0123456717"
-=======
                             Address = "Thừa Thiên Huế",
                             CreatedAt = new DateTime(2025, 1, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Email = "nguyenvanq@example.com",
@@ -8556,19 +7668,10 @@ namespace WPF_SERVER.Migrations
                             Password = "123456",
                             Phone = "0966778899",
                             RoleID = 5
->>>>>>> 04a192a9da84c0a101cbca7c09f16aa4f16e9526
                         },
                         new
                         {
                             UserID = 18,
-<<<<<<< HEAD
-                            Address = "Address 18",
-                            CreatedAt = new DateTime(2025, 1, 19, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Email = "user18@fpt.edu.vn",
-                            FullName = "User 18",
-                            Password = "123",
-                            Phone = "0123456718"
-=======
                             Address = "Quảng Ngãi",
                             CreatedAt = new DateTime(2025, 1, 18, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Email = "tranthir@example.com",
@@ -8576,19 +7679,10 @@ namespace WPF_SERVER.Migrations
                             Password = "123456",
                             Phone = "0977889900",
                             RoleID = 5
->>>>>>> 04a192a9da84c0a101cbca7c09f16aa4f16e9526
                         },
                         new
                         {
                             UserID = 19,
-<<<<<<< HEAD
-                            Address = "Address 19",
-                            CreatedAt = new DateTime(2025, 1, 20, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Email = "user19@fpt.edu.vn",
-                            FullName = "User 19",
-                            Password = "123",
-                            Phone = "0123456719"
-=======
                             Address = "Bình Định",
                             CreatedAt = new DateTime(2025, 1, 19, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Email = "levans@example.com",
@@ -8596,19 +7690,10 @@ namespace WPF_SERVER.Migrations
                             Password = "123456",
                             Phone = "0988990011",
                             RoleID = 5
->>>>>>> 04a192a9da84c0a101cbca7c09f16aa4f16e9526
                         },
                         new
                         {
                             UserID = 20,
-<<<<<<< HEAD
-                            Address = "Address 20",
-                            CreatedAt = new DateTime(2025, 1, 21, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Email = "user20@fpt.edu.vn",
-                            FullName = "User 20",
-                            Password = "123",
-                            Phone = "0123456720"
-=======
                             Address = "Phú Yên",
                             CreatedAt = new DateTime(2025, 1, 20, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Email = "phamthit@example.com",
@@ -8946,8 +8031,37 @@ namespace WPF_SERVER.Migrations
                             Password = "123456",
                             Phone = "0991112235",
                             RoleID = 5
->>>>>>> 04a192a9da84c0a101cbca7c09f16aa4f16e9526
                         });
+                });
+
+            modelBuilder.Entity("BorrowCard", b =>
+                {
+                    b.HasOne("WPF_SERVER.Models.Book", "Book")
+                        .WithMany()
+                        .HasForeignKey("BookID")
+                        .OnDelete(DeleteBehavior.Restrict)
+                        .IsRequired();
+
+                    b.HasOne("WPF_SERVER.Models.Book", null)
+                        .WithMany("BorrowCards")
+                        .HasForeignKey("BookID1");
+
+                    b.HasOne("WPF_SERVER.Models.Card", "Card")
+                        .WithMany("BorrowCards")
+                        .HasForeignKey("CardID")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+
+                    b.HasOne("WPF_SERVER.Models.BookCopy", "BookCopy")
+                        .WithMany("BorrowCards")
+                        .HasForeignKey("CopyID")
+                        .OnDelete(DeleteBehavior.SetNull);
+
+                    b.Navigation("Book");
+
+                    b.Navigation("BookCopy");
+
+                    b.Navigation("Card");
                 });
 
             modelBuilder.Entity("WPF_SERVER.Models.Book", b =>
@@ -8969,42 +8083,6 @@ namespace WPF_SERVER.Migrations
                         .IsRequired();
 
                     b.Navigation("Book");
-                });
-
-            modelBuilder.Entity("WPF_SERVER.Models.BorrowCard", b =>
-                {
-<<<<<<< HEAD
-                    b.HasOne("WPF_SERVER.Models.Book", null)
-                        .WithMany("BorrowCards")
-                        .HasForeignKey("BookID");
-=======
-                    b.HasOne("WPF_SERVER.Models.Book", "Book")
-                        .WithMany("BorrowCards")
-                        .HasForeignKey("BookID")
-                        .OnDelete(DeleteBehavior.Cascade)
-                        .IsRequired();
->>>>>>> 04a192a9da84c0a101cbca7c09f16aa4f16e9526
-
-                    b.HasOne("WPF_SERVER.Models.Card", "Card")
-                        .WithMany("BorrowCards")
-                        .HasForeignKey("CardID")
-                        .OnDelete(DeleteBehavior.Cascade)
-                        .IsRequired();
-
-                    b.HasOne("WPF_SERVER.Models.BookCopy", "BookCopy")
-                        .WithMany("BorrowCards")
-                        .HasForeignKey("CopyID")
-                        .OnDelete(DeleteBehavior.Cascade)
-                        .IsRequired();
-
-<<<<<<< HEAD
-=======
-                    b.Navigation("Book");
-
->>>>>>> 04a192a9da84c0a101cbca7c09f16aa4f16e9526
-                    b.Navigation("BookCopy");
-
-                    b.Navigation("Card");
                 });
 
             modelBuilder.Entity("WPF_SERVER.Models.Card", b =>

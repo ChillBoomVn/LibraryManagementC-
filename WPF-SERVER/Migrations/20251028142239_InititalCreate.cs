@@ -8,7 +8,7 @@ using Microsoft.EntityFrameworkCore.Migrations;
 namespace WPF_SERVER.Migrations
 {
     /// <inheritdoc />
-    public partial class InitialCreate : Migration
+    public partial class InititalCreate : Migration
     {
         /// <inheritdoc />
         protected override void Up(MigrationBuilder migrationBuilder)
@@ -163,12 +163,13 @@ namespace WPF_SERVER.Migrations
                     BorrowID = table.Column<int>(type: "int", nullable: false)
                         .Annotation("SqlServer:Identity", "1, 1"),
                     CardID = table.Column<int>(type: "int", nullable: false),
-                    CopyID = table.Column<int>(type: "int", nullable: false),
                     BookID = table.Column<int>(type: "int", nullable: false),
+                    CopyID = table.Column<int>(type: "int", nullable: true),
                     BorrowDate = table.Column<DateTime>(type: "datetime2", nullable: false),
                     DueDate = table.Column<DateTime>(type: "datetime2", nullable: false),
                     ReturnDate = table.Column<DateTime>(type: "datetime2", nullable: true),
-                    Status = table.Column<string>(type: "nvarchar(20)", maxLength: 20, nullable: false)
+                    Status = table.Column<string>(type: "nvarchar(20)", maxLength: 20, nullable: false),
+                    BookID1 = table.Column<int>(type: "int", nullable: true)
                 },
                 constraints: table =>
                 {
@@ -178,13 +179,18 @@ namespace WPF_SERVER.Migrations
                         column: x => x.CopyID,
                         principalTable: "BookCopies",
                         principalColumn: "CopyID",
-                        onDelete: ReferentialAction.Cascade);
+                        onDelete: ReferentialAction.SetNull);
                     table.ForeignKey(
                         name: "FK_BorrowCards_Books_BookID",
                         column: x => x.BookID,
                         principalTable: "Books",
                         principalColumn: "BookID",
-                        onDelete: ReferentialAction.Cascade);
+                        onDelete: ReferentialAction.Restrict);
+                    table.ForeignKey(
+                        name: "FK_BorrowCards_Books_BookID1",
+                        column: x => x.BookID1,
+                        principalTable: "Books",
+                        principalColumn: "BookID");
                     table.ForeignKey(
                         name: "FK_BorrowCards_Cards_CardID",
                         column: x => x.CardID,
@@ -1028,65 +1034,65 @@ namespace WPF_SERVER.Migrations
 
             migrationBuilder.InsertData(
                 table: "BorrowCards",
-                columns: new[] { "BorrowID", "BookID", "BorrowDate", "CardID", "CopyID", "DueDate", "ReturnDate", "Status" },
+                columns: new[] { "BorrowID", "BookID", "BookID1", "BorrowDate", "CardID", "CopyID", "DueDate", "ReturnDate", "Status" },
                 values: new object[,]
                 {
-                    { 1, 1, new DateTime(2025, 1, 1, 0, 0, 0, 0, DateTimeKind.Unspecified), 1, 1, new DateTime(2025, 1, 15, 0, 0, 0, 0, DateTimeKind.Unspecified), null, "Borrowed" },
-                    { 2, 2, new DateTime(2025, 1, 2, 0, 0, 0, 0, DateTimeKind.Unspecified), 2, 2, new DateTime(2025, 1, 16, 0, 0, 0, 0, DateTimeKind.Unspecified), null, "Borrowed" },
-                    { 3, 3, new DateTime(2025, 1, 3, 0, 0, 0, 0, DateTimeKind.Unspecified), 3, 3, new DateTime(2025, 1, 17, 0, 0, 0, 0, DateTimeKind.Unspecified), null, "Borrowed" },
-                    { 4, 4, new DateTime(2025, 1, 4, 0, 0, 0, 0, DateTimeKind.Unspecified), 4, 4, new DateTime(2025, 1, 18, 0, 0, 0, 0, DateTimeKind.Unspecified), null, "Borrowed" },
-                    { 5, 5, new DateTime(2025, 1, 5, 0, 0, 0, 0, DateTimeKind.Unspecified), 5, 5, new DateTime(2025, 1, 19, 0, 0, 0, 0, DateTimeKind.Unspecified), null, "Borrowed" },
-                    { 6, 6, new DateTime(2025, 1, 6, 0, 0, 0, 0, DateTimeKind.Unspecified), 6, 6, new DateTime(2025, 1, 20, 0, 0, 0, 0, DateTimeKind.Unspecified), null, "Borrowed" },
-                    { 7, 7, new DateTime(2025, 1, 7, 0, 0, 0, 0, DateTimeKind.Unspecified), 7, 7, new DateTime(2025, 1, 21, 0, 0, 0, 0, DateTimeKind.Unspecified), null, "Borrowed" },
-                    { 8, 8, new DateTime(2025, 1, 8, 0, 0, 0, 0, DateTimeKind.Unspecified), 8, 8, new DateTime(2025, 1, 22, 0, 0, 0, 0, DateTimeKind.Unspecified), null, "Borrowed" },
-                    { 9, 9, new DateTime(2025, 1, 9, 0, 0, 0, 0, DateTimeKind.Unspecified), 9, 9, new DateTime(2025, 1, 23, 0, 0, 0, 0, DateTimeKind.Unspecified), null, "Borrowed" },
-                    { 10, 10, new DateTime(2025, 1, 10, 0, 0, 0, 0, DateTimeKind.Unspecified), 10, 10, new DateTime(2025, 1, 24, 0, 0, 0, 0, DateTimeKind.Unspecified), null, "Borrowed" },
-                    { 11, 11, new DateTime(2025, 1, 11, 0, 0, 0, 0, DateTimeKind.Unspecified), 1, 11, new DateTime(2025, 1, 25, 0, 0, 0, 0, DateTimeKind.Unspecified), new DateTime(2025, 1, 20, 0, 0, 0, 0, DateTimeKind.Unspecified), "Returned" },
-                    { 12, 12, new DateTime(2025, 1, 12, 0, 0, 0, 0, DateTimeKind.Unspecified), 2, 12, new DateTime(2025, 1, 26, 0, 0, 0, 0, DateTimeKind.Unspecified), new DateTime(2025, 1, 24, 0, 0, 0, 0, DateTimeKind.Unspecified), "Returned" },
-                    { 13, 13, new DateTime(2025, 1, 13, 0, 0, 0, 0, DateTimeKind.Unspecified), 3, 13, new DateTime(2025, 1, 27, 0, 0, 0, 0, DateTimeKind.Unspecified), new DateTime(2025, 1, 25, 0, 0, 0, 0, DateTimeKind.Unspecified), "Returned" },
-                    { 14, 14, new DateTime(2025, 1, 14, 0, 0, 0, 0, DateTimeKind.Unspecified), 4, 14, new DateTime(2025, 1, 28, 0, 0, 0, 0, DateTimeKind.Unspecified), new DateTime(2025, 1, 26, 0, 0, 0, 0, DateTimeKind.Unspecified), "Returned" },
-                    { 15, 15, new DateTime(2025, 1, 15, 0, 0, 0, 0, DateTimeKind.Unspecified), 5, 15, new DateTime(2025, 1, 29, 0, 0, 0, 0, DateTimeKind.Unspecified), new DateTime(2025, 1, 27, 0, 0, 0, 0, DateTimeKind.Unspecified), "Returned" },
-                    { 16, 16, new DateTime(2025, 1, 16, 0, 0, 0, 0, DateTimeKind.Unspecified), 6, 16, new DateTime(2025, 1, 30, 0, 0, 0, 0, DateTimeKind.Unspecified), new DateTime(2025, 1, 28, 0, 0, 0, 0, DateTimeKind.Unspecified), "Returned" },
-                    { 17, 17, new DateTime(2025, 1, 17, 0, 0, 0, 0, DateTimeKind.Unspecified), 7, 17, new DateTime(2025, 1, 31, 0, 0, 0, 0, DateTimeKind.Unspecified), new DateTime(2025, 1, 29, 0, 0, 0, 0, DateTimeKind.Unspecified), "Returned" },
-                    { 18, 18, new DateTime(2025, 1, 18, 0, 0, 0, 0, DateTimeKind.Unspecified), 8, 18, new DateTime(2025, 2, 1, 0, 0, 0, 0, DateTimeKind.Unspecified), new DateTime(2025, 1, 30, 0, 0, 0, 0, DateTimeKind.Unspecified), "Returned" },
-                    { 19, 19, new DateTime(2025, 1, 19, 0, 0, 0, 0, DateTimeKind.Unspecified), 9, 19, new DateTime(2025, 2, 2, 0, 0, 0, 0, DateTimeKind.Unspecified), new DateTime(2025, 1, 31, 0, 0, 0, 0, DateTimeKind.Unspecified), "Returned" },
-                    { 20, 20, new DateTime(2025, 1, 20, 0, 0, 0, 0, DateTimeKind.Unspecified), 10, 20, new DateTime(2025, 2, 3, 0, 0, 0, 0, DateTimeKind.Unspecified), new DateTime(2025, 2, 2, 0, 0, 0, 0, DateTimeKind.Unspecified), "Returned" },
-                    { 21, 21, new DateTime(2024, 12, 20, 0, 0, 0, 0, DateTimeKind.Unspecified), 11, 21, new DateTime(2025, 1, 3, 0, 0, 0, 0, DateTimeKind.Unspecified), null, "Overdue" },
-                    { 22, 22, new DateTime(2024, 12, 21, 0, 0, 0, 0, DateTimeKind.Unspecified), 12, 22, new DateTime(2025, 1, 4, 0, 0, 0, 0, DateTimeKind.Unspecified), null, "Overdue" },
-                    { 23, 23, new DateTime(2024, 12, 22, 0, 0, 0, 0, DateTimeKind.Unspecified), 13, 23, new DateTime(2025, 1, 5, 0, 0, 0, 0, DateTimeKind.Unspecified), null, "Overdue" },
-                    { 24, 24, new DateTime(2024, 12, 23, 0, 0, 0, 0, DateTimeKind.Unspecified), 14, 24, new DateTime(2025, 1, 6, 0, 0, 0, 0, DateTimeKind.Unspecified), null, "Overdue" },
-                    { 25, 25, new DateTime(2024, 12, 24, 0, 0, 0, 0, DateTimeKind.Unspecified), 15, 25, new DateTime(2025, 1, 7, 0, 0, 0, 0, DateTimeKind.Unspecified), null, "Overdue" },
-                    { 26, 26, new DateTime(2024, 12, 25, 0, 0, 0, 0, DateTimeKind.Unspecified), 16, 26, new DateTime(2025, 1, 8, 0, 0, 0, 0, DateTimeKind.Unspecified), null, "Overdue" },
-                    { 27, 27, new DateTime(2024, 12, 26, 0, 0, 0, 0, DateTimeKind.Unspecified), 17, 27, new DateTime(2025, 1, 9, 0, 0, 0, 0, DateTimeKind.Unspecified), null, "Overdue" },
-                    { 28, 28, new DateTime(2024, 12, 27, 0, 0, 0, 0, DateTimeKind.Unspecified), 18, 28, new DateTime(2025, 1, 10, 0, 0, 0, 0, DateTimeKind.Unspecified), null, "Overdue" },
-                    { 29, 29, new DateTime(2024, 12, 28, 0, 0, 0, 0, DateTimeKind.Unspecified), 19, 29, new DateTime(2025, 1, 11, 0, 0, 0, 0, DateTimeKind.Unspecified), null, "Overdue" },
-                    { 30, 30, new DateTime(2024, 12, 29, 0, 0, 0, 0, DateTimeKind.Unspecified), 20, 30, new DateTime(2025, 1, 12, 0, 0, 0, 0, DateTimeKind.Unspecified), null, "Overdue" },
-                    { 31, 31, new DateTime(2025, 2, 1, 0, 0, 0, 0, DateTimeKind.Unspecified), 21, 31, new DateTime(2025, 2, 15, 0, 0, 0, 0, DateTimeKind.Unspecified), null, "Borrowed" },
-                    { 32, 32, new DateTime(2025, 2, 2, 0, 0, 0, 0, DateTimeKind.Unspecified), 22, 32, new DateTime(2025, 2, 16, 0, 0, 0, 0, DateTimeKind.Unspecified), null, "Borrowed" },
-                    { 33, 33, new DateTime(2025, 2, 3, 0, 0, 0, 0, DateTimeKind.Unspecified), 23, 33, new DateTime(2025, 2, 17, 0, 0, 0, 0, DateTimeKind.Unspecified), null, "Borrowed" },
-                    { 34, 34, new DateTime(2025, 2, 4, 0, 0, 0, 0, DateTimeKind.Unspecified), 24, 34, new DateTime(2025, 2, 18, 0, 0, 0, 0, DateTimeKind.Unspecified), null, "Borrowed" },
-                    { 35, 35, new DateTime(2025, 2, 5, 0, 0, 0, 0, DateTimeKind.Unspecified), 25, 35, new DateTime(2025, 2, 19, 0, 0, 0, 0, DateTimeKind.Unspecified), null, "Borrowed" },
-                    { 36, 36, new DateTime(2025, 2, 6, 0, 0, 0, 0, DateTimeKind.Unspecified), 26, 36, new DateTime(2025, 2, 20, 0, 0, 0, 0, DateTimeKind.Unspecified), null, "Borrowed" },
-                    { 37, 37, new DateTime(2025, 2, 7, 0, 0, 0, 0, DateTimeKind.Unspecified), 27, 37, new DateTime(2025, 2, 21, 0, 0, 0, 0, DateTimeKind.Unspecified), null, "Borrowed" },
-                    { 38, 38, new DateTime(2025, 2, 8, 0, 0, 0, 0, DateTimeKind.Unspecified), 28, 38, new DateTime(2025, 2, 22, 0, 0, 0, 0, DateTimeKind.Unspecified), null, "Borrowed" },
-                    { 39, 39, new DateTime(2025, 2, 9, 0, 0, 0, 0, DateTimeKind.Unspecified), 29, 39, new DateTime(2025, 2, 23, 0, 0, 0, 0, DateTimeKind.Unspecified), null, "Borrowed" },
-                    { 40, 40, new DateTime(2025, 2, 10, 0, 0, 0, 0, DateTimeKind.Unspecified), 30, 40, new DateTime(2025, 2, 24, 0, 0, 0, 0, DateTimeKind.Unspecified), null, "Borrowed" },
-                    { 41, 41, new DateTime(2025, 2, 11, 0, 0, 0, 0, DateTimeKind.Unspecified), 31, 41, new DateTime(2025, 2, 25, 0, 0, 0, 0, DateTimeKind.Unspecified), new DateTime(2025, 2, 20, 0, 0, 0, 0, DateTimeKind.Unspecified), "Returned" },
-                    { 42, 42, new DateTime(2025, 2, 12, 0, 0, 0, 0, DateTimeKind.Unspecified), 32, 42, new DateTime(2025, 2, 26, 0, 0, 0, 0, DateTimeKind.Unspecified), new DateTime(2025, 2, 22, 0, 0, 0, 0, DateTimeKind.Unspecified), "Returned" },
-                    { 43, 43, new DateTime(2025, 2, 13, 0, 0, 0, 0, DateTimeKind.Unspecified), 33, 43, new DateTime(2025, 2, 27, 0, 0, 0, 0, DateTimeKind.Unspecified), new DateTime(2025, 2, 24, 0, 0, 0, 0, DateTimeKind.Unspecified), "Returned" },
-                    { 44, 44, new DateTime(2025, 2, 14, 0, 0, 0, 0, DateTimeKind.Unspecified), 34, 44, new DateTime(2025, 2, 28, 0, 0, 0, 0, DateTimeKind.Unspecified), new DateTime(2025, 2, 26, 0, 0, 0, 0, DateTimeKind.Unspecified), "Returned" },
-                    { 45, 45, new DateTime(2025, 2, 15, 0, 0, 0, 0, DateTimeKind.Unspecified), 35, 45, new DateTime(2025, 3, 1, 0, 0, 0, 0, DateTimeKind.Unspecified), new DateTime(2025, 2, 27, 0, 0, 0, 0, DateTimeKind.Unspecified), "Returned" },
-                    { 46, 46, new DateTime(2025, 2, 16, 0, 0, 0, 0, DateTimeKind.Unspecified), 36, 46, new DateTime(2025, 3, 2, 0, 0, 0, 0, DateTimeKind.Unspecified), new DateTime(2025, 2, 28, 0, 0, 0, 0, DateTimeKind.Unspecified), "Returned" },
-                    { 47, 47, new DateTime(2025, 2, 17, 0, 0, 0, 0, DateTimeKind.Unspecified), 37, 47, new DateTime(2025, 3, 3, 0, 0, 0, 0, DateTimeKind.Unspecified), new DateTime(2025, 3, 1, 0, 0, 0, 0, DateTimeKind.Unspecified), "Returned" },
-                    { 48, 48, new DateTime(2025, 2, 18, 0, 0, 0, 0, DateTimeKind.Unspecified), 38, 48, new DateTime(2025, 3, 4, 0, 0, 0, 0, DateTimeKind.Unspecified), new DateTime(2025, 3, 2, 0, 0, 0, 0, DateTimeKind.Unspecified), "Returned" },
-                    { 49, 49, new DateTime(2025, 2, 19, 0, 0, 0, 0, DateTimeKind.Unspecified), 39, 49, new DateTime(2025, 3, 5, 0, 0, 0, 0, DateTimeKind.Unspecified), new DateTime(2025, 3, 3, 0, 0, 0, 0, DateTimeKind.Unspecified), "Returned" },
-                    { 50, 50, new DateTime(2025, 2, 20, 0, 0, 0, 0, DateTimeKind.Unspecified), 40, 50, new DateTime(2025, 3, 6, 0, 0, 0, 0, DateTimeKind.Unspecified), new DateTime(2025, 3, 4, 0, 0, 0, 0, DateTimeKind.Unspecified), "Returned" },
-                    { 51, 1, new DateTime(2025, 1, 1, 0, 0, 0, 0, DateTimeKind.Unspecified), 41, 51, new DateTime(2025, 1, 15, 0, 0, 0, 0, DateTimeKind.Unspecified), null, "Overdue" },
-                    { 52, 2, new DateTime(2025, 1, 2, 0, 0, 0, 0, DateTimeKind.Unspecified), 42, 52, new DateTime(2025, 1, 16, 0, 0, 0, 0, DateTimeKind.Unspecified), null, "Overdue" },
-                    { 53, 3, new DateTime(2025, 1, 3, 0, 0, 0, 0, DateTimeKind.Unspecified), 43, 53, new DateTime(2025, 1, 17, 0, 0, 0, 0, DateTimeKind.Unspecified), null, "Overdue" },
-                    { 54, 4, new DateTime(2025, 1, 4, 0, 0, 0, 0, DateTimeKind.Unspecified), 44, 54, new DateTime(2025, 1, 18, 0, 0, 0, 0, DateTimeKind.Unspecified), null, "Overdue" },
-                    { 55, 5, new DateTime(2025, 1, 5, 0, 0, 0, 0, DateTimeKind.Unspecified), 45, 55, new DateTime(2025, 1, 19, 0, 0, 0, 0, DateTimeKind.Unspecified), null, "Overdue" },
-                    { 56, 6, new DateTime(2025, 1, 6, 0, 0, 0, 0, DateTimeKind.Unspecified), 46, 56, new DateTime(2025, 1, 20, 0, 0, 0, 0, DateTimeKind.Unspecified), null, "Overdue" }
+                    { 1, 1, null, new DateTime(2025, 1, 1, 0, 0, 0, 0, DateTimeKind.Unspecified), 1, 1, new DateTime(2025, 1, 15, 0, 0, 0, 0, DateTimeKind.Unspecified), null, "Borrowed" },
+                    { 2, 2, null, new DateTime(2025, 1, 2, 0, 0, 0, 0, DateTimeKind.Unspecified), 2, 2, new DateTime(2025, 1, 16, 0, 0, 0, 0, DateTimeKind.Unspecified), null, "Borrowed" },
+                    { 3, 3, null, new DateTime(2025, 1, 3, 0, 0, 0, 0, DateTimeKind.Unspecified), 3, 3, new DateTime(2025, 1, 17, 0, 0, 0, 0, DateTimeKind.Unspecified), null, "Borrowed" },
+                    { 4, 4, null, new DateTime(2025, 1, 4, 0, 0, 0, 0, DateTimeKind.Unspecified), 4, 4, new DateTime(2025, 1, 18, 0, 0, 0, 0, DateTimeKind.Unspecified), null, "Borrowed" },
+                    { 5, 5, null, new DateTime(2025, 1, 5, 0, 0, 0, 0, DateTimeKind.Unspecified), 5, 5, new DateTime(2025, 1, 19, 0, 0, 0, 0, DateTimeKind.Unspecified), null, "Borrowed" },
+                    { 6, 6, null, new DateTime(2025, 1, 6, 0, 0, 0, 0, DateTimeKind.Unspecified), 6, 6, new DateTime(2025, 1, 20, 0, 0, 0, 0, DateTimeKind.Unspecified), null, "Borrowed" },
+                    { 7, 7, null, new DateTime(2025, 1, 7, 0, 0, 0, 0, DateTimeKind.Unspecified), 7, 7, new DateTime(2025, 1, 21, 0, 0, 0, 0, DateTimeKind.Unspecified), null, "Borrowed" },
+                    { 8, 8, null, new DateTime(2025, 1, 8, 0, 0, 0, 0, DateTimeKind.Unspecified), 8, 8, new DateTime(2025, 1, 22, 0, 0, 0, 0, DateTimeKind.Unspecified), null, "Borrowed" },
+                    { 9, 9, null, new DateTime(2025, 1, 9, 0, 0, 0, 0, DateTimeKind.Unspecified), 9, 9, new DateTime(2025, 1, 23, 0, 0, 0, 0, DateTimeKind.Unspecified), null, "Borrowed" },
+                    { 10, 10, null, new DateTime(2025, 1, 10, 0, 0, 0, 0, DateTimeKind.Unspecified), 10, 10, new DateTime(2025, 1, 24, 0, 0, 0, 0, DateTimeKind.Unspecified), null, "Borrowed" },
+                    { 11, 11, null, new DateTime(2025, 1, 11, 0, 0, 0, 0, DateTimeKind.Unspecified), 1, 11, new DateTime(2025, 1, 25, 0, 0, 0, 0, DateTimeKind.Unspecified), new DateTime(2025, 1, 20, 0, 0, 0, 0, DateTimeKind.Unspecified), "Returned" },
+                    { 12, 12, null, new DateTime(2025, 1, 12, 0, 0, 0, 0, DateTimeKind.Unspecified), 2, 12, new DateTime(2025, 1, 26, 0, 0, 0, 0, DateTimeKind.Unspecified), new DateTime(2025, 1, 24, 0, 0, 0, 0, DateTimeKind.Unspecified), "Returned" },
+                    { 13, 13, null, new DateTime(2025, 1, 13, 0, 0, 0, 0, DateTimeKind.Unspecified), 3, 13, new DateTime(2025, 1, 27, 0, 0, 0, 0, DateTimeKind.Unspecified), new DateTime(2025, 1, 25, 0, 0, 0, 0, DateTimeKind.Unspecified), "Returned" },
+                    { 14, 14, null, new DateTime(2025, 1, 14, 0, 0, 0, 0, DateTimeKind.Unspecified), 4, 14, new DateTime(2025, 1, 28, 0, 0, 0, 0, DateTimeKind.Unspecified), new DateTime(2025, 1, 26, 0, 0, 0, 0, DateTimeKind.Unspecified), "Returned" },
+                    { 15, 15, null, new DateTime(2025, 1, 15, 0, 0, 0, 0, DateTimeKind.Unspecified), 5, 15, new DateTime(2025, 1, 29, 0, 0, 0, 0, DateTimeKind.Unspecified), new DateTime(2025, 1, 27, 0, 0, 0, 0, DateTimeKind.Unspecified), "Returned" },
+                    { 16, 16, null, new DateTime(2025, 1, 16, 0, 0, 0, 0, DateTimeKind.Unspecified), 6, 16, new DateTime(2025, 1, 30, 0, 0, 0, 0, DateTimeKind.Unspecified), new DateTime(2025, 1, 28, 0, 0, 0, 0, DateTimeKind.Unspecified), "Returned" },
+                    { 17, 17, null, new DateTime(2025, 1, 17, 0, 0, 0, 0, DateTimeKind.Unspecified), 7, 17, new DateTime(2025, 1, 31, 0, 0, 0, 0, DateTimeKind.Unspecified), new DateTime(2025, 1, 29, 0, 0, 0, 0, DateTimeKind.Unspecified), "Returned" },
+                    { 18, 18, null, new DateTime(2025, 1, 18, 0, 0, 0, 0, DateTimeKind.Unspecified), 8, 18, new DateTime(2025, 2, 1, 0, 0, 0, 0, DateTimeKind.Unspecified), new DateTime(2025, 1, 30, 0, 0, 0, 0, DateTimeKind.Unspecified), "Returned" },
+                    { 19, 19, null, new DateTime(2025, 1, 19, 0, 0, 0, 0, DateTimeKind.Unspecified), 9, 19, new DateTime(2025, 2, 2, 0, 0, 0, 0, DateTimeKind.Unspecified), new DateTime(2025, 1, 31, 0, 0, 0, 0, DateTimeKind.Unspecified), "Returned" },
+                    { 20, 20, null, new DateTime(2025, 1, 20, 0, 0, 0, 0, DateTimeKind.Unspecified), 10, 20, new DateTime(2025, 2, 3, 0, 0, 0, 0, DateTimeKind.Unspecified), new DateTime(2025, 2, 2, 0, 0, 0, 0, DateTimeKind.Unspecified), "Returned" },
+                    { 21, 21, null, new DateTime(2024, 12, 20, 0, 0, 0, 0, DateTimeKind.Unspecified), 11, 21, new DateTime(2025, 1, 3, 0, 0, 0, 0, DateTimeKind.Unspecified), null, "Overdue" },
+                    { 22, 22, null, new DateTime(2024, 12, 21, 0, 0, 0, 0, DateTimeKind.Unspecified), 12, 22, new DateTime(2025, 1, 4, 0, 0, 0, 0, DateTimeKind.Unspecified), null, "Overdue" },
+                    { 23, 23, null, new DateTime(2024, 12, 22, 0, 0, 0, 0, DateTimeKind.Unspecified), 13, 23, new DateTime(2025, 1, 5, 0, 0, 0, 0, DateTimeKind.Unspecified), null, "Overdue" },
+                    { 24, 24, null, new DateTime(2024, 12, 23, 0, 0, 0, 0, DateTimeKind.Unspecified), 14, 24, new DateTime(2025, 1, 6, 0, 0, 0, 0, DateTimeKind.Unspecified), null, "Overdue" },
+                    { 25, 25, null, new DateTime(2024, 12, 24, 0, 0, 0, 0, DateTimeKind.Unspecified), 15, 25, new DateTime(2025, 1, 7, 0, 0, 0, 0, DateTimeKind.Unspecified), null, "Overdue" },
+                    { 26, 26, null, new DateTime(2024, 12, 25, 0, 0, 0, 0, DateTimeKind.Unspecified), 16, 26, new DateTime(2025, 1, 8, 0, 0, 0, 0, DateTimeKind.Unspecified), null, "Overdue" },
+                    { 27, 27, null, new DateTime(2024, 12, 26, 0, 0, 0, 0, DateTimeKind.Unspecified), 17, 27, new DateTime(2025, 1, 9, 0, 0, 0, 0, DateTimeKind.Unspecified), null, "Overdue" },
+                    { 28, 28, null, new DateTime(2024, 12, 27, 0, 0, 0, 0, DateTimeKind.Unspecified), 18, 28, new DateTime(2025, 1, 10, 0, 0, 0, 0, DateTimeKind.Unspecified), null, "Overdue" },
+                    { 29, 29, null, new DateTime(2024, 12, 28, 0, 0, 0, 0, DateTimeKind.Unspecified), 19, 29, new DateTime(2025, 1, 11, 0, 0, 0, 0, DateTimeKind.Unspecified), null, "Overdue" },
+                    { 30, 30, null, new DateTime(2024, 12, 29, 0, 0, 0, 0, DateTimeKind.Unspecified), 20, 30, new DateTime(2025, 1, 12, 0, 0, 0, 0, DateTimeKind.Unspecified), null, "Overdue" },
+                    { 31, 31, null, new DateTime(2025, 2, 1, 0, 0, 0, 0, DateTimeKind.Unspecified), 21, 31, new DateTime(2025, 2, 15, 0, 0, 0, 0, DateTimeKind.Unspecified), null, "Borrowed" },
+                    { 32, 32, null, new DateTime(2025, 2, 2, 0, 0, 0, 0, DateTimeKind.Unspecified), 22, 32, new DateTime(2025, 2, 16, 0, 0, 0, 0, DateTimeKind.Unspecified), null, "Borrowed" },
+                    { 33, 33, null, new DateTime(2025, 2, 3, 0, 0, 0, 0, DateTimeKind.Unspecified), 23, 33, new DateTime(2025, 2, 17, 0, 0, 0, 0, DateTimeKind.Unspecified), null, "Borrowed" },
+                    { 34, 34, null, new DateTime(2025, 2, 4, 0, 0, 0, 0, DateTimeKind.Unspecified), 24, 34, new DateTime(2025, 2, 18, 0, 0, 0, 0, DateTimeKind.Unspecified), null, "Borrowed" },
+                    { 35, 35, null, new DateTime(2025, 2, 5, 0, 0, 0, 0, DateTimeKind.Unspecified), 25, 35, new DateTime(2025, 2, 19, 0, 0, 0, 0, DateTimeKind.Unspecified), null, "Borrowed" },
+                    { 36, 36, null, new DateTime(2025, 2, 6, 0, 0, 0, 0, DateTimeKind.Unspecified), 26, 36, new DateTime(2025, 2, 20, 0, 0, 0, 0, DateTimeKind.Unspecified), null, "Borrowed" },
+                    { 37, 37, null, new DateTime(2025, 2, 7, 0, 0, 0, 0, DateTimeKind.Unspecified), 27, 37, new DateTime(2025, 2, 21, 0, 0, 0, 0, DateTimeKind.Unspecified), null, "Borrowed" },
+                    { 38, 38, null, new DateTime(2025, 2, 8, 0, 0, 0, 0, DateTimeKind.Unspecified), 28, 38, new DateTime(2025, 2, 22, 0, 0, 0, 0, DateTimeKind.Unspecified), null, "Borrowed" },
+                    { 39, 39, null, new DateTime(2025, 2, 9, 0, 0, 0, 0, DateTimeKind.Unspecified), 29, 39, new DateTime(2025, 2, 23, 0, 0, 0, 0, DateTimeKind.Unspecified), null, "Borrowed" },
+                    { 40, 40, null, new DateTime(2025, 2, 10, 0, 0, 0, 0, DateTimeKind.Unspecified), 30, 40, new DateTime(2025, 2, 24, 0, 0, 0, 0, DateTimeKind.Unspecified), null, "Borrowed" },
+                    { 41, 41, null, new DateTime(2025, 2, 11, 0, 0, 0, 0, DateTimeKind.Unspecified), 31, 41, new DateTime(2025, 2, 25, 0, 0, 0, 0, DateTimeKind.Unspecified), new DateTime(2025, 2, 20, 0, 0, 0, 0, DateTimeKind.Unspecified), "Returned" },
+                    { 42, 42, null, new DateTime(2025, 2, 12, 0, 0, 0, 0, DateTimeKind.Unspecified), 32, 42, new DateTime(2025, 2, 26, 0, 0, 0, 0, DateTimeKind.Unspecified), new DateTime(2025, 2, 22, 0, 0, 0, 0, DateTimeKind.Unspecified), "Returned" },
+                    { 43, 43, null, new DateTime(2025, 2, 13, 0, 0, 0, 0, DateTimeKind.Unspecified), 33, 43, new DateTime(2025, 2, 27, 0, 0, 0, 0, DateTimeKind.Unspecified), new DateTime(2025, 2, 24, 0, 0, 0, 0, DateTimeKind.Unspecified), "Returned" },
+                    { 44, 44, null, new DateTime(2025, 2, 14, 0, 0, 0, 0, DateTimeKind.Unspecified), 34, 44, new DateTime(2025, 2, 28, 0, 0, 0, 0, DateTimeKind.Unspecified), new DateTime(2025, 2, 26, 0, 0, 0, 0, DateTimeKind.Unspecified), "Returned" },
+                    { 45, 45, null, new DateTime(2025, 2, 15, 0, 0, 0, 0, DateTimeKind.Unspecified), 35, 45, new DateTime(2025, 3, 1, 0, 0, 0, 0, DateTimeKind.Unspecified), new DateTime(2025, 2, 27, 0, 0, 0, 0, DateTimeKind.Unspecified), "Returned" },
+                    { 46, 46, null, new DateTime(2025, 2, 16, 0, 0, 0, 0, DateTimeKind.Unspecified), 36, 46, new DateTime(2025, 3, 2, 0, 0, 0, 0, DateTimeKind.Unspecified), new DateTime(2025, 2, 28, 0, 0, 0, 0, DateTimeKind.Unspecified), "Returned" },
+                    { 47, 47, null, new DateTime(2025, 2, 17, 0, 0, 0, 0, DateTimeKind.Unspecified), 37, 47, new DateTime(2025, 3, 3, 0, 0, 0, 0, DateTimeKind.Unspecified), new DateTime(2025, 3, 1, 0, 0, 0, 0, DateTimeKind.Unspecified), "Returned" },
+                    { 48, 48, null, new DateTime(2025, 2, 18, 0, 0, 0, 0, DateTimeKind.Unspecified), 38, 48, new DateTime(2025, 3, 4, 0, 0, 0, 0, DateTimeKind.Unspecified), new DateTime(2025, 3, 2, 0, 0, 0, 0, DateTimeKind.Unspecified), "Returned" },
+                    { 49, 49, null, new DateTime(2025, 2, 19, 0, 0, 0, 0, DateTimeKind.Unspecified), 39, 49, new DateTime(2025, 3, 5, 0, 0, 0, 0, DateTimeKind.Unspecified), new DateTime(2025, 3, 3, 0, 0, 0, 0, DateTimeKind.Unspecified), "Returned" },
+                    { 50, 50, null, new DateTime(2025, 2, 20, 0, 0, 0, 0, DateTimeKind.Unspecified), 40, 50, new DateTime(2025, 3, 6, 0, 0, 0, 0, DateTimeKind.Unspecified), new DateTime(2025, 3, 4, 0, 0, 0, 0, DateTimeKind.Unspecified), "Returned" },
+                    { 51, 1, null, new DateTime(2025, 1, 1, 0, 0, 0, 0, DateTimeKind.Unspecified), 41, 51, new DateTime(2025, 1, 15, 0, 0, 0, 0, DateTimeKind.Unspecified), null, "Overdue" },
+                    { 52, 2, null, new DateTime(2025, 1, 2, 0, 0, 0, 0, DateTimeKind.Unspecified), 42, 52, new DateTime(2025, 1, 16, 0, 0, 0, 0, DateTimeKind.Unspecified), null, "Overdue" },
+                    { 53, 3, null, new DateTime(2025, 1, 3, 0, 0, 0, 0, DateTimeKind.Unspecified), 43, 53, new DateTime(2025, 1, 17, 0, 0, 0, 0, DateTimeKind.Unspecified), null, "Overdue" },
+                    { 54, 4, null, new DateTime(2025, 1, 4, 0, 0, 0, 0, DateTimeKind.Unspecified), 44, 54, new DateTime(2025, 1, 18, 0, 0, 0, 0, DateTimeKind.Unspecified), null, "Overdue" },
+                    { 55, 5, null, new DateTime(2025, 1, 5, 0, 0, 0, 0, DateTimeKind.Unspecified), 45, 55, new DateTime(2025, 1, 19, 0, 0, 0, 0, DateTimeKind.Unspecified), null, "Overdue" },
+                    { 56, 6, null, new DateTime(2025, 1, 6, 0, 0, 0, 0, DateTimeKind.Unspecified), 46, 56, new DateTime(2025, 1, 20, 0, 0, 0, 0, DateTimeKind.Unspecified), null, "Overdue" }
                 });
 
             migrationBuilder.InsertData(
@@ -1144,6 +1150,11 @@ namespace WPF_SERVER.Migrations
                 name: "IX_BorrowCards_BookID",
                 table: "BorrowCards",
                 column: "BookID");
+
+            migrationBuilder.CreateIndex(
+                name: "IX_BorrowCards_BookID1",
+                table: "BorrowCards",
+                column: "BookID1");
 
             migrationBuilder.CreateIndex(
                 name: "IX_BorrowCards_CardID",

@@ -6,6 +6,7 @@ using System.Text.Json;
 using System.Threading.Tasks;
 using WPF_SERVER.Data;
 using WPF_SERVER.Services.Implementations;
+using WPF_SERVER.Services.Interfaces;
 
 namespace WPF_SERVER.Services
 {
@@ -13,19 +14,13 @@ namespace WPF_SERVER.Services
     {
         public BookService_HoangSon BookService { get; }
         public AuthService AuthService { get; }
-<<<<<<< HEAD
-=======
-        public AccountantService AccountantService { get; }
->>>>>>> 04a192a9da84c0a101cbca7c09f16aa4f16e9526
+        public ManagerService ManagerService { get; } 
 
         public ServiceManager(LibraryContext context)
         {
             BookService = new BookService_HoangSon(context);
             AuthService = new AuthService(context);
-<<<<<<< HEAD
-=======
-            AccountantService=new AccountantService(context);
->>>>>>> 04a192a9da84c0a101cbca7c09f16aa4f16e9526
+            ManagerService = new ManagerService(context);
         }
 
         public string ProcessRequest(string request)
@@ -41,10 +36,7 @@ namespace WPF_SERVER.Services
             {
                 "BOOK" => BookService.ProcessRequest(body),
                 "AUTH" => AuthService.ProcessRequest(body),
-<<<<<<< HEAD
-=======
-                "ACCOUNTANT" => AccountantService.ProcessRequest(body),
->>>>>>> 04a192a9da84c0a101cbca7c09f16aa4f16e9526
+                "MANAGER" => ManagerService.ProcessRequest(body),
                 _ => JsonSerializer.Serialize(new { status = "error", message = "UNKNOWN_COMMAND" })
             };
         }
