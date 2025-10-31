@@ -7,7 +7,7 @@ using System.Threading.Tasks;
 
 namespace MVC_Client.Controllers
 {
-    public class BooksController : Controller
+    public class BooksController : BaseController
     {
         private readonly TcpClientService _tcpClient;
 
