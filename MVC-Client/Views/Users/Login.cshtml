@@ -29,6 +29,17 @@
 		</div>
 		<p class="subtitle">Chào mừng bạn trở lại!</p>
 
+		@* Hiển thị lỗi validation tổng quát *@
+		@if (!ViewData.ModelState.IsValid && ViewData.ModelState[""]?.Errors.Count > 0)
+		{
+			<div class="alert alert-danger">
+				@foreach (var error in ViewData.ModelState[""].Errors)
+				{
+					<div><i class="fas fa-exclamation-circle"></i> @error.ErrorMessage</div>
+				}
+			</div>
+		}
+
 		<form asp-controller="Users" asp-action="Login" method="post">
 			<div class="form-group">
 				<label asp-for="Email">Email</label>
@@ -44,8 +55,9 @@
 				<div class="input-wrapper">
 					<i class="fas fa-lock input-icon"></i>
 					<input asp-for="Password" type="password" class="form-control" placeholder="Nhập mật khẩu" />
-					<span asp-validation-for="Password" class="text-danger"></span>
+					
 				</div>
+				<span asp-validation-for="Password" class="text-danger"></span>
 			</div>
 
 			<div class="checkbox-wrapper">

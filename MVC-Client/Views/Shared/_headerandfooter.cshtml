@@ -82,16 +82,28 @@
                     {
                         <span class="navbar-text me-3">
                             Xin chào, @email
-                            @if (roleId == 1)
+                            @if (roleId == 5)
                             {
                                 <span class="badge bg-danger">Admin</span>
+                            }
+                            else if (roleId == 4)
+                            {
+                                <span class="badge bg-light">Quản lý</span>
+                            }
+                            else if (roleId == 3)
+                            {
+                                <span class="badge bg-info">Kế toán</span>
                             }
                             else if (roleId == 2)
                             {
                                 <span class="badge bg-info">Thủ thư</span>
                             }
+                            else if (roleId == 1)
+                            {
+                                <span class="badge bg-info">Người dùng</span>
+                            }
                         </span>
-                        <form asp-action="Logout" asp-controller="Account" method="post" class="d-inline">
+                        <form asp-action="Logout" asp-controller="Users" method="post" class="d-inline">
                             <button type="submit" class="btn btn-outline-danger btn-sm">Đăng xuất</button>
                         </form>
                     }

@@ -70,6 +70,30 @@ namespace MVC_Client.Controllers
             return View(model);
         }
 
+        // Logout - Xóa session và chuyển về trang Login
+        [HttpPost]
+        public IActionResult Logout()
+        {
+            // Xóa toàn bộ session
+            HttpContext.Session.Clear();
+
+            // Hoặc xóa từng key cụ thể:
+            // HttpContext.Session.Remove("AuthToken");
+            // HttpContext.Session.Remove("UserId");
+            // HttpContext.Session.Remove("RoleId");
+            // HttpContext.Session.Remove("Email");
+
+            return RedirectToAction("Login", "Users");
+        }
+
+        // Hoặc có thể dùng GET nếu muốn logout qua link
+        [HttpGet]
+        public IActionResult LogoutGet()
+        {
+            HttpContext.Session.Clear();
+            return RedirectToAction("Login", "Account");
+        }
+
         public IActionResult Register()
         {
             return View();
