@@ -1,10 +1,11 @@
-﻿using Microsoft.AspNetCore.Mvc;
+﻿using Microsoft.AspNetCore.Http;
+using Microsoft.AspNetCore.Mvc;
 using MVC_Client.Models.ViewModels;
 using MVC_Client.Services;
 
 namespace MVC_Client.Controllers
 {
-    public class UsersController : Controller
+    public class UsersController : BaseController
     {
         private readonly TcpClientService _tcpClient;
 
@@ -35,12 +36,25 @@ namespace MVC_Client.Controllers
                         var parts = response.Split('|');
                         string token = parts[1];
                         int userId = int.Parse(parts[2]);
-                        string role = parts[3];
+                        int roleId = int.Parse(parts[3]);
 
-                        /*HttpContext.Session.SetString("AuthToken", token);
+                        // Lưu thông tin vào Session
+                        HttpContext.Session.SetString("AuthToken", token);
                         HttpContext.Session.SetInt32("UserId", userId);
-                        HttpContext.Session.SetString("Role", role);*/
+                        HttpContext.Session.SetInt32("RoleId", roleId);
+                        HttpContext.Session.SetString("Email", model.Email);
 
+                        /*return roleId switch
+                        {
+                            1 => RedirectToAction("Index", "Home"),       // User
+                            2 => RedirectToAction("Index", "Librarian"),  // Thủ thư
+                            3 => RedirectToAction("Index", "Secretary"),  // Kế toán
+                            4 => RedirectToAction("Index", "Manager")     // Manager
+                            5 => RedirectToAction("Index", "Admin")       // Admin
+                            _ => RedirectToAction("Index", "Home")        // Mặc định
+                        };*/
+
+                        /// TEST demo to redirect to action
                         return RedirectToAction("Index", "Home");
                     }
                     else
@@ -59,6 +73,70 @@ namespace MVC_Client.Controllers
         public IActionResult Register()
         {
             return View();
+        }
+
+        public IActionResult AccessDenied()
+        {
+            ViewBag.RoleName = HttpContext.Session.GetInt32("RoleId") switch
+            {
+                1 => "User",
+                2 => "Librarian",
+                3 => "Secretary",
+                4 => "Manager",
+                5 => "Admin",
+                _ => "Unknown"
+            };
+            return View();
+        }
+
+        // Xem hồ sơ cá nhân - Tất cả user
+        public async Task<IActionResult> Profile()
+        {
+            var authCheck = CheckAuth();
+            if (authCheck != null) return authCheck;
+
+            // Xem profile của chính mình
+            return View();
+        }
+
+        // Quản lý tất cả user - Chỉ Admin
+        public async Task<IActionResult> Index()
+        {
+            var roleCheck = CheckAdminRole();
+            if (roleCheck != null) return roleCheck;
+
+            // Logic lấy danh sách user
+            return View();
+        }
+
+        // Tạo user mới - Chỉ Admin
+        public IActionResult Create()
+        {
+            var roleCheck = CheckAdminRole();
+            if (roleCheck != null) return roleCheck;
+
+            return View();
+        }
+
+        /*[HttpPost]
+        public async Task<IActionResult> Create(UserViewModel model)
+        {
+            var roleCheck = CheckAdminRole();
+            if (roleCheck != null) return roleCheck;
+
+            // Logic tạo user
+            return RedirectToAction(nameof(Index));
+        }*/
+
+        // Xóa user - Chỉ Admin
+        [HttpPost]
+        public async Task<IActionResult> Delete(int id)
+        {
+            var roleCheck = CheckAdminRole();
+            if (roleCheck != null) return roleCheck;
+
+            // Logic xóa user
+            return RedirectToAction(nameof(Index));
         }
     }
 }

@@ -75,12 +75,15 @@ namespace WPF_SERVER.Services.Implementations
                 var userAccount = _context.Users
                     .Include(u => u.Role)
                     .FirstOrDefault(u => u.Email == email && u.Password == password);
+
                 if (userAccount != null)
                 {
                     string token = Guid.NewGuid().ToString();
 
-                    // Response: LOGIN_OK|token|userId|roleName
-                    //return $"{TcpProtocol.LOGIN_SUCCESS}|{token}|{userAccount.UserId}|{userAccount.Role}";
+                    // Log thông tin đăng nhập
+                    _logger?.Invoke($"[{DateTime.Now:HH:mm:ss}] User logged in: {email} (Role: {userAccount.RoleID})");
+
+                    // Trả về: LOGIN_OK|token|userId|roleId
                     return $"{TcpProtocol.LOGIN_SUCCESS}|{token}|{userAccount.UserID}|{userAccount.RoleID}";
                 }
 
