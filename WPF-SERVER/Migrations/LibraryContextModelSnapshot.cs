@@ -349,9 +349,6 @@ namespace WPF_SERVER.Migrations
 
                     SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("BorrowID"));
 
-                    b.Property<int?>("BookID")
-                        .HasColumnType("int");
-
                     b.Property<DateTime>("BorrowDate")
                         .HasColumnType("datetime2");
 
@@ -373,8 +370,6 @@ namespace WPF_SERVER.Migrations
                         .HasColumnType("nvarchar(20)");
 
                     b.HasKey("BorrowID");
-
-                    b.HasIndex("BookID");
 
                     b.HasIndex("CardID");
 
@@ -1421,10 +1416,6 @@ namespace WPF_SERVER.Migrations
 
             modelBuilder.Entity("WPF_SERVER.Models.BorrowCard", b =>
                 {
-                    b.HasOne("WPF_SERVER.Models.Book", null)
-                        .WithMany("BorrowCards")
-                        .HasForeignKey("BookID");
-
                     b.HasOne("WPF_SERVER.Models.Card", "Card")
                         .WithMany("BorrowCards")
                         .HasForeignKey("CardID")
@@ -1495,8 +1486,6 @@ namespace WPF_SERVER.Migrations
             modelBuilder.Entity("WPF_SERVER.Models.Book", b =>
                 {
                     b.Navigation("BookCopies");
-
-                    b.Navigation("BorrowCards");
 
                     b.Navigation("CartItems");
                 });

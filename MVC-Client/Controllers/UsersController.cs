@@ -1,5 +1,7 @@
-﻿using Microsoft.AspNetCore.Http;
+﻿using System.Text.Json;
+using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Mvc;
+using MVC_Client.Models;
 using MVC_Client.Models.ViewModels;
 using MVC_Client.Services;
 
@@ -49,13 +51,17 @@ namespace MVC_Client.Controllers
                             1 => RedirectToAction("Index", "Home"),       // User
                             2 => RedirectToAction("Index", "Librarian"),  // Thủ thư
                             3 => RedirectToAction("Index", "Secretary"),  // Kế toán
-                            4 => RedirectToAction("Index", "Manager")     // Manager
-                            5 => RedirectToAction("Index", "Admin")       // Admin
+                            4 => RedirectToAction("Index", "Manager"),    // Manager
+                            5 => RedirectToAction("Index", "Admin"),      // Admin
                             _ => RedirectToAction("Index", "Home")        // Mặc định
                         };*/
 
                         /// TEST demo to redirect to action
-                        return RedirectToAction("Index", "Home");
+                        return roleId switch
+                        {
+                            5 => RedirectToAction("Index", "Users"),      // Admin
+                            _ => RedirectToAction("Index", "Home")        // Mặc định
+                        };
                     }
                     else
                     {
@@ -76,12 +82,6 @@ namespace MVC_Client.Controllers
         {
             // Xóa toàn bộ session
             HttpContext.Session.Clear();
-
-            // Hoặc xóa từng key cụ thể:
-            // HttpContext.Session.Remove("AuthToken");
-            // HttpContext.Session.Remove("UserId");
-            // HttpContext.Session.Remove("RoleId");
-            // HttpContext.Session.Remove("Email");
 
             return RedirectToAction("Login", "Users");
         }
@@ -130,7 +130,58 @@ namespace MVC_Client.Controllers
             if (roleCheck != null) return roleCheck;
 
             // Logic lấy danh sách user
-            return View();
+            // 1️. Lấy danh sách user
+            /*string userListResponse = await _tcpClient.SendRequestAsync("GET_ALL_USERS", null);
+            List<User> users = new();
+
+            if (!userListResponse.StartsWith("ERROR"))
+            {
+                users = JsonSerializer.Deserialize<List<User>>(userListResponse, new JsonSerializerOptions
+                {
+                    PropertyNameCaseInsensitive = true
+                });
+            }*/
+
+            string userListResponse = await _tcpClient.SendRequestAsync("GET_ALL_USERS");
+            if (string.IsNullOrWhiteSpace(userListResponse) || !userListResponse.TrimStart().StartsWith("["))
+            {
+                Console.WriteLine("⚠️ Server response is not valid JSON:");
+                Console.WriteLine(userListResponse);
+                ViewBag.Error = "Server returned invalid data.";
+                return View(new List<User>());
+            }
+            if (userListResponse.StartsWith("ERROR"))
+            {
+                ViewBag.Error = userListResponse;
+                return View(new List<User>());
+            }
+
+            var users = JsonSerializer.Deserialize<List<User>>(userListResponse, new JsonSerializerOptions
+            {
+                PropertyNameCaseInsensitive = true
+            });
+
+            // 2️. Lấy thống kê
+            string statsResponse = await _tcpClient.SendRequestAsync("GET_USER_STATS");
+            //var stats = new { TotalUsers = 0, TotalManagers = 0, TotalMembers = 0 };
+
+            if (statsResponse.StartsWith("ERROR"))
+            {
+                ViewBag.Error = userListResponse;
+                return View(new List<User>());
+            }
+
+            var stats = JsonSerializer.Deserialize<UserStats>(statsResponse, new JsonSerializerOptions
+            {
+                PropertyNameCaseInsensitive = true
+            });
+
+            // 3️⃣ Gửi dữ liệu ra View
+            ViewBag.TotalUsers = stats?.TotalUsers ?? 0;
+            ViewBag.TotalManagers = stats?.TotalManagers ?? 0;
+            ViewBag.TotalMembers = stats?.TotalMembers ?? 0;
+            return View(users);
+            //return View();
         }
 
         // Tạo user mới - Chỉ Admin
