@@ -15,6 +15,8 @@ public static class TcpProtocol
     public static string REGISTER_REQUEST = "REGISTER";
     public static string REGISTER_SUCCESS = "REGISTER_OK";
     public static string REGISTER_FAILED = "REGISTER_FAIL";
+    public static string REGISTER_EMAIL_EXISTS = "EMAIL_EXISTS";
+    public static string REGISTER_PHONE_EXISTS = "PHONE_EXISTS";
 
     // --- USER MANAGEMENT ---
     // Lấy danh sách người dùng

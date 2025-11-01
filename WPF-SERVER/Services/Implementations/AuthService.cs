@@ -41,10 +41,10 @@ namespace WPF_SERVER.Services.Implementations
                     return ProcessLoginRequest(request);
                 }
                 // Các request khác của bạn (book, etc.)
-                /*else if (request.StartsWith("GET_BOOKS"))
+                else if (request.StartsWith(TcpProtocol.REGISTER_REQUEST))
                 {
-                    return ProcessGetBooks(request);
-                }*/
+                    return ProcessRegisterRequest(request);
+                }
                 else if (request == TcpProtocol.PING)
                 {
                     return TcpProtocol.PONG;
@@ -93,6 +93,71 @@ namespace WPF_SERVER.Services.Implementations
             {
                 Console.WriteLine($"Login error: {ex.Message}");
                 return TcpProtocol.LOGIN_FAILED;
+            }
+        }
+
+        //  REGISTER PROCESSOR
+        private string ProcessRegisterRequest(string request)
+        {
+            try
+            {
+                var parts = request.Split('|');
+                if (parts.Length != 6 || parts[0] != TcpProtocol.REGISTER_REQUEST)
+                {
+                    return TcpProtocol.REGISTER_FAILED;
+                }
+
+                string fullName = parts[1];
+                string email = parts[2];
+                string password = parts[3];
+                string phone = parts[4];
+                string address = parts[5];
+
+                // Kiểm tra email đã tồn tại
+                var existingEmail = _context.Users.FirstOrDefault(u => u.Email == email);
+                if (existingEmail != null)
+                {
+                    _logger?.Invoke($"[{DateTime.Now:HH:mm:ss}] Register failed: Email already exists - {email}");
+                    return TcpProtocol.REGISTER_EMAIL_EXISTS + "|Email này đã được đăng ký";
+                }
+
+                // Kiểm tra số điện thoại đã tồn tại
+                var existingPhone = _context.Users.FirstOrDefault(u => u.Phone == phone);
+                if (existingPhone != null)
+                {
+                    _logger?.Invoke($"[{DateTime.Now:HH:mm:ss}] Register failed: Phone already exists - {phone}");
+                    return TcpProtocol.REGISTER_PHONE_EXISTS + "|Số điện thoại này đã được đăng ký";
+                }
+
+                // Tạo user mới
+                var newUser = new User
+                {
+                    FullName = fullName,
+                    Email = email,
+                    Password = password, // Nên hash password trước khi lưu
+                    Phone = phone,
+                    Address = address,
+                    RoleID = 1, // Mặc định là User (roleId = 1)
+                    CreatedAt = DateTime.Now
+                };
+
+                _context.Users.Add(newUser);
+                _context.SaveChanges();
+
+                // Tạo token cho user mới đăng ký
+                string token = Guid.NewGuid().ToString();
+
+                // Log thông tin đăng ký thành công
+                _logger?.Invoke($"[{DateTime.Now:HH:mm:ss}] New user registered: {email} - {fullName}");
+
+                // Trả về: REGISTER_OK|token|userId|roleId
+                return $"{TcpProtocol.REGISTER_SUCCESS}|{token}|{newUser.UserID}|{newUser.RoleID}";
+            }
+            catch (Exception ex)
+            {
+                _logger?.Invoke($"[{DateTime.Now:HH:mm:ss}] Register error: {ex.Message}");
+                Console.WriteLine($"Register error: {ex.Message}");
+                return TcpProtocol.REGISTER_FAILED + "|Có lỗi xảy ra trong quá trình đăng ký";
             }
         }
     }

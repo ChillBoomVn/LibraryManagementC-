@@ -99,6 +99,75 @@ namespace MVC_Client.Controllers
             return View();
         }
 
+        //POST data
+        [HttpPost]
+        public async Task<IActionResult> Register(RegisterViewModel model)
+        {
+            if (ModelState.IsValid)
+            {
+                try
+                {
+                    // Gửi request đăng ký với đầy đủ thông tin
+                    string request = $"AUTH|REGISTER|{model.FullName}|{model.Email}|{model.Password}|{model.Phone}|{model.Address}";
+                    string response = await _tcpClient.SendRequestAsync(request);
+
+                    // Response: REGISTER_OK|token|userId|roleId
+                    if (response.StartsWith("REGISTER_OK"))
+                    {
+                        var parts = response.Split('|');
+                        string token = parts[1];
+                        int userId = int.Parse(parts[2]);
+                        int roleId = int.Parse(parts[3]);
+
+                        // Lưu thông tin vào Session
+                        HttpContext.Session.SetString("AuthToken", token);
+                        HttpContext.Session.SetInt32("UserId", userId);
+                        HttpContext.Session.SetInt32("RoleId", roleId);
+                        HttpContext.Session.SetString("Email", model.Email);
+
+                        // Thông báo đăng ký thành công
+                        TempData["SuccessMessage"] = "Đăng ký tài khoản thành công!";
+
+                        // Redirect theo role
+                        return roleId switch
+                        {
+                            5 => RedirectToAction("Index", "Admin"),      // Admin
+                            4 => RedirectToAction("Index", "Manager"),    // Quản lý
+                            3 => RedirectToAction("Index", "Accountant"), // Kế toán
+                            2 => RedirectToAction("Index", "Librarian"),  // Thủ thư
+                            1 => RedirectToAction("Index", "Home"),       // Người dùng
+                            _ => RedirectToAction("Index", "Home")        // Mặc định
+                        };
+                    }
+                    else if (response.StartsWith("REGISTER_FAIL"))
+                    {
+                        var parts = response.Split('|');
+                        string errorMessage = parts.Length > 1 ? parts[1] : "Đăng ký thất bại!";
+                        ModelState.AddModelError("", errorMessage);
+                    }
+                    else if (response.StartsWith("EMAIL_EXISTS"))
+                    {
+                        ModelState.AddModelError("Email", "Email này đã được đăng ký!");
+                    }
+                    else if (response.StartsWith("PHONE_EXISTS"))
+                    {
+                        ModelState.AddModelError("Phone", "Số điện thoại này đã được đăng ký!");
+                    }
+                    else
+                    {
+                        ModelState.AddModelError("", "Đăng ký thất bại! Vui lòng thử lại.");
+                    }
+                }
+                catch (Exception ex)
+                {
+                    // Log lỗi nếu cần
+                    // _logger.LogError(ex, "Lỗi khi đăng ký tài khoản");
+                    ModelState.AddModelError("", "Lỗi kết nối server! Vui lòng thử lại sau.");
+                }
+            }
+            return View(model);
+        }
+
         public IActionResult AccessDenied()
         {
             ViewBag.RoleName = HttpContext.Session.GetInt32("RoleId") switch

@@ -1,4 +1,6 @@
-﻿@{
+﻿@model MVC_Client.Models.ViewModels.RegisterViewModel;
+
+@{
 	Layout = "_AuthLayout";
 	ViewData["Title"] = "Đăng Ký";
 	ViewData["CssFile"] = "register.css";
@@ -21,70 +23,96 @@
 			<p>Điền thông tin để bắt đầu sử dụng hệ thống</p>
 		</div>
 
-		<form id="registerForm" action="/Account/Register" method="POST">
-			<div class="form-row">
-				<div class="form-group">
-					<label>Họ <span class="required">*</span></label>
-					<div class="input-wrapper">
-						<i class="fas fa-user"></i>
-						<input type="text" name="FirstName" class="form-control" placeholder="Nhập họ" required>
-					</div>
-					<span class="error-message">Vui lòng nhập họ</span>
-				</div>
+		@* Hiển thị thông báo thành công từ TempData *@
+		@* @if (TempData["SuccessMessage"] != null)
+		{
+			<div class="alert alert-success alert-dismissible fade show" role="alert">
+				<i class="fas fa-check-circle"></i> @TempData["SuccessMessage"]
+				<button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+			</div>
+		} *@
 
-				<div class="form-group">
-					<label>Tên <span class="required">*</span></label>
-					<div class="input-wrapper">
-						<i class="fas fa-user"></i>
-						<input type="text" name="LastName" class="form-control" placeholder="Nhập tên" required>
-					</div>
-					<span class="error-message">Vui lòng nhập tên</span>
+		@* Hiển thị lỗi chung từ ModelState *@
+		@if (!ViewData.ModelState.IsValid && ViewData.ModelState[""]?.Errors.Count > 0)
+		{
+			<div class="alert alert-danger alert-dismissible fade show" role="alert">
+				<i class="fas fa-exclamation-circle"></i>
+				<strong>Có lỗi xảy ra:</strong>
+				<ul class="mb-0 mt-2">
+					@foreach (var error in ViewData.ModelState[""].Errors)
+					{
+						<li>@error.ErrorMessage</li>
+					}
+				</ul>
+				<button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+			</div>
+		}
+
+		<form asp-controller="Users" asp-action="Register" method="POST">
+			<div asp-validation-summary="ModelOnly" class="text-danger mb-3"></div>
+
+			<div class="form-group">
+				<label asp-for="FullName">Họ và tên<span class="required">*</span></label>
+				<div class="input-wrapper">
+					<i class="fas fa-user"></i>
+					<input asp-for="FullName" class="form-control" placeholder="Nhập họ và tên" />
 				</div>
+				<span asp-validation-for="FullName" class="error-message"></span>
 			</div>
 
 			<div class="form-group">
-				<label>Email <span class="required">*</span></label>
+				<label asp-for="Email">Email <span class="required">*</span></label>
 				<div class="input-wrapper">
 					<i class="fas fa-envelope"></i>
-					<input type="email" name="Email" class="form-control" placeholder="example@email.com" required>
+					<input asp-for="Email" class="form-control" placeholder="example@email.com" />
 				</div>
-				<span class="error-message">Vui lòng nhập email hợp lệ</span>
+				<span asp-validation-for="Email" class="error-message"></span>
 			</div>
 
 			<div class="form-group">
-				<label>Số điện thoại <span class="required">*</span></label>
+				<label asp-for="Phone">Số điện thoại <span class="required">*</span></label>
 				<div class="input-wrapper">
 					<i class="fas fa-phone"></i>
-					<input type="tel" name="Phone" class="form-control" placeholder="0123456789" required>
+					<input asp-for="Phone" class="form-control" placeholder="0123456789" />
 				</div>
-				<span class="error-message">Vui lòng nhập số điện thoại</span>
+				<span asp-validation-for="Phone" class="error-message"></span>
 			</div>
 
 			<div class="form-group">
-				<label>Mật khẩu <span class="required">*</span></label>
+				<label asp-for="Address">Địa chỉ <span class="required">*</span></label>
 				<div class="input-wrapper">
-					<i class="fas fa-lock"></i>
-					<input type="password" name="Password" id="password" class="form-control" placeholder="Ít nhất 8 ký tự" required>
-					<i class="fas fa-eye password-toggle" onclick="togglePassword('password')"></i>
+					<i class="fas fa-map-marker-alt"></i>
+					<input asp-for="Address" class="form-control" placeholder="Cầu Giấy, Hà Nội" />
 				</div>
-				<span class="error-message">Mật khẩu phải có ít nhất 8 ký tự</span>
+				<span asp-validation-for="Address" class="error-message"></span>
 			</div>
 
 			<div class="form-group">
-				<label>Xác nhận mật khẩu <span class="required">*</span></label>
+				<label asp-for="Password">Mật khẩu <span class="required">*</span></label>
 				<div class="input-wrapper">
 					<i class="fas fa-lock"></i>
-					<input type="password" name="ConfirmPassword" id="confirmPassword" class="form-control" placeholder="Nhập lại mật khẩu" required>
-					<i class="fas fa-eye password-toggle" onclick="togglePassword('confirmPassword')"></i>
+					<input asp-for="Password" class="form-control" id="password" placeholder="Ít nhất 8 ký tự" />
 				</div>
-				<span class="error-message">Mật khẩu không khớp</span>
+				<span asp-validation-for="Password" class="error-message"></span>
 			</div>
 
-			<div class="form-check">
-				<input type="checkbox" id="terms" name="Terms" required>
-				<label for="terms">
-					Tôi đồng ý với <a href="#">Điều khoản dịch vụ</a> và <a href="#">Chính sách bảo mật</a>
-				</label>
+			<div class="form-group">
+				<label asp-for="ConfirmPassword">Xác nhận mật khẩu <span class="required">*</span></label>
+				<div class="input-wrapper">
+					<i class="fas fa-lock"></i>
+					<input asp-for="ConfirmPassword" class="form-control" id="confirmPassword" placeholder="Nhập lại mật khẩu" />
+				</div>
+				<span asp-validation-for="ConfirmPassword" class="error-message"></span>
+			</div>
+
+			<div class="form-check-wrapper">
+				<div class="form-check">
+					<input asp-for="Terms" class="form-check-input" id="terms" />
+					<label class="form-check-label" for="terms">
+						Tôi đồng ý với <a href="#">Điều khoản dịch vụ</a> và <a href="#">Chính sách bảo mật</a>
+					</label>
+				</div>
+				<span asp-validation-for="Terms" class="error-message d-block mt-1"></span>
 			</div>
 
 			<button type="submit" class="btn-register">
@@ -110,3 +138,93 @@
 		</form>
 	</div>
 </div>
+
+@section Scripts {
+	<partial name="_ValidationScriptsPartial" />
+	<script>
+		function togglePassword(fieldId) {
+			const field = document.getElementById(fieldId);
+			const icon = field.parentElement.querySelector('.password-toggle');
+
+			if (field.type === 'password') {
+				field.type = 'text';
+				icon.classList.remove('fa-eye');
+				icon.classList.add('fa-eye-slash');
+			} else {
+				field.type = 'password';
+				icon.classList.remove('fa-eye-slash');
+				icon.classList.add('fa-eye');
+			}
+		}
+
+		// Tự động ẩn alert sau 5 giây
+		setTimeout(function() {
+			var alerts = document.querySelectorAll('.alert');
+			alerts.forEach(function(alert) {
+				var bsAlert = new bootstrap.Alert(alert);
+				bsAlert.close();
+			});
+		}, 5000);
+	</script>
+	<style>
+		/* Style cho error message */
+		.error-message {
+			display: block;
+			color: #dc3545;
+			font-size: 0.875rem;
+			margin-top: 0.25rem;
+		}
+
+			.error-message:empty {
+				display: none;
+			}
+
+		/* Highlight input có lỗi */
+		.input-wrapper.has-error input {
+			border-color: #dc3545;
+		}
+
+		.input-wrapper.has-error {
+			border-color: #dc3545;
+		}
+
+		/* Form check wrapper */
+		.form-check-wrapper {
+			margin-bottom: 1rem;
+		}
+
+		.form-check {
+			margin-bottom: 0;
+		}
+
+			.form-check .error-message {
+				margin-left: 1.5rem; /* Căn lề với checkbox */
+				padding-left: 0;
+			}
+
+		/* Alert styles */
+		.alert {
+			border-radius: 8px;
+			padding: 1rem;
+		}
+
+			.alert ul {
+				list-style: none;
+				padding-left: 0;
+			}
+
+			.alert li {
+				padding: 0.25rem 0;
+			}
+
+			.alert i {
+				margin-right: 0.5rem;
+			}
+
+		/* Required star */
+		.required {
+			color: #dc3545;
+			margin-left: 2px;
+		}
+	</style>
+}
