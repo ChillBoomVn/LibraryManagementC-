@@ -1,190 +1,309 @@
 ﻿@*
   đây là file _header.cshtml and _footer.cshtml
 *@
+@{
+	var userId = Context.Session.GetInt32("UserId");
+	var email = Context.Session.GetString("Email");
+	var roleId = Context.Session.GetInt32("RoleId");
+}
 
 <!doctype html>
 <html lang="en">
 <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>@ViewData["Title"] - Library</title>
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1" />
+	<title>@ViewData["Title"] - Library</title>
 
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+	<link rel="preconnect" href="https://fonts.googleapis.com" />
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 
-    <link rel="stylesheet" href="~/css/bootstrap.min.css" asp-append-version="true" />
-    <link rel="stylesheet" href="~/css/bootstrap-icons.css" asp-append-version="true" />
-    <link rel="stylesheet" href="~/css/owl.carousel.min.css" asp-append-version="true" />
-    <link rel="stylesheet" href="~/css/templatemo-pod-talk.css" asp-append-version="true" />
+	<link rel="stylesheet" href="~/css/bootstrap.min.css" asp-append-version="true" />
+	<link rel="stylesheet" href="~/css/bootstrap-icons.css" asp-append-version="true" />
+	<link rel="stylesheet" href="~/css/owl.carousel.min.css" asp-append-version="true" />
+	<link rel="stylesheet" href="~/css/templatemo-pod-talk.css" asp-append-version="true" />
 
-    @RenderSection("Styles", required: false)
+	@RenderSection("Styles", required: false)
 </head>
 
 <body>
-    @RenderBody()
-    <header>
-        <nav class="navbar navbar-expand-lg">
-            <div class="container">
-                <a class="navbar-brand me-lg-5 me-0" href="/">
-                    <img src="~/Static/img/logo.png" class="logo-image img-fluid" alt="Ava" />
-                </a>
+	@RenderBody()
+	<header>
+		<nav class="navbar navbar-expand-lg">
+			<div class="container">
+				<a class="navbar-brand me-lg-5 me-0" href="/">
+					<img src="~/Static/img/logo.png" class="logo-image img-fluid" alt="Ava" />
+				</a>
 
-                <form action="#" method="get" class="custom-form search-form flex-fill me-3" role="search">
-                    <div class="input-group input-group-lg">
-                        <input name="search" type="search" class="form-control" id="search" placeholder="Search Book" aria-label="Search" />
-                        <button type="submit" class="form-control" id="submit">
-                            <i class="bi-search"></i>
-                        </button>
-                    </div>
-                </form>
+				<form action="#" method="get" class="custom-form search-form flex-fill me-3" role="search">
+					<div class="input-group input-group-lg">
+						<input name="search" type="search" class="form-control" id="search" placeholder="Search Book" aria-label="Search" />
+						<button type="submit" class="form-control" id="submit">
+							<i class="bi-search"></i>
+						</button>
+					</div>
+				</form>
 
-                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
-                        aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
-                    <span class="navbar-toggler-icon"></span>
-                </button>
+				<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+						aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+					<span class="navbar-toggler-icon"></span>
+				</button>
 
-                <div class="collapse navbar-collapse" id="navbarNav">
-                    <ul class="navbar-nav ms-lg-auto">
-                        <li class="nav-item">
-                            <a class="nav-link active" href="/">Home</a>
-                        </li>
+				<div class="collapse navbar-collapse" id="navbarNav">
+					<ul class="navbar-nav ms-lg-auto">
+						<li class="nav-item">
+							<a class="nav-link active" href="/">Home</a>
+						</li>
 
-                        <li class="nav-item">
-                            <a class="nav-link" href="/Home/About">About</a>
-                        </li>
+						@* <li class="nav-item">
+							<a class="nav-link" href="/Home/About">About</a>
+						</li> *@
 
-                        <li class="nav-item dropdown">
-                            <a class="nav-link dropdown-toggle" href="#" id="navbarLightDropdownMenuLink" role="button"
-                               data-bs-toggle="dropdown" aria-expanded="false">Pages</a>
+						@* Menu cho người dùng thông thường *@
+							<li class="nav-item dropdown">
+								<a class="nav-link dropdown-toggle" href="#" id="navbarLightDropdownMenuLink" role="button"
+								data-bs-toggle="dropdown" aria-expanded="false">Pages</a>
 
-                            <ul class="dropdown-menu dropdown-menu-light" aria-labelledby="navbarLightDropdownMenuLink">
-                                <li><a class="dropdown-item" href="/Book/Listing">Listing Page</a></li>
-                                <li><a class="dropdown-item" href="/Book/Detail">Detail Page</a></li>
-                            </ul>
-                        </li>
+								<ul class="dropdown-menu dropdown-menu-light" aria-labelledby="navbarLightDropdownMenuLink">
+									<li><a class="dropdown-item" href="/Book/Listing">Listing Page</a></li>
+									<li><a class="dropdown-item" href="/Book/Detail">Detail Page</a></li>
+								</ul>
+							</li>
 
-                        <li class="nav-item">
-                            <a class="nav-link" href="/Home/Contact">Contact</a>
-                        </li>
-                    </ul>
+						@* Menu Quản lý sách - Cho Thủ thư (2), Quản lý (4) *@
+						@if (userId.HasValue && (roleId == 2 || roleId == 4))
+						{
+							<li class="nav-item dropdown">
+								<a class="nav-link dropdown-toggle" href="#" id="bookManagementDropdown" role="button"
+								   data-bs-toggle="dropdown" aria-expanded="false">
+									<i class="bi bi-book"></i> Quản lý sách
+								</a>
+								<ul class="dropdown-menu dropdown-menu-light" aria-labelledby="bookManagementDropdown">
+									<li><a class="dropdown-item" href="/Book/Manage">Danh sách sách</a></li>
+									<li><a class="dropdown-item" href="/Category/Manage">Quản lý thể loại</a></li>
+								</ul>
+							</li>
+						}
 
-                    <div class="ms-4">
-                        <a asp-controller="Users" asp-action="Login" class="btn custom-btn custom-border-btn smoothscroll">Get started</a>
-                    </div>
-                </div>
-            </div>
-        </nav>
-        </header>
-    <footer class="site-footer">
-        <div class="container">
-            <div class="row">
+						@* Menu Quản lý mượn trả - Cho Thủ thư (2), Quản lý (4) *@
+						@if (userId.HasValue && (roleId == 2 || roleId == 4))
+						{
+							<li class="nav-item dropdown">
+								<a class="nav-link dropdown-toggle" href="#" id="borrowManagementDropdown" role="button"
+								   data-bs-toggle="dropdown" aria-expanded="false">
+									<i class="bi bi-journal-check"></i> Mượn trả sách
+								</a>
+								<ul class="dropdown-menu dropdown-menu-light" aria-labelledby="borrowManagementDropdown">
+									<li><a class="dropdown-item" href="/Borrow/PendingRequests">Duyệt yêu cầu mượn</a></li>
+									<li><a class="dropdown-item" href="/Borrow/History">Lịch sử mượn trả</a></li>
+									<li><hr class="dropdown-divider"></li>
+									<li><a class="dropdown-item" href="/Card/PendingRequests">Duyệt yêu cầu tạo thẻ</a></li>
+								</ul>
+							</li>
+						}
 
-                <div class="col-lg-6 col-12 mb-5 mb-lg-0">
-                    <div class="subscribe-form-wrap">
-                        <h6>Subscribe. Every weekly.</h6>
+						@* Menu Tài chính - Cho Kế toán (3), Quản lý (4) *@
+						@if (userId.HasValue && (roleId == 3 || roleId == 4))
+						{
+							<li class="nav-item dropdown">
+								<a class="nav-link dropdown-toggle" href="#" id="financeDropdown" role="button"
+								   data-bs-toggle="dropdown" aria-expanded="false">
+									<i class="bi bi-cash-stack"></i> Tài chính
+								</a>
+								<ul class="dropdown-menu dropdown-menu-light" aria-labelledby="financeDropdown">
+									@if (roleId == 3 || roleId == 4)
+									{
+										<li><a class="dropdown-item" href="/Fine/Track">Theo dõi nộp phạt</a></li>
+										<li><a class="dropdown-item" href="/Report/Revenue">Báo cáo doanh thu</a></li>
+									}
+									@if (roleId == 2 || roleId == 4)
+									{
+										<li><a class="dropdown-item" href="/Borrow/History">Lịch sử mượn trả</a></li>
+									}
+								</ul>
+							</li>
+						}
 
-                        <form class="custom-form subscribe-form" action="#" method="get" role="form">
-                            <input type="email" name="subscribe-email" id="subscribe-email" class="form-control" placeholder="Email Address" required="">
+						@* Menu Người dùng - Cho Admin (5) *@
+						@if (userId.HasValue && (roleId == 5))
+						{
+							<li class="nav-item">
+								<a class="nav-link" href="/Users/List">
+									<i class="bi bi-people"></i> Người dùng
+								</a>
+							</li>
+						}
 
-                            <div class="col-lg-12 col-12">
-                                <button type="submit" class="form-control" id="submit">Subscribe</button>
-                            </div>
-                        </form>
-                    </div>
-                </div>
+						@* Menu Admin - Chỉ cho Admin (5) *@
+						@if (userId.HasValue && roleId == 5)
+						{
+							<li class="nav-item dropdown">
+								<a class="nav-link dropdown-toggle" href="#" id="adminDropdown" role="button"
+								   data-bs-toggle="dropdown" aria-expanded="false">
+									<i class="bi bi-gear"></i> Admin
+								</a>
+								<ul class="dropdown-menu dropdown-menu-light" aria-labelledby="adminDropdown">
+									<li><a class="dropdown-item" href="/Admin/Dashboard">Dashboard</a></li>
+									<li><a class="dropdown-item" href="/Admin/SystemSettings">Cài đặt hệ thống</a></li>
+									<li><a class="dropdown-item" href="/Admin/Logs">Nhật ký hệ thống</a></li>
+								</ul>
+							</li>
+						}
 
-                <div class="col-lg-3 col-md-6 col-12 mb-4 mb-md-0 mb-lg-0">
-                    <h6 class="site-footer-title mb-3">Contact</h6>
+						@if (roleId != 4 && roleId != 5)
+						{
+							<li class="nav-item">
+								<a class="nav-link" href="/Home/Contact">Contact</a>
+							</li>
+						}
+					</ul>
+					@if (!userId.HasValue)
+					{
+						<div class="ms-4">
+							<a asp-controller="Users" asp-action="Login" class="btn custom-btn custom-border-btn smoothscroll">Get started</a>
+						</div>
+					}
+					else
+					{
+						<span class="navbar-text me-3">
+							@if (roleId == 5)
+							{
+								<span class="badge bg-danger">Admin</span>
+							}
+							else if (roleId == 4)
+							{
+								<span class="badge bg-success">Quản lý</span>
+							}
+							else if (roleId == 3)
+							{
+								<span class="badge bg-info">Kế toán</span>
+							}
+							else if (roleId == 2)
+							{
+								<span class="badge bg-info">Thủ thư</span>
+							}
+							else if (roleId == 1)
+							{
+								<span class="badge bg-info">Người dùng</span>
+							}
+						</span>
+						<form asp-action="Logout" asp-controller="Users" method="post" class="d-inline">
+							<button type="submit" class="btn btn-outline-danger btn-sm">Đăng xuất</button>
+						</form>
+					}
+				</div>
+			</div>
+		</nav>
+	</header>
+	<footer class="site-footer">
+		<div class="container">
+			<div class="row">
 
-                    <p class="mb-2"><strong class="d-inline me-2">Phone:</strong> 010-020-0340</p>
+				<div class="col-lg-6 col-12 mb-5 mb-lg-0">
+					<div class="subscribe-form-wrap">
+						<h6>Subscribe. Every weekly.</h6>
 
-                    <p>
-                        <strong class="d-inline me-2">Email:</strong>
-                        <a href="#">inquiry@pod.co</a>
-                    </p>
-                </div>
+						<form class="custom-form subscribe-form" action="#" method="get" role="form">
+							<input type="email" name="subscribe-email" id="subscribe-email" class="form-control" placeholder="Email Address" required="">
 
-                <div class="col-lg-3 col-md-6 col-12">
-                    <h6 class="site-footer-title mb-3">Download Mobile</h6>
+							<div class="col-lg-12 col-12">
+								<button type="submit" class="form-control" id="submit">Subscribe</button>
+							</div>
+						</form>
+					</div>
+				</div>
 
-                    <div class="site-footer-thumb mb-4 pb-2">
-                        <div class="d-flex flex-wrap">
-                            <a href="#">
-                                <img src="~/Static/img/app-store.png" class="me-3 mb-2 mb-lg-0 img-fluid" alt="">
-                            </a>
+				<div class="col-lg-3 col-md-6 col-12 mb-4 mb-md-0 mb-lg-0">
+					<h6 class="site-footer-title mb-3">Contact</h6>
 
-                            <a href="#">
-                                <img src="~/Static/img/play-store.png" class="img-fluid" alt="">
-                            </a>
-                        </div>
-                    </div>
+					<p class="mb-2"><strong class="d-inline me-2">Phone:</strong> 010-020-0340</p>
 
-                    <h6 class="site-footer-title mb-3">Social</h6>
+					<p>
+						<strong class="d-inline me-2">Email:</strong>
+						<a href="#">inquiry@pod.co</a>
+					</p>
+				</div>
 
-                    <ul class="social-icon">
-                        <li class="social-icon-item">
-                            <a href="#" class="social-icon-link bi-instagram"></a>
-                        </li>
+				<div class="col-lg-3 col-md-6 col-12">
+					<h6 class="site-footer-title mb-3">Download Mobile</h6>
 
-                        <li class="social-icon-item">
-                            <a href="#" class="social-icon-link bi-twitter"></a>
-                        </li>
+					<div class="site-footer-thumb mb-4 pb-2">
+						<div class="d-flex flex-wrap">
+							<a href="#">
+								<img src="~/Static/img/app-store.png" class="me-3 mb-2 mb-lg-0 img-fluid" alt="">
+							</a>
 
-                        <li class="social-icon-item">
-                            <a href="#" class="social-icon-link bi-whatsapp"></a>
-                        </li>
-                    </ul>
-                </div>
+							<a href="#">
+								<img src="~/Static/img/play-store.png" class="img-fluid" alt="">
+							</a>
+						</div>
+					</div>
 
-            </div>
-        </div>
+					<h6 class="site-footer-title mb-3">Social</h6>
 
-        <div class="container pt-5">
-            <div class="row align-items-center">
+					<ul class="social-icon">
+						<li class="social-icon-item">
+							<a href="#" class="social-icon-link bi-instagram"></a>
+						</li>
 
-                <div class="col-lg-2 col-md-3 col-12">
-                    <a class="navbar-brand" href="index.html">
-                        <img src="~/Static/img/logo.png" class="logo-image img-fluid" alt="Footer">
-                    </a>
-                </div>
+						<li class="social-icon-item">
+							<a href="#" class="social-icon-link bi-twitter"></a>
+						</li>
 
-                <div class="col-lg-7 col-md-9 col-12">
-                    <ul class="site-footer-links">
-                        <li class="site-footer-link-item">
-                            <a href="#" class="site-footer-link">Homepage</a>
-                        </li>
+						<li class="social-icon-item">
+							<a href="#" class="social-icon-link bi-whatsapp"></a>
+						</li>
+					</ul>
+				</div>
 
-                        <li class="site-footer-link-item">
-                            <a href="#" class="site-footer-link">Browse episodes</a>
-                        </li>
+			</div>
+		</div>
 
-                        <li class="site-footer-link-item">
-                            <a href="#" class="site-footer-link">Help Center</a>
-                        </li>
+		<div class="container pt-5">
+			<div class="row align-items-center">
 
-                        <li class="site-footer-link-item">
-                            <a href="#" class="site-footer-link">Contact Us</a>
-                        </li>
-                    </ul>
-                </div>
+				<div class="col-lg-2 col-md-3 col-12">
+					<a class="navbar-brand" href="index.html">
+						<img src="~/Static/img/logo.png" class="logo-image img-fluid" alt="Footer">
+					</a>
+				</div>
 
-                <div class="col-lg-3 col-12">
-                    <p class="copyright-text mb-0">
-                        Copyright © 2036 Talk Pod Company
-                        <br><br>
-                        Design: <a rel="nofollow" href="https://templatemo.com/page/1" target="_parent">TemplateMo</a>
-                    </p>
-                </div>
-            </div>
-        </div>
+				<div class="col-lg-7 col-md-9 col-12">
+					<ul class="site-footer-links">
+						<li class="site-footer-link-item">
+							<a href="#" class="site-footer-link">Homepage</a>
+						</li>
 
-    </footer>
-        <!-- 👇 DÒNG QUAN TRỌNG NHẤT -->
-        
-            
-       
-    
+						<li class="site-footer-link-item">
+							<a href="#" class="site-footer-link">Browse episodes</a>
+						</li>
 
-    <script src="~/js/bootstrap.bundle.min.js"></script>
+						<li class="site-footer-link-item">
+							<a href="#" class="site-footer-link">Help Center</a>
+						</li>
+
+						<li class="site-footer-link-item">
+							<a href="#" class="site-footer-link">Contact Us</a>
+						</li>
+					</ul>
+				</div>
+
+				<div class="col-lg-3 col-12">
+					<p class="copyright-text mb-0">
+						Copyright © 2036 Talk Pod Company
+						<br><br>
+						Design: <a rel="nofollow" href="https://templatemo.com/page/1" target="_parent">TemplateMo</a>
+					</p>
+				</div>
+			</div>
+		</div>
+
+	</footer>
+	<!-- 👇 DÒNG QUAN TRỌNG NHẤT -->
+
+
+
+
+
+	<script src="~/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>

@@ -1,4 +1,6 @@
-﻿namespace WPF_SERVER.Models
+﻿using WPF_SERVER.Models;
+
+namespace MVC_Client.Models
 {
     // giỏ hàng của sơn 
     public class CartItem

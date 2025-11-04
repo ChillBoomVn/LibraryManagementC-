@@ -1,6 +1,10 @@
+<<<<<<< HEAD
 ﻿
 
 namespace MVC_Client.Models
+=======
+﻿namespace MVC_Client.Models
+>>>>>>> origin/main
 {
     public class Card
     {
@@ -12,6 +16,10 @@ namespace MVC_Client.Models
 
         // Quan hệ
         public User User { get; set; } = null!;
+<<<<<<< HEAD
         public ICollection<BorrowCard> BorrowCards { get; set; }
+=======
+        public ICollection<BorrowCard> BorrowCards { get; set; } = new List<BorrowCard>();
+>>>>>>> origin/main
     }
 }

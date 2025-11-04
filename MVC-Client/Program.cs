@@ -3,6 +3,14 @@ using System.Threading.Tasks;
 
 var builder = WebApplication.CreateBuilder(args);
 
+// Session
+builder.Services.AddSession(options =>
+{
+    options.IdleTimeout = TimeSpan.FromMinutes(30);
+    options.Cookie.HttpOnly = true;
+    options.Cookie.IsEssential = true;
+});
+
 // ================================
 // ✅ 1️⃣ Thêm cache & session service
 builder.Services.AddDistributedMemoryCache(); // cần thiết cho session
