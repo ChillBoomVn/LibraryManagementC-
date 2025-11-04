@@ -1,332 +1,113 @@
-C:\Users\vuatr\Desktop\PRN222\MVC-Client\bin\Debug\net9.0\appsettings.Development.json
-C:\Users\vuatr\Desktop\PRN222\MVC-Client\bin\Debug\net9.0\appsettings.json
-C:\Users\vuatr\Desktop\PRN222\MVC-Client\bin\Debug\net9.0\MVC-Client.staticwebassets.runtime.json
-C:\Users\vuatr\Desktop\PRN222\MVC-Client\bin\Debug\net9.0\MVC-Client.staticwebassets.endpoints.json
-C:\Users\vuatr\Desktop\PRN222\MVC-Client\bin\Debug\net9.0\MVC-Client.exe
-C:\Users\vuatr\Desktop\PRN222\MVC-Client\bin\Debug\net9.0\MVC-Client.deps.json
-C:\Users\vuatr\Desktop\PRN222\MVC-Client\bin\Debug\net9.0\MVC-Client.runtimeconfig.json
-C:\Users\vuatr\Desktop\PRN222\MVC-Client\bin\Debug\net9.0\MVC-Client.dll
-C:\Users\vuatr\Desktop\PRN222\MVC-Client\bin\Debug\net9.0\MVC-Client.pdb
-C:\Users\vuatr\Desktop\PRN222\MVC-Client\obj\Debug\net9.0\rpswa.dswa.cache.json
-C:\Users\vuatr\Desktop\PRN222\MVC-Client\obj\Debug\net9.0\MVC-Client.GeneratedMSBuildEditorConfig.editorconfig
-C:\Users\vuatr\Desktop\PRN222\MVC-Client\obj\Debug\net9.0\MVC-Client.AssemblyInfoInputs.cache
-C:\Users\vuatr\Desktop\PRN222\MVC-Client\obj\Debug\net9.0\MVC-Client.AssemblyInfo.cs
-C:\Users\vuatr\Desktop\PRN222\MVC-Client\obj\Debug\net9.0\MVC-Client.csproj.CoreCompileInputs.cache
-C:\Users\vuatr\Desktop\PRN222\MVC-Client\obj\Debug\net9.0\MVC-Client.MvcApplicationPartsAssemblyInfo.cache
-C:\Users\vuatr\Desktop\PRN222\MVC-Client\obj\Debug\net9.0\MVC-Client.RazorAssemblyInfo.cache
-C:\Users\vuatr\Desktop\PRN222\MVC-Client\obj\Debug\net9.0\MVC-Client.RazorAssemblyInfo.cs
-C:\Users\vuatr\Desktop\PRN222\MVC-Client\obj\Debug\net9.0\rjimswa.dswa.cache.json
-C:\Users\vuatr\Desktop\PRN222\MVC-Client\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
-C:\Users\vuatr\Desktop\PRN222\MVC-Client\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
-C:\Users\vuatr\Desktop\PRN222\MVC-Client\obj\Debug\net9.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
-C:\Users\vuatr\Desktop\PRN222\MVC-Client\obj\Debug\net9.0\scopedcss\bundle\MVC-Client.styles.css
-C:\Users\vuatr\Desktop\PRN222\MVC-Client\obj\Debug\net9.0\scopedcss\projectbundle\MVC-Client.bundle.scp.css
-C:\Users\vuatr\Desktop\PRN222\MVC-Client\obj\Debug\net9.0\compressed\4z8p3jsz70-61n19gt1b8.gz
-C:\Users\vuatr\Desktop\PRN222\MVC-Client\obj\Debug\net9.0\compressed\4b3xi46jx8-xtxxf3hu2r.gz
-C:\Users\vuatr\Desktop\PRN222\MVC-Client\obj\Debug\net9.0\compressed\p8o36snh68-47otxtyo56.gz
-C:\Users\vuatr\Desktop\PRN222\MVC-Client\obj\Debug\net9.0\compressed\6b72jbjfl8-4v8eqarkd7.gz
-C:\Users\vuatr\Desktop\PRN222\MVC-Client\obj\Debug\net9.0\compressed\qxyjwifmtr-356vix0kms.gz
-C:\Users\vuatr\Desktop\PRN222\MVC-Client\obj\Debug\net9.0\compressed\7f7ve91h12-x0q3zqp4vz.gz
-C:\Users\vuatr\Desktop\PRN222\MVC-Client\obj\Debug\net9.0\compressed\wwossji9ya-2z0ns9nrw6.gz
-C:\Users\vuatr\Desktop\PRN222\MVC-Client\obj\Debug\net9.0\compressed\qlafeo2buy-muycvpuwrr.gz
-C:\Users\vuatr\Desktop\PRN222\MVC-Client\obj\Debug\net9.0\compressed\xq4addlc94-87fc7y1x7t.gz
-C:\Users\vuatr\Desktop\PRN222\MVC-Client\obj\Debug\net9.0\compressed\4zcdujcii5-mlv21k5csn.gz
-C:\Users\vuatr\Desktop\PRN222\MVC-Client\obj\Debug\net9.0\compressed\bv4sp8jewi-ns5klqe27v.gz
-C:\Users\vuatr\Desktop\PRN222\MVC-Client\obj\Debug\net9.0\compressed\1yupnmqol6-ns5klqe27v.gz
-C:\Users\vuatr\Desktop\PRN222\MVC-Client\obj\Debug\net9.0\staticwebassets.build.json
-C:\Users\vuatr\Desktop\PRN222\MVC-Client\obj\Debug\net9.0\staticwebassets.build.json.cache
-C:\Users\vuatr\Desktop\PRN222\MVC-Client\obj\Debug\net9.0\staticwebassets.development.json
-C:\Users\vuatr\Desktop\PRN222\MVC-Client\obj\Debug\net9.0\staticwebassets.build.endpoints.json
-C:\Users\vuatr\Desktop\PRN222\MVC-Client\obj\Debug\net9.0\staticwebassets.upToDateCheck.txt
-C:\Users\vuatr\Desktop\PRN222\MVC-Client\obj\Debug\net9.0\MVC-Client.dll
-C:\Users\vuatr\Desktop\PRN222\MVC-Client\obj\Debug\net9.0\refint\MVC-Client.dll
-C:\Users\vuatr\Desktop\PRN222\MVC-Client\obj\Debug\net9.0\MVC-Client.pdb
-C:\Users\vuatr\Desktop\PRN222\MVC-Client\obj\Debug\net9.0\MVC-Client.genruntimeconfig.cache
-C:\Users\vuatr\Desktop\PRN222\MVC-Client\obj\Debug\net9.0\ref\MVC-Client.dll
-C:\Users\vuatr\Desktop\PRN222\MVC-Client\obj\Debug\net9.0\compressed\t9rzh2as0z-9yijiowrsf.gz
-C:\Users\vuatr\Desktop\PRN222\MVC-Client\obj\Debug\net9.0\compressed\5btevg9nbp-jze4wm6kbq.gz
-C:\Users\vuatr\Desktop\PRN222\MVC-Client\obj\Debug\net9.0\compressed\osv4ygo5ol-a28q16vo32.gz
-C:\Users\vuatr\Desktop\PRN222\MVC-Client\obj\Debug\net9.0\compressed\svftjgxz2w-qt4gg61hoh.gz
-C:\Users\vuatr\Desktop\PRN222\MVC-Client\obj\Debug\net9.0\compressed\qzk9vnr5ft-c2tiyv64ts.gz
-C:\Users\vuatr\Desktop\PRN222\MVC-Client\obj\Debug\net9.0\compressed\ovod9c4ygl-5a8fsno7ce.gz
-C:\Users\vuatr\Desktop\PRN222\MVC-Client\obj\Debug\net9.0\compressed\l8h6fj72wf-8jd1cjsh38.gz
-C:\Users\vuatr\Desktop\PRN222\MVC-Client\obj\Debug\net9.0\compressed\tbl23go9zj-0689b9yn6c.gz
-C:\Users\vuatr\Desktop\PRN222\MVC-Client\obj\Debug\net9.0\compressed\sp6adwmqgi-sc7v1wgpvn.gz
-C:\Users\vuatr\Desktop\PRN222\MVC-Client\obj\Debug\net9.0\compressed\hgvu9dxqos-3ajr5l1ur1.gz
-C:\Users\vuatr\Desktop\PRN222\MVC-Client\obj\Debug\net9.0\compressed\13f1lqzrp3-agp80tu62r.gz
-C:\Users\vuatr\Desktop\PRN222\MVC-Client\obj\Debug\net9.0\compressed\0i5j25we8e-st1cbwfwo5.gz
-C:\Users\vuatr\Desktop\PRN222\MVC-Client\obj\Debug\net9.0\compressed\inyvohv4st-unj9p35syc.gz
-C:\Users\vuatr\Desktop\PRN222\MVC-Client\obj\Debug\net9.0\compressed\065en6yfjm-5vj65cig9w.gz
-C:\Users\vuatr\Desktop\PRN222\MVC-Client\obj\Debug\net9.0\compressed\0x59ejgn9j-q2ku51ktnl.gz
-C:\Users\vuatr\Desktop\PRN222\MVC-Client\obj\Debug\net9.0\compressed\xlqo0b5xj4-2q4vfeazbq.gz
-C:\Users\vuatr\Desktop\PRN222\MVC-Client\obj\Debug\net9.0\compressed\3yn5tv59uc-n1oizzvkh6.gz
-C:\Users\vuatr\Desktop\PRN222\MVC-Client\obj\Debug\net9.0\compressed\u41w8fo1j7-o371a8zbv2.gz
-C:\Users\vuatr\Desktop\PRN222\MVC-Client\obj\Debug\net9.0\compressed\63n1g82q03-7na4sro3qu.gz
-C:\Users\vuatr\Desktop\PRN222\MVC-Client\obj\Debug\net9.0\compressed\8ujzcvplqv-jeal3x0ldm.gz
-C:\Users\vuatr\Desktop\PRN222\MVC-Client\obj\Debug\net9.0\compressed\8lnbaq924n-f8imaxxbri.gz
-C:\Users\vuatr\Desktop\PRN222\MVC-Client\obj\Debug\net9.0\compressed\wjncj5l8ki-okkk44j0xs.gz
-C:\Users\vuatr\Desktop\PRN222\MVC-Client\obj\Debug\net9.0\compressed\p0g7f2mvwo-0wve5yxp74.gz
-C:\Users\vuatr\Desktop\PRN222\MVC-Client\obj\Debug\net9.0\compressed\y44yorz2mm-cwzlr5n8x4.gz
-C:\Users\vuatr\Desktop\PRN222\MVC-Client\obj\Debug\net9.0\compressed\rzisn0vb3v-npxfuf8dg6.gz
-C:\Users\vuatr\Desktop\PRN222\MVC-Client\obj\Debug\net9.0\compressed\m7usk7bmru-wmug9u23qg.gz
-C:\Users\vuatr\Desktop\PRN222\MVC-Client\obj\Debug\net9.0\compressed\g3gy3ce31v-tey0rigmnh.gz
-C:\Users\vuatr\Desktop\PRN222\MVC-Client\obj\Debug\net9.0\compressed\0zukg4g35t-j75batdsum.gz
-C:\Users\vuatr\Desktop\PRN222\MVC-Client\obj\Debug\net9.0\compressed\u8v3ojal65-16095smhkz.gz
-C:\Users\vuatr\Desktop\PRN222\MVC-Client\obj\Debug\net9.0\compressed\1flh3sqafs-vy0bq9ydhf.gz
-C:\Users\vuatr\Desktop\PRN222\MVC-Client\obj\Debug\net9.0\compressed\q6u46a86in-b4skse8du6.gz
-C:\Users\vuatr\Desktop\PRN222\MVC-Client\obj\Debug\net9.0\compressed\eae0g923jg-ab1c3rmv7g.gz
-C:\Users\vuatr\Desktop\PRN222\MVC-Client\obj\Debug\net9.0\compressed\axnfbc2ach-u3xrusw2ol.gz
-C:\Users\vuatr\Desktop\PRN222\MVC-Client\obj\Debug\net9.0\compressed\ffei3xqhu2-56d2bn4wt9.gz
-C:\Users\vuatr\Desktop\PRN222\MVC-Client\obj\Debug\net9.0\compressed\xz0mkrh6zl-mpyigms19s.gz
-C:\Users\vuatr\Desktop\PRN222\MVC-Client\obj\Debug\net9.0\compressed\kd6b50xta6-73kdqttayv.gz
-C:\Users\vuatr\Desktop\PRN222\MVC-Client\obj\Debug\net9.0\compressed\my09xizxa9-bpk8xqwxhs.gz
-C:\Users\vuatr\Desktop\PRN222\MVC-Client\obj\Debug\net9.0\compressed\azbl8y6ks0-8inm30yfxf.gz
-C:\Users\vuatr\Desktop\PRN222\MVC-Client\obj\Debug\net9.0\compressed\fz9e30ha76-ve6x09088i.gz
-C:\Users\vuatr\Desktop\PRN222\MVC-Client\obj\Debug\net9.0\compressed\xwd54j8u8u-4gxs3k148c.gz
-C:\Users\vuatr\Desktop\PRN222\MVC-Client\obj\Debug\net9.0\compressed\e6n39rz0ua-9b9oa1qrmt.gz
-C:\Users\vuatr\Desktop\PRN222\MVC-Client\obj\Debug\net9.0\compressed\81h1bbuh7q-fctod5rc9n.gz
-C:\Users\vuatr\Desktop\PRN222\MVC-Client\obj\Debug\net9.0\compressed\crhbn8x6pl-l2av4jpuoj.gz
-C:\Users\vuatr\Desktop\PRN222\MVC-Client\obj\Debug\net9.0\compressed\dvardle36a-kbynt5jhd9.gz
-C:\Users\vuatr\Desktop\PRN222\MVC-Client\obj\Debug\net9.0\compressed\f87dp18tsn-25iw1kog22.gz
-C:\Users\vuatr\Desktop\PRN222\MVC-Client\obj\Debug\net9.0\compressed\lqsv4lsihn-c2nslu3uf3.gz
-C:\Users\vuatr\Desktop\PRN222\MVC-Client\obj\Debug\net9.0\compressed\ryxvk4w7xk-m39kt2b5c9.gz
-C:\Users\vuatr\Desktop\PRN222\MVC-Client\obj\Debug\net9.0\compressed\sqtui2lkd4-2lgwfvgpvi.gz
-C:\Users\vuatr\Desktop\PRN222\MVC-Client\obj\Debug\net9.0\compressed\bdzh6x2c8q-um2aeqy4ik.gz
-C:\Users\vuatr\Desktop\PRN222\MVC-Client\obj\Debug\net9.0\compressed\xrxk4fqw39-wsezl0heh6.gz
-C:\Users\vuatr\Desktop\PRN222\MVC-Client\obj\Debug\net9.0\compressed\h5v6zencsr-o4kw7cc6tf.gz
-C:\Users\vuatr\Desktop\PRN222\MVC-Client\obj\Debug\net9.0\compressed\8kpo44zyzc-6ukhryfubh.gz
-C:\Users\vuatr\Desktop\PRN222\MVC-Client\obj\Debug\net9.0\compressed\jyvkniu4b6-zwph15dxgs.gz
-C:\Users\vuatr\Desktop\PRN222\MVC-Client\obj\Debug\net9.0\compressed\961g0qhwpz-u33ctipx7g.gz
-C:\Users\vuatr\Desktop\PRN222\MVC-Client\obj\Debug\net9.0\compressed\17k9vkhl4w-47otxtyo56.gz
-C:\Users\vuatr\Desktop\PRN222\MVC-Client\obj\Debug\net9.0\compressed\um4vju67hx-4v8eqarkd7.gz
-C:\Users\vuatr\Desktop\PRN222\MVC-Client\obj\Debug\net9.0\compressed\ifahae4jzm-ay5nd8zt9x.gz
-C:\Users\vuatr\Desktop\PRN222\MVC-Client\obj\Debug\net9.0\compressed\s59d601n6d-9oaff4kq20.gz
-C:\Users\vuatr\Desktop\PRN222\MVC-Client\obj\Debug\net9.0\compressed\00qwy84tjs-pzqfkb6aqo.gz
-C:\Users\vuatr\Desktop\PRN222\MVC-Client\obj\Debug\net9.0\compressed\yu0cukbb6u-b7iojwaux1.gz
-C:\Users\vuatr\Desktop\PRN222\MVC-Client\obj\Debug\net9.0\compressed\k7nk8h885c-fwhahm2icz.gz
-C:\Users\vuatr\Desktop\PRN222\MVC-Client\obj\Debug\net9.0\compressed\12hnujk9nv-dd6z7egasc.gz
-C:\Users\vuatr\Desktop\PRN222\MVC-Client\obj\Debug\net9.0\compressed\5srpgy3kok-5pze98is44.gz
-C:\Users\vuatr\Desktop\PRN222\ProjectPRN222\MVC-Client\bin\Debug\net9.0\appsettings.Development.json
-C:\Users\vuatr\Desktop\PRN222\ProjectPRN222\MVC-Client\bin\Debug\net9.0\appsettings.json
-C:\Users\vuatr\Desktop\PRN222\ProjectPRN222\MVC-Client\bin\Debug\net9.0\MVC-Client.staticwebassets.runtime.json
-C:\Users\vuatr\Desktop\PRN222\ProjectPRN222\MVC-Client\bin\Debug\net9.0\MVC-Client.staticwebassets.endpoints.json
-C:\Users\vuatr\Desktop\PRN222\ProjectPRN222\MVC-Client\bin\Debug\net9.0\MVC-Client.exe
-C:\Users\vuatr\Desktop\PRN222\ProjectPRN222\MVC-Client\bin\Debug\net9.0\MVC-Client.deps.json
-C:\Users\vuatr\Desktop\PRN222\ProjectPRN222\MVC-Client\bin\Debug\net9.0\MVC-Client.runtimeconfig.json
-C:\Users\vuatr\Desktop\PRN222\ProjectPRN222\MVC-Client\bin\Debug\net9.0\MVC-Client.dll
-C:\Users\vuatr\Desktop\PRN222\ProjectPRN222\MVC-Client\bin\Debug\net9.0\MVC-Client.pdb
-C:\Users\vuatr\Desktop\PRN222\ProjectPRN222\MVC-Client\obj\Debug\net9.0\rpswa.dswa.cache.json
-C:\Users\vuatr\Desktop\PRN222\ProjectPRN222\MVC-Client\obj\Debug\net9.0\MVC-Client.GeneratedMSBuildEditorConfig.editorconfig
-C:\Users\vuatr\Desktop\PRN222\ProjectPRN222\MVC-Client\obj\Debug\net9.0\MVC-Client.AssemblyInfoInputs.cache
-C:\Users\vuatr\Desktop\PRN222\ProjectPRN222\MVC-Client\obj\Debug\net9.0\MVC-Client.AssemblyInfo.cs
-C:\Users\vuatr\Desktop\PRN222\ProjectPRN222\MVC-Client\obj\Debug\net9.0\MVC-Client.csproj.CoreCompileInputs.cache
-C:\Users\vuatr\Desktop\PRN222\ProjectPRN222\MVC-Client\obj\Debug\net9.0\MVC-Client.MvcApplicationPartsAssemblyInfo.cache
-C:\Users\vuatr\Desktop\PRN222\ProjectPRN222\MVC-Client\obj\Debug\net9.0\MVC-Client.RazorAssemblyInfo.cache
-C:\Users\vuatr\Desktop\PRN222\ProjectPRN222\MVC-Client\obj\Debug\net9.0\MVC-Client.RazorAssemblyInfo.cs
-C:\Users\vuatr\Desktop\PRN222\ProjectPRN222\MVC-Client\obj\Debug\net9.0\MVC-Client.sourcelink.json
-C:\Users\vuatr\Desktop\PRN222\ProjectPRN222\MVC-Client\obj\Debug\net9.0\rjimswa.dswa.cache.json
-C:\Users\vuatr\Desktop\PRN222\ProjectPRN222\MVC-Client\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
-C:\Users\vuatr\Desktop\PRN222\ProjectPRN222\MVC-Client\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
-C:\Users\vuatr\Desktop\PRN222\ProjectPRN222\MVC-Client\obj\Debug\net9.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
-C:\Users\vuatr\Desktop\PRN222\ProjectPRN222\MVC-Client\obj\Debug\net9.0\scopedcss\bundle\MVC-Client.styles.css
-C:\Users\vuatr\Desktop\PRN222\ProjectPRN222\MVC-Client\obj\Debug\net9.0\scopedcss\projectbundle\MVC-Client.bundle.scp.css
-C:\Users\vuatr\Desktop\PRN222\ProjectPRN222\MVC-Client\obj\Debug\net9.0\compressed\t9rzh2as0z-9yijiowrsf.gz
-C:\Users\vuatr\Desktop\PRN222\ProjectPRN222\MVC-Client\obj\Debug\net9.0\compressed\5btevg9nbp-jze4wm6kbq.gz
-C:\Users\vuatr\Desktop\PRN222\ProjectPRN222\MVC-Client\obj\Debug\net9.0\compressed\osv4ygo5ol-a28q16vo32.gz
-C:\Users\vuatr\Desktop\PRN222\ProjectPRN222\MVC-Client\obj\Debug\net9.0\compressed\svftjgxz2w-qt4gg61hoh.gz
-C:\Users\vuatr\Desktop\PRN222\ProjectPRN222\MVC-Client\obj\Debug\net9.0\compressed\qzk9vnr5ft-c2tiyv64ts.gz
-C:\Users\vuatr\Desktop\PRN222\ProjectPRN222\MVC-Client\obj\Debug\net9.0\compressed\ovod9c4ygl-5a8fsno7ce.gz
-C:\Users\vuatr\Desktop\PRN222\ProjectPRN222\MVC-Client\obj\Debug\net9.0\compressed\4z8p3jsz70-61n19gt1b8.gz
-C:\Users\vuatr\Desktop\PRN222\ProjectPRN222\MVC-Client\obj\Debug\net9.0\compressed\l8h6fj72wf-8jd1cjsh38.gz
-C:\Users\vuatr\Desktop\PRN222\ProjectPRN222\MVC-Client\obj\Debug\net9.0\compressed\tbl23go9zj-0689b9yn6c.gz
-C:\Users\vuatr\Desktop\PRN222\ProjectPRN222\MVC-Client\obj\Debug\net9.0\compressed\sp6adwmqgi-sc7v1wgpvn.gz
-C:\Users\vuatr\Desktop\PRN222\ProjectPRN222\MVC-Client\obj\Debug\net9.0\compressed\hgvu9dxqos-3ajr5l1ur1.gz
-C:\Users\vuatr\Desktop\PRN222\ProjectPRN222\MVC-Client\obj\Debug\net9.0\compressed\4b3xi46jx8-xtxxf3hu2r.gz
-C:\Users\vuatr\Desktop\PRN222\ProjectPRN222\MVC-Client\obj\Debug\net9.0\compressed\13f1lqzrp3-agp80tu62r.gz
-C:\Users\vuatr\Desktop\PRN222\ProjectPRN222\MVC-Client\obj\Debug\net9.0\compressed\0i5j25we8e-st1cbwfwo5.gz
-C:\Users\vuatr\Desktop\PRN222\ProjectPRN222\MVC-Client\obj\Debug\net9.0\compressed\inyvohv4st-unj9p35syc.gz
-C:\Users\vuatr\Desktop\PRN222\ProjectPRN222\MVC-Client\obj\Debug\net9.0\compressed\065en6yfjm-5vj65cig9w.gz
-C:\Users\vuatr\Desktop\PRN222\ProjectPRN222\MVC-Client\obj\Debug\net9.0\compressed\0x59ejgn9j-q2ku51ktnl.gz
-C:\Users\vuatr\Desktop\PRN222\ProjectPRN222\MVC-Client\obj\Debug\net9.0\compressed\xlqo0b5xj4-2q4vfeazbq.gz
-C:\Users\vuatr\Desktop\PRN222\ProjectPRN222\MVC-Client\obj\Debug\net9.0\compressed\3yn5tv59uc-n1oizzvkh6.gz
-C:\Users\vuatr\Desktop\PRN222\ProjectPRN222\MVC-Client\obj\Debug\net9.0\compressed\u41w8fo1j7-o371a8zbv2.gz
-C:\Users\vuatr\Desktop\PRN222\ProjectPRN222\MVC-Client\obj\Debug\net9.0\compressed\63n1g82q03-7na4sro3qu.gz
-C:\Users\vuatr\Desktop\PRN222\ProjectPRN222\MVC-Client\obj\Debug\net9.0\compressed\8ujzcvplqv-jeal3x0ldm.gz
-C:\Users\vuatr\Desktop\PRN222\ProjectPRN222\MVC-Client\obj\Debug\net9.0\compressed\8lnbaq924n-f8imaxxbri.gz
-C:\Users\vuatr\Desktop\PRN222\ProjectPRN222\MVC-Client\obj\Debug\net9.0\compressed\wjncj5l8ki-okkk44j0xs.gz
-C:\Users\vuatr\Desktop\PRN222\ProjectPRN222\MVC-Client\obj\Debug\net9.0\compressed\p0g7f2mvwo-0wve5yxp74.gz
-C:\Users\vuatr\Desktop\PRN222\ProjectPRN222\MVC-Client\obj\Debug\net9.0\compressed\y44yorz2mm-cwzlr5n8x4.gz
-C:\Users\vuatr\Desktop\PRN222\ProjectPRN222\MVC-Client\obj\Debug\net9.0\compressed\rzisn0vb3v-npxfuf8dg6.gz
-C:\Users\vuatr\Desktop\PRN222\ProjectPRN222\MVC-Client\obj\Debug\net9.0\compressed\m7usk7bmru-wmug9u23qg.gz
-C:\Users\vuatr\Desktop\PRN222\ProjectPRN222\MVC-Client\obj\Debug\net9.0\compressed\g3gy3ce31v-tey0rigmnh.gz
-C:\Users\vuatr\Desktop\PRN222\ProjectPRN222\MVC-Client\obj\Debug\net9.0\compressed\0zukg4g35t-j75batdsum.gz
-C:\Users\vuatr\Desktop\PRN222\ProjectPRN222\MVC-Client\obj\Debug\net9.0\compressed\u8v3ojal65-16095smhkz.gz
-C:\Users\vuatr\Desktop\PRN222\ProjectPRN222\MVC-Client\obj\Debug\net9.0\compressed\1flh3sqafs-vy0bq9ydhf.gz
-C:\Users\vuatr\Desktop\PRN222\ProjectPRN222\MVC-Client\obj\Debug\net9.0\compressed\q6u46a86in-b4skse8du6.gz
-C:\Users\vuatr\Desktop\PRN222\ProjectPRN222\MVC-Client\obj\Debug\net9.0\compressed\eae0g923jg-ab1c3rmv7g.gz
-C:\Users\vuatr\Desktop\PRN222\ProjectPRN222\MVC-Client\obj\Debug\net9.0\compressed\axnfbc2ach-u3xrusw2ol.gz
-C:\Users\vuatr\Desktop\PRN222\ProjectPRN222\MVC-Client\obj\Debug\net9.0\compressed\ffei3xqhu2-56d2bn4wt9.gz
-C:\Users\vuatr\Desktop\PRN222\ProjectPRN222\MVC-Client\obj\Debug\net9.0\compressed\xz0mkrh6zl-mpyigms19s.gz
-C:\Users\vuatr\Desktop\PRN222\ProjectPRN222\MVC-Client\obj\Debug\net9.0\compressed\kd6b50xta6-73kdqttayv.gz
-C:\Users\vuatr\Desktop\PRN222\ProjectPRN222\MVC-Client\obj\Debug\net9.0\compressed\my09xizxa9-bpk8xqwxhs.gz
-C:\Users\vuatr\Desktop\PRN222\ProjectPRN222\MVC-Client\obj\Debug\net9.0\compressed\azbl8y6ks0-8inm30yfxf.gz
-C:\Users\vuatr\Desktop\PRN222\ProjectPRN222\MVC-Client\obj\Debug\net9.0\compressed\fz9e30ha76-ve6x09088i.gz
-C:\Users\vuatr\Desktop\PRN222\ProjectPRN222\MVC-Client\obj\Debug\net9.0\compressed\xwd54j8u8u-4gxs3k148c.gz
-C:\Users\vuatr\Desktop\PRN222\ProjectPRN222\MVC-Client\obj\Debug\net9.0\compressed\e6n39rz0ua-9b9oa1qrmt.gz
-C:\Users\vuatr\Desktop\PRN222\ProjectPRN222\MVC-Client\obj\Debug\net9.0\compressed\81h1bbuh7q-fctod5rc9n.gz
-C:\Users\vuatr\Desktop\PRN222\ProjectPRN222\MVC-Client\obj\Debug\net9.0\compressed\crhbn8x6pl-l2av4jpuoj.gz
-C:\Users\vuatr\Desktop\PRN222\ProjectPRN222\MVC-Client\obj\Debug\net9.0\compressed\dvardle36a-kbynt5jhd9.gz
-C:\Users\vuatr\Desktop\PRN222\ProjectPRN222\MVC-Client\obj\Debug\net9.0\compressed\f87dp18tsn-25iw1kog22.gz
-C:\Users\vuatr\Desktop\PRN222\ProjectPRN222\MVC-Client\obj\Debug\net9.0\compressed\lqsv4lsihn-c2nslu3uf3.gz
-C:\Users\vuatr\Desktop\PRN222\ProjectPRN222\MVC-Client\obj\Debug\net9.0\compressed\ryxvk4w7xk-m39kt2b5c9.gz
-C:\Users\vuatr\Desktop\PRN222\ProjectPRN222\MVC-Client\obj\Debug\net9.0\compressed\sqtui2lkd4-2lgwfvgpvi.gz
-C:\Users\vuatr\Desktop\PRN222\ProjectPRN222\MVC-Client\obj\Debug\net9.0\compressed\bdzh6x2c8q-um2aeqy4ik.gz
-C:\Users\vuatr\Desktop\PRN222\ProjectPRN222\MVC-Client\obj\Debug\net9.0\compressed\xrxk4fqw39-wsezl0heh6.gz
-C:\Users\vuatr\Desktop\PRN222\ProjectPRN222\MVC-Client\obj\Debug\net9.0\compressed\h5v6zencsr-o4kw7cc6tf.gz
-C:\Users\vuatr\Desktop\PRN222\ProjectPRN222\MVC-Client\obj\Debug\net9.0\compressed\8kpo44zyzc-6ukhryfubh.gz
-C:\Users\vuatr\Desktop\PRN222\ProjectPRN222\MVC-Client\obj\Debug\net9.0\compressed\jyvkniu4b6-zwph15dxgs.gz
-C:\Users\vuatr\Desktop\PRN222\ProjectPRN222\MVC-Client\obj\Debug\net9.0\compressed\961g0qhwpz-u33ctipx7g.gz
-C:\Users\vuatr\Desktop\PRN222\ProjectPRN222\MVC-Client\obj\Debug\net9.0\compressed\p8o36snh68-47otxtyo56.gz
-C:\Users\vuatr\Desktop\PRN222\ProjectPRN222\MVC-Client\obj\Debug\net9.0\compressed\6b72jbjfl8-4v8eqarkd7.gz
-C:\Users\vuatr\Desktop\PRN222\ProjectPRN222\MVC-Client\obj\Debug\net9.0\compressed\17k9vkhl4w-47otxtyo56.gz
-C:\Users\vuatr\Desktop\PRN222\ProjectPRN222\MVC-Client\obj\Debug\net9.0\compressed\um4vju67hx-4v8eqarkd7.gz
-C:\Users\vuatr\Desktop\PRN222\ProjectPRN222\MVC-Client\obj\Debug\net9.0\compressed\qxyjwifmtr-356vix0kms.gz
-C:\Users\vuatr\Desktop\PRN222\ProjectPRN222\MVC-Client\obj\Debug\net9.0\compressed\ifahae4jzm-ay5nd8zt9x.gz
-C:\Users\vuatr\Desktop\PRN222\ProjectPRN222\MVC-Client\obj\Debug\net9.0\compressed\s59d601n6d-9oaff4kq20.gz
-C:\Users\vuatr\Desktop\PRN222\ProjectPRN222\MVC-Client\obj\Debug\net9.0\compressed\00qwy84tjs-pzqfkb6aqo.gz
-C:\Users\vuatr\Desktop\PRN222\ProjectPRN222\MVC-Client\obj\Debug\net9.0\compressed\yu0cukbb6u-b7iojwaux1.gz
-C:\Users\vuatr\Desktop\PRN222\ProjectPRN222\MVC-Client\obj\Debug\net9.0\compressed\7f7ve91h12-x0q3zqp4vz.gz
-C:\Users\vuatr\Desktop\PRN222\ProjectPRN222\MVC-Client\obj\Debug\net9.0\compressed\k7nk8h885c-fwhahm2icz.gz
-C:\Users\vuatr\Desktop\PRN222\ProjectPRN222\MVC-Client\obj\Debug\net9.0\compressed\12hnujk9nv-dd6z7egasc.gz
-C:\Users\vuatr\Desktop\PRN222\ProjectPRN222\MVC-Client\obj\Debug\net9.0\compressed\5srpgy3kok-5pze98is44.gz
-C:\Users\vuatr\Desktop\PRN222\ProjectPRN222\MVC-Client\obj\Debug\net9.0\compressed\wwossji9ya-2z0ns9nrw6.gz
-C:\Users\vuatr\Desktop\PRN222\ProjectPRN222\MVC-Client\obj\Debug\net9.0\compressed\qlafeo2buy-muycvpuwrr.gz
-C:\Users\vuatr\Desktop\PRN222\ProjectPRN222\MVC-Client\obj\Debug\net9.0\compressed\xq4addlc94-87fc7y1x7t.gz
-C:\Users\vuatr\Desktop\PRN222\ProjectPRN222\MVC-Client\obj\Debug\net9.0\compressed\4zcdujcii5-mlv21k5csn.gz
-C:\Users\vuatr\Desktop\PRN222\ProjectPRN222\MVC-Client\obj\Debug\net9.0\compressed\bv4sp8jewi-ns5klqe27v.gz
-C:\Users\vuatr\Desktop\PRN222\ProjectPRN222\MVC-Client\obj\Debug\net9.0\compressed\1yupnmqol6-ns5klqe27v.gz
-C:\Users\vuatr\Desktop\PRN222\ProjectPRN222\MVC-Client\obj\Debug\net9.0\staticwebassets.build.json
-C:\Users\vuatr\Desktop\PRN222\ProjectPRN222\MVC-Client\obj\Debug\net9.0\staticwebassets.build.json.cache
-C:\Users\vuatr\Desktop\PRN222\ProjectPRN222\MVC-Client\obj\Debug\net9.0\staticwebassets.development.json
-C:\Users\vuatr\Desktop\PRN222\ProjectPRN222\MVC-Client\obj\Debug\net9.0\staticwebassets.build.endpoints.json
-C:\Users\vuatr\Desktop\PRN222\ProjectPRN222\MVC-Client\obj\Debug\net9.0\staticwebassets.upToDateCheck.txt
-C:\Users\vuatr\Desktop\PRN222\ProjectPRN222\MVC-Client\obj\Debug\net9.0\MVC-Client.dll
-C:\Users\vuatr\Desktop\PRN222\ProjectPRN222\MVC-Client\obj\Debug\net9.0\refint\MVC-Client.dll
-C:\Users\vuatr\Desktop\PRN222\ProjectPRN222\MVC-Client\obj\Debug\net9.0\MVC-Client.pdb
-C:\Users\vuatr\Desktop\PRN222\ProjectPRN222\MVC-Client\obj\Debug\net9.0\MVC-Client.genruntimeconfig.cache
-C:\Users\vuatr\Desktop\PRN222\ProjectPRN222\MVC-Client\obj\Debug\net9.0\ref\MVC-Client.dll
-<<<<<<< HEAD
-=======
-C:\Users\Acer Nitro Tiger\Desktop\FALL25\prn222_g3-DNguyen\MVC-Client\bin\Debug\net9.0\appsettings.Development.json
-C:\Users\Acer Nitro Tiger\Desktop\FALL25\prn222_g3-DNguyen\MVC-Client\bin\Debug\net9.0\appsettings.json
-C:\Users\Acer Nitro Tiger\Desktop\FALL25\prn222_g3-DNguyen\MVC-Client\bin\Debug\net9.0\MVC-Client.staticwebassets.runtime.json
-C:\Users\Acer Nitro Tiger\Desktop\FALL25\prn222_g3-DNguyen\MVC-Client\bin\Debug\net9.0\MVC-Client.staticwebassets.endpoints.json
-C:\Users\Acer Nitro Tiger\Desktop\FALL25\prn222_g3-DNguyen\MVC-Client\bin\Debug\net9.0\MVC-Client.exe
-C:\Users\Acer Nitro Tiger\Desktop\FALL25\prn222_g3-DNguyen\MVC-Client\bin\Debug\net9.0\MVC-Client.deps.json
-C:\Users\Acer Nitro Tiger\Desktop\FALL25\prn222_g3-DNguyen\MVC-Client\bin\Debug\net9.0\MVC-Client.runtimeconfig.json
-C:\Users\Acer Nitro Tiger\Desktop\FALL25\prn222_g3-DNguyen\MVC-Client\bin\Debug\net9.0\MVC-Client.dll
-C:\Users\Acer Nitro Tiger\Desktop\FALL25\prn222_g3-DNguyen\MVC-Client\bin\Debug\net9.0\MVC-Client.pdb
-C:\Users\Acer Nitro Tiger\Desktop\FALL25\prn222_g3-DNguyen\MVC-Client\obj\Debug\net9.0\MVC-Client.GeneratedMSBuildEditorConfig.editorconfig
-C:\Users\Acer Nitro Tiger\Desktop\FALL25\prn222_g3-DNguyen\MVC-Client\obj\Debug\net9.0\MVC-Client.AssemblyInfoInputs.cache
-C:\Users\Acer Nitro Tiger\Desktop\FALL25\prn222_g3-DNguyen\MVC-Client\obj\Debug\net9.0\MVC-Client.AssemblyInfo.cs
-C:\Users\Acer Nitro Tiger\Desktop\FALL25\prn222_g3-DNguyen\MVC-Client\obj\Debug\net9.0\MVC-Client.csproj.CoreCompileInputs.cache
-C:\Users\Acer Nitro Tiger\Desktop\FALL25\prn222_g3-DNguyen\MVC-Client\obj\Debug\net9.0\MVC-Client.MvcApplicationPartsAssemblyInfo.cache
-C:\Users\Acer Nitro Tiger\Desktop\FALL25\prn222_g3-DNguyen\MVC-Client\obj\Debug\net9.0\MVC-Client.RazorAssemblyInfo.cache
-C:\Users\Acer Nitro Tiger\Desktop\FALL25\prn222_g3-DNguyen\MVC-Client\obj\Debug\net9.0\MVC-Client.RazorAssemblyInfo.cs
-C:\Users\Acer Nitro Tiger\Desktop\FALL25\prn222_g3-DNguyen\MVC-Client\obj\Debug\net9.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
-C:\Users\Acer Nitro Tiger\Desktop\FALL25\prn222_g3-DNguyen\MVC-Client\obj\Debug\net9.0\scopedcss\bundle\MVC-Client.styles.css
-C:\Users\Acer Nitro Tiger\Desktop\FALL25\prn222_g3-DNguyen\MVC-Client\obj\Debug\net9.0\scopedcss\projectbundle\MVC-Client.bundle.scp.css
-C:\Users\Acer Nitro Tiger\Desktop\FALL25\prn222_g3-DNguyen\MVC-Client\obj\Debug\net9.0\compressed\t9rzh2as0z-9yijiowrsf.gz
-C:\Users\Acer Nitro Tiger\Desktop\FALL25\prn222_g3-DNguyen\MVC-Client\obj\Debug\net9.0\compressed\5btevg9nbp-jze4wm6kbq.gz
-C:\Users\Acer Nitro Tiger\Desktop\FALL25\prn222_g3-DNguyen\MVC-Client\obj\Debug\net9.0\compressed\eiv7ik4xbl-hyjtojhfsi.gz
-C:\Users\Acer Nitro Tiger\Desktop\FALL25\prn222_g3-DNguyen\MVC-Client\obj\Debug\net9.0\compressed\osv4ygo5ol-a28q16vo32.gz
-C:\Users\Acer Nitro Tiger\Desktop\FALL25\prn222_g3-DNguyen\MVC-Client\obj\Debug\net9.0\compressed\svftjgxz2w-qt4gg61hoh.gz
-C:\Users\Acer Nitro Tiger\Desktop\FALL25\prn222_g3-DNguyen\MVC-Client\obj\Debug\net9.0\compressed\qzk9vnr5ft-fosamezn9b.gz
-C:\Users\Acer Nitro Tiger\Desktop\FALL25\prn222_g3-DNguyen\MVC-Client\obj\Debug\net9.0\compressed\ovod9c4ygl-h5yezrij0s.gz
-C:\Users\Acer Nitro Tiger\Desktop\FALL25\prn222_g3-DNguyen\MVC-Client\obj\Debug\net9.0\compressed\4z8p3jsz70-61n19gt1b8.gz
-C:\Users\Acer Nitro Tiger\Desktop\FALL25\prn222_g3-DNguyen\MVC-Client\obj\Debug\net9.0\compressed\l8h6fj72wf-8jd1cjsh38.gz
-C:\Users\Acer Nitro Tiger\Desktop\FALL25\prn222_g3-DNguyen\MVC-Client\obj\Debug\net9.0\compressed\tbl23go9zj-m2uxndj5lp.gz
-C:\Users\Acer Nitro Tiger\Desktop\FALL25\prn222_g3-DNguyen\MVC-Client\obj\Debug\net9.0\compressed\sp6adwmqgi-sc7v1wgpvn.gz
-C:\Users\Acer Nitro Tiger\Desktop\FALL25\prn222_g3-DNguyen\MVC-Client\obj\Debug\net9.0\compressed\hgvu9dxqos-3ajr5l1ur1.gz
-C:\Users\Acer Nitro Tiger\Desktop\FALL25\prn222_g3-DNguyen\MVC-Client\obj\Debug\net9.0\compressed\6hvp9z2aic-bd9o8vv1i9.gz
-C:\Users\Acer Nitro Tiger\Desktop\FALL25\prn222_g3-DNguyen\MVC-Client\obj\Debug\net9.0\compressed\4b3xi46jx8-fr7q2aak1r.gz
-C:\Users\Acer Nitro Tiger\Desktop\FALL25\prn222_g3-DNguyen\MVC-Client\obj\Debug\net9.0\compressed\13f1lqzrp3-agp80tu62r.gz
-C:\Users\Acer Nitro Tiger\Desktop\FALL25\prn222_g3-DNguyen\MVC-Client\obj\Debug\net9.0\compressed\0i5j25we8e-st1cbwfwo5.gz
-C:\Users\Acer Nitro Tiger\Desktop\FALL25\prn222_g3-DNguyen\MVC-Client\obj\Debug\net9.0\compressed\inyvohv4st-unj9p35syc.gz
-C:\Users\Acer Nitro Tiger\Desktop\FALL25\prn222_g3-DNguyen\MVC-Client\obj\Debug\net9.0\compressed\065en6yfjm-5vj65cig9w.gz
-C:\Users\Acer Nitro Tiger\Desktop\FALL25\prn222_g3-DNguyen\MVC-Client\obj\Debug\net9.0\compressed\0x59ejgn9j-q2ku51ktnl.gz
-C:\Users\Acer Nitro Tiger\Desktop\FALL25\prn222_g3-DNguyen\MVC-Client\obj\Debug\net9.0\compressed\xlqo0b5xj4-2q4vfeazbq.gz
-C:\Users\Acer Nitro Tiger\Desktop\FALL25\prn222_g3-DNguyen\MVC-Client\obj\Debug\net9.0\compressed\3yn5tv59uc-n1oizzvkh6.gz
-C:\Users\Acer Nitro Tiger\Desktop\FALL25\prn222_g3-DNguyen\MVC-Client\obj\Debug\net9.0\compressed\u41w8fo1j7-o371a8zbv2.gz
-C:\Users\Acer Nitro Tiger\Desktop\FALL25\prn222_g3-DNguyen\MVC-Client\obj\Debug\net9.0\compressed\63n1g82q03-7na4sro3qu.gz
-C:\Users\Acer Nitro Tiger\Desktop\FALL25\prn222_g3-DNguyen\MVC-Client\obj\Debug\net9.0\compressed\8ujzcvplqv-jeal3x0ldm.gz
-C:\Users\Acer Nitro Tiger\Desktop\FALL25\prn222_g3-DNguyen\MVC-Client\obj\Debug\net9.0\compressed\8lnbaq924n-f8imaxxbri.gz
-C:\Users\Acer Nitro Tiger\Desktop\FALL25\prn222_g3-DNguyen\MVC-Client\obj\Debug\net9.0\compressed\wjncj5l8ki-okkk44j0xs.gz
-C:\Users\Acer Nitro Tiger\Desktop\FALL25\prn222_g3-DNguyen\MVC-Client\obj\Debug\net9.0\compressed\p0g7f2mvwo-0wve5yxp74.gz
-C:\Users\Acer Nitro Tiger\Desktop\FALL25\prn222_g3-DNguyen\MVC-Client\obj\Debug\net9.0\compressed\y44yorz2mm-cwzlr5n8x4.gz
-C:\Users\Acer Nitro Tiger\Desktop\FALL25\prn222_g3-DNguyen\MVC-Client\obj\Debug\net9.0\compressed\rzisn0vb3v-npxfuf8dg6.gz
-C:\Users\Acer Nitro Tiger\Desktop\FALL25\prn222_g3-DNguyen\MVC-Client\obj\Debug\net9.0\compressed\m7usk7bmru-wmug9u23qg.gz
-C:\Users\Acer Nitro Tiger\Desktop\FALL25\prn222_g3-DNguyen\MVC-Client\obj\Debug\net9.0\compressed\g3gy3ce31v-tey0rigmnh.gz
-C:\Users\Acer Nitro Tiger\Desktop\FALL25\prn222_g3-DNguyen\MVC-Client\obj\Debug\net9.0\compressed\0zukg4g35t-j75batdsum.gz
-C:\Users\Acer Nitro Tiger\Desktop\FALL25\prn222_g3-DNguyen\MVC-Client\obj\Debug\net9.0\compressed\u8v3ojal65-16095smhkz.gz
-C:\Users\Acer Nitro Tiger\Desktop\FALL25\prn222_g3-DNguyen\MVC-Client\obj\Debug\net9.0\compressed\1flh3sqafs-vy0bq9ydhf.gz
-C:\Users\Acer Nitro Tiger\Desktop\FALL25\prn222_g3-DNguyen\MVC-Client\obj\Debug\net9.0\compressed\q6u46a86in-b4skse8du6.gz
-C:\Users\Acer Nitro Tiger\Desktop\FALL25\prn222_g3-DNguyen\MVC-Client\obj\Debug\net9.0\compressed\eae0g923jg-ab1c3rmv7g.gz
-C:\Users\Acer Nitro Tiger\Desktop\FALL25\prn222_g3-DNguyen\MVC-Client\obj\Debug\net9.0\compressed\axnfbc2ach-u3xrusw2ol.gz
-C:\Users\Acer Nitro Tiger\Desktop\FALL25\prn222_g3-DNguyen\MVC-Client\obj\Debug\net9.0\compressed\ffei3xqhu2-56d2bn4wt9.gz
-C:\Users\Acer Nitro Tiger\Desktop\FALL25\prn222_g3-DNguyen\MVC-Client\obj\Debug\net9.0\compressed\xz0mkrh6zl-mpyigms19s.gz
-C:\Users\Acer Nitro Tiger\Desktop\FALL25\prn222_g3-DNguyen\MVC-Client\obj\Debug\net9.0\compressed\kd6b50xta6-73kdqttayv.gz
-C:\Users\Acer Nitro Tiger\Desktop\FALL25\prn222_g3-DNguyen\MVC-Client\obj\Debug\net9.0\compressed\my09xizxa9-bpk8xqwxhs.gz
-C:\Users\Acer Nitro Tiger\Desktop\FALL25\prn222_g3-DNguyen\MVC-Client\obj\Debug\net9.0\compressed\azbl8y6ks0-8inm30yfxf.gz
-C:\Users\Acer Nitro Tiger\Desktop\FALL25\prn222_g3-DNguyen\MVC-Client\obj\Debug\net9.0\compressed\fz9e30ha76-ve6x09088i.gz
-C:\Users\Acer Nitro Tiger\Desktop\FALL25\prn222_g3-DNguyen\MVC-Client\obj\Debug\net9.0\compressed\xwd54j8u8u-4gxs3k148c.gz
-C:\Users\Acer Nitro Tiger\Desktop\FALL25\prn222_g3-DNguyen\MVC-Client\obj\Debug\net9.0\compressed\e6n39rz0ua-9b9oa1qrmt.gz
-C:\Users\Acer Nitro Tiger\Desktop\FALL25\prn222_g3-DNguyen\MVC-Client\obj\Debug\net9.0\compressed\81h1bbuh7q-fctod5rc9n.gz
-C:\Users\Acer Nitro Tiger\Desktop\FALL25\prn222_g3-DNguyen\MVC-Client\obj\Debug\net9.0\compressed\crhbn8x6pl-l2av4jpuoj.gz
-C:\Users\Acer Nitro Tiger\Desktop\FALL25\prn222_g3-DNguyen\MVC-Client\obj\Debug\net9.0\compressed\dvardle36a-kbynt5jhd9.gz
-C:\Users\Acer Nitro Tiger\Desktop\FALL25\prn222_g3-DNguyen\MVC-Client\obj\Debug\net9.0\compressed\f87dp18tsn-25iw1kog22.gz
-C:\Users\Acer Nitro Tiger\Desktop\FALL25\prn222_g3-DNguyen\MVC-Client\obj\Debug\net9.0\compressed\lqsv4lsihn-c2nslu3uf3.gz
-C:\Users\Acer Nitro Tiger\Desktop\FALL25\prn222_g3-DNguyen\MVC-Client\obj\Debug\net9.0\compressed\ryxvk4w7xk-m39kt2b5c9.gz
-C:\Users\Acer Nitro Tiger\Desktop\FALL25\prn222_g3-DNguyen\MVC-Client\obj\Debug\net9.0\compressed\sqtui2lkd4-2lgwfvgpvi.gz
-C:\Users\Acer Nitro Tiger\Desktop\FALL25\prn222_g3-DNguyen\MVC-Client\obj\Debug\net9.0\compressed\bdzh6x2c8q-um2aeqy4ik.gz
-C:\Users\Acer Nitro Tiger\Desktop\FALL25\prn222_g3-DNguyen\MVC-Client\obj\Debug\net9.0\compressed\xrxk4fqw39-wsezl0heh6.gz
-C:\Users\Acer Nitro Tiger\Desktop\FALL25\prn222_g3-DNguyen\MVC-Client\obj\Debug\net9.0\compressed\h5v6zencsr-o4kw7cc6tf.gz
-C:\Users\Acer Nitro Tiger\Desktop\FALL25\prn222_g3-DNguyen\MVC-Client\obj\Debug\net9.0\compressed\8kpo44zyzc-6ukhryfubh.gz
-C:\Users\Acer Nitro Tiger\Desktop\FALL25\prn222_g3-DNguyen\MVC-Client\obj\Debug\net9.0\compressed\jyvkniu4b6-zwph15dxgs.gz
-C:\Users\Acer Nitro Tiger\Desktop\FALL25\prn222_g3-DNguyen\MVC-Client\obj\Debug\net9.0\compressed\961g0qhwpz-u33ctipx7g.gz
-C:\Users\Acer Nitro Tiger\Desktop\FALL25\prn222_g3-DNguyen\MVC-Client\obj\Debug\net9.0\compressed\p8o36snh68-47otxtyo56.gz
-C:\Users\Acer Nitro Tiger\Desktop\FALL25\prn222_g3-DNguyen\MVC-Client\obj\Debug\net9.0\compressed\6b72jbjfl8-4v8eqarkd7.gz
-C:\Users\Acer Nitro Tiger\Desktop\FALL25\prn222_g3-DNguyen\MVC-Client\obj\Debug\net9.0\compressed\17k9vkhl4w-47otxtyo56.gz
-C:\Users\Acer Nitro Tiger\Desktop\FALL25\prn222_g3-DNguyen\MVC-Client\obj\Debug\net9.0\compressed\um4vju67hx-4v8eqarkd7.gz
-C:\Users\Acer Nitro Tiger\Desktop\FALL25\prn222_g3-DNguyen\MVC-Client\obj\Debug\net9.0\compressed\qxyjwifmtr-l3n5xuwxn8.gz
-C:\Users\Acer Nitro Tiger\Desktop\FALL25\prn222_g3-DNguyen\MVC-Client\obj\Debug\net9.0\compressed\ifahae4jzm-gcjdx5jb8l.gz
-C:\Users\Acer Nitro Tiger\Desktop\FALL25\prn222_g3-DNguyen\MVC-Client\obj\Debug\net9.0\compressed\s59d601n6d-35gxhxa0gh.gz
-C:\Users\Acer Nitro Tiger\Desktop\FALL25\prn222_g3-DNguyen\MVC-Client\obj\Debug\net9.0\compressed\00qwy84tjs-pzqfkb6aqo.gz
-C:\Users\Acer Nitro Tiger\Desktop\FALL25\prn222_g3-DNguyen\MVC-Client\obj\Debug\net9.0\compressed\yu0cukbb6u-b7iojwaux1.gz
-C:\Users\Acer Nitro Tiger\Desktop\FALL25\prn222_g3-DNguyen\MVC-Client\obj\Debug\net9.0\compressed\7f7ve91h12-xzw0cte36n.gz
-C:\Users\Acer Nitro Tiger\Desktop\FALL25\prn222_g3-DNguyen\MVC-Client\obj\Debug\net9.0\compressed\k7nk8h885c-fwhahm2icz.gz
-C:\Users\Acer Nitro Tiger\Desktop\FALL25\prn222_g3-DNguyen\MVC-Client\obj\Debug\net9.0\compressed\12hnujk9nv-dd6z7egasc.gz
-C:\Users\Acer Nitro Tiger\Desktop\FALL25\prn222_g3-DNguyen\MVC-Client\obj\Debug\net9.0\compressed\5srpgy3kok-5pze98is44.gz
-C:\Users\Acer Nitro Tiger\Desktop\FALL25\prn222_g3-DNguyen\MVC-Client\obj\Debug\net9.0\compressed\wwossji9ya-2z0ns9nrw6.gz
-C:\Users\Acer Nitro Tiger\Desktop\FALL25\prn222_g3-DNguyen\MVC-Client\obj\Debug\net9.0\compressed\qlafeo2buy-muycvpuwrr.gz
-C:\Users\Acer Nitro Tiger\Desktop\FALL25\prn222_g3-DNguyen\MVC-Client\obj\Debug\net9.0\compressed\xq4addlc94-87fc7y1x7t.gz
-C:\Users\Acer Nitro Tiger\Desktop\FALL25\prn222_g3-DNguyen\MVC-Client\obj\Debug\net9.0\compressed\4zcdujcii5-jfsiqqwiad.gz
-C:\Users\Acer Nitro Tiger\Desktop\FALL25\prn222_g3-DNguyen\MVC-Client\obj\Debug\net9.0\compressed\bv4sp8jewi-ns5klqe27v.gz
-C:\Users\Acer Nitro Tiger\Desktop\FALL25\prn222_g3-DNguyen\MVC-Client\obj\Debug\net9.0\compressed\1yupnmqol6-ns5klqe27v.gz
-C:\Users\Acer Nitro Tiger\Desktop\FALL25\prn222_g3-DNguyen\MVC-Client\obj\Debug\net9.0\staticwebassets.build.json
-C:\Users\Acer Nitro Tiger\Desktop\FALL25\prn222_g3-DNguyen\MVC-Client\obj\Debug\net9.0\staticwebassets.development.json
-C:\Users\Acer Nitro Tiger\Desktop\FALL25\prn222_g3-DNguyen\MVC-Client\obj\Debug\net9.0\staticwebassets.build.endpoints.json
-C:\Users\Acer Nitro Tiger\Desktop\FALL25\prn222_g3-DNguyen\MVC-Client\obj\Debug\net9.0\staticwebassets\msbuild.MVC-Client.Microsoft.AspNetCore.StaticWebAssets.props
-C:\Users\Acer Nitro Tiger\Desktop\FALL25\prn222_g3-DNguyen\MVC-Client\obj\Debug\net9.0\staticwebassets\msbuild.MVC-Client.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
-C:\Users\Acer Nitro Tiger\Desktop\FALL25\prn222_g3-DNguyen\MVC-Client\obj\Debug\net9.0\staticwebassets\msbuild.build.MVC-Client.props
-C:\Users\Acer Nitro Tiger\Desktop\FALL25\prn222_g3-DNguyen\MVC-Client\obj\Debug\net9.0\staticwebassets\msbuild.buildMultiTargeting.MVC-Client.props
-C:\Users\Acer Nitro Tiger\Desktop\FALL25\prn222_g3-DNguyen\MVC-Client\obj\Debug\net9.0\staticwebassets\msbuild.buildTransitive.MVC-Client.props
-C:\Users\Acer Nitro Tiger\Desktop\FALL25\prn222_g3-DNguyen\MVC-Client\obj\Debug\net9.0\staticwebassets.pack.json
-C:\Users\Acer Nitro Tiger\Desktop\FALL25\prn222_g3-DNguyen\MVC-Client\obj\Debug\net9.0\staticwebassets.upToDateCheck.txt
-C:\Users\Acer Nitro Tiger\Desktop\FALL25\prn222_g3-DNguyen\MVC-Client\obj\Debug\net9.0\MVC-Client.dll
-C:\Users\Acer Nitro Tiger\Desktop\FALL25\prn222_g3-DNguyen\MVC-Client\obj\Debug\net9.0\refint\MVC-Client.dll
-C:\Users\Acer Nitro Tiger\Desktop\FALL25\prn222_g3-DNguyen\MVC-Client\obj\Debug\net9.0\MVC-Client.pdb
-C:\Users\Acer Nitro Tiger\Desktop\FALL25\prn222_g3-DNguyen\MVC-Client\obj\Debug\net9.0\MVC-Client.genruntimeconfig.cache
-C:\Users\Acer Nitro Tiger\Desktop\FALL25\prn222_g3-DNguyen\MVC-Client\obj\Debug\net9.0\ref\MVC-Client.dll
-C:\Users\Acer Nitro Tiger\Desktop\FALL25\prn222_g3-DNguyen\MVC-Client\obj\Debug\net9.0\compressed\s50le3fzxy-t5fhumdi4v.gz
->>>>>>> 04a192a9da84c0a101cbca7c09f16aa4f16e9526
+C:\Users\admin\prn222_g3\MVC-Client\bin\Debug\net9.0\appsettings.Development.json
+C:\Users\admin\prn222_g3\MVC-Client\bin\Debug\net9.0\appsettings.json
+C:\Users\admin\prn222_g3\MVC-Client\bin\Debug\net9.0\MVC-Client.staticwebassets.runtime.json
+C:\Users\admin\prn222_g3\MVC-Client\bin\Debug\net9.0\MVC-Client.staticwebassets.endpoints.json
+C:\Users\admin\prn222_g3\MVC-Client\bin\Debug\net9.0\MVC-Client.exe
+C:\Users\admin\prn222_g3\MVC-Client\bin\Debug\net9.0\MVC-Client.deps.json
+C:\Users\admin\prn222_g3\MVC-Client\bin\Debug\net9.0\MVC-Client.runtimeconfig.json
+C:\Users\admin\prn222_g3\MVC-Client\bin\Debug\net9.0\MVC-Client.dll
+C:\Users\admin\prn222_g3\MVC-Client\bin\Debug\net9.0\MVC-Client.pdb
+C:\Users\admin\prn222_g3\MVC-Client\obj\Debug\net9.0\MVC-Client.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\admin\prn222_g3\MVC-Client\obj\Debug\net9.0\MVC-Client.AssemblyInfoInputs.cache
+C:\Users\admin\prn222_g3\MVC-Client\obj\Debug\net9.0\MVC-Client.AssemblyInfo.cs
+C:\Users\admin\prn222_g3\MVC-Client\obj\Debug\net9.0\MVC-Client.csproj.CoreCompileInputs.cache
+C:\Users\admin\prn222_g3\MVC-Client\obj\Debug\net9.0\MVC-Client.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\admin\prn222_g3\MVC-Client\obj\Debug\net9.0\MVC-Client.RazorAssemblyInfo.cache
+C:\Users\admin\prn222_g3\MVC-Client\obj\Debug\net9.0\MVC-Client.RazorAssemblyInfo.cs
+C:\Users\admin\prn222_g3\MVC-Client\obj\Debug\net9.0\MVC-Client.sourcelink.json
+C:\Users\admin\prn222_g3\MVC-Client\obj\Debug\net9.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\admin\prn222_g3\MVC-Client\obj\Debug\net9.0\scopedcss\bundle\MVC-Client.styles.css
+C:\Users\admin\prn222_g3\MVC-Client\obj\Debug\net9.0\scopedcss\projectbundle\MVC-Client.bundle.scp.css
+C:\Users\admin\prn222_g3\MVC-Client\obj\Debug\net9.0\compressed\s50le3fzxy-t5fhumdi4v.gz
+C:\Users\admin\prn222_g3\MVC-Client\obj\Debug\net9.0\compressed\t9rzh2as0z-omq8vickmr.gz
+C:\Users\admin\prn222_g3\MVC-Client\obj\Debug\net9.0\compressed\5btevg9nbp-f9thepfd5f.gz
+C:\Users\admin\prn222_g3\MVC-Client\obj\Debug\net9.0\compressed\eiv7ik4xbl-i5tangyr1a.gz
+C:\Users\admin\prn222_g3\MVC-Client\obj\Debug\net9.0\compressed\osv4ygo5ol-qk5jasshga.gz
+C:\Users\admin\prn222_g3\MVC-Client\obj\Debug\net9.0\compressed\svftjgxz2w-om8gxg18c4.gz
+C:\Users\admin\prn222_g3\MVC-Client\obj\Debug\net9.0\compressed\qzk9vnr5ft-c2tiyv64ts.gz
+C:\Users\admin\prn222_g3\MVC-Client\obj\Debug\net9.0\compressed\ovod9c4ygl-5a8fsno7ce.gz
+C:\Users\admin\prn222_g3\MVC-Client\obj\Debug\net9.0\compressed\4z8p3jsz70-61n19gt1b8.gz
+C:\Users\admin\prn222_g3\MVC-Client\obj\Debug\net9.0\compressed\l8h6fj72wf-1ej71wpc0i.gz
+C:\Users\admin\prn222_g3\MVC-Client\obj\Debug\net9.0\compressed\tbl23go9zj-0689b9yn6c.gz
+C:\Users\admin\prn222_g3\MVC-Client\obj\Debug\net9.0\compressed\sp6adwmqgi-yae487z44e.gz
+C:\Users\admin\prn222_g3\MVC-Client\obj\Debug\net9.0\compressed\hgvu9dxqos-qhliun387q.gz
+C:\Users\admin\prn222_g3\MVC-Client\obj\Debug\net9.0\compressed\6hvp9z2aic-ff4a03zyn9.gz
+C:\Users\admin\prn222_g3\MVC-Client\obj\Debug\net9.0\compressed\4b3xi46jx8-xtxxf3hu2r.gz
+C:\Users\admin\prn222_g3\MVC-Client\obj\Debug\net9.0\compressed\13f1lqzrp3-nakmwdwsxp.gz
+C:\Users\admin\prn222_g3\MVC-Client\obj\Debug\net9.0\compressed\0i5j25we8e-st1cbwfwo5.gz
+C:\Users\admin\prn222_g3\MVC-Client\obj\Debug\net9.0\compressed\inyvohv4st-5p029spbuu.gz
+C:\Users\admin\prn222_g3\MVC-Client\obj\Debug\net9.0\compressed\065en6yfjm-5vj65cig9w.gz
+C:\Users\admin\prn222_g3\MVC-Client\obj\Debug\net9.0\compressed\0x59ejgn9j-e6q6xbwqzk.gz
+C:\Users\admin\prn222_g3\MVC-Client\obj\Debug\net9.0\compressed\xlqo0b5xj4-2q4vfeazbq.gz
+C:\Users\admin\prn222_g3\MVC-Client\obj\Debug\net9.0\compressed\3yn5tv59uc-dy6jgresuo.gz
+C:\Users\admin\prn222_g3\MVC-Client\obj\Debug\net9.0\compressed\u41w8fo1j7-o371a8zbv2.gz
+C:\Users\admin\prn222_g3\MVC-Client\obj\Debug\net9.0\compressed\63n1g82q03-mk8rdyw69w.gz
+C:\Users\admin\prn222_g3\MVC-Client\obj\Debug\net9.0\compressed\8ujzcvplqv-jeal3x0ldm.gz
+C:\Users\admin\prn222_g3\MVC-Client\obj\Debug\net9.0\compressed\8lnbaq924n-z7kmom2977.gz
+C:\Users\admin\prn222_g3\MVC-Client\obj\Debug\net9.0\compressed\wjncj5l8ki-okkk44j0xs.gz
+C:\Users\admin\prn222_g3\MVC-Client\obj\Debug\net9.0\compressed\p0g7f2mvwo-97yrjpyf9r.gz
+C:\Users\admin\prn222_g3\MVC-Client\obj\Debug\net9.0\compressed\y44yorz2mm-cwzlr5n8x4.gz
+C:\Users\admin\prn222_g3\MVC-Client\obj\Debug\net9.0\compressed\rzisn0vb3v-y53cy5s2zj.gz
+C:\Users\admin\prn222_g3\MVC-Client\obj\Debug\net9.0\compressed\m7usk7bmru-wmug9u23qg.gz
+C:\Users\admin\prn222_g3\MVC-Client\obj\Debug\net9.0\compressed\g3gy3ce31v-z9shlbduue.gz
+C:\Users\admin\prn222_g3\MVC-Client\obj\Debug\net9.0\compressed\0zukg4g35t-j75batdsum.gz
+C:\Users\admin\prn222_g3\MVC-Client\obj\Debug\net9.0\compressed\u8v3ojal65-2yn17lgxub.gz
+C:\Users\admin\prn222_g3\MVC-Client\obj\Debug\net9.0\compressed\1flh3sqafs-vy0bq9ydhf.gz
+C:\Users\admin\prn222_g3\MVC-Client\obj\Debug\net9.0\compressed\q6u46a86in-ophe14yye5.gz
+C:\Users\admin\prn222_g3\MVC-Client\obj\Debug\net9.0\compressed\eae0g923jg-ab1c3rmv7g.gz
+C:\Users\admin\prn222_g3\MVC-Client\obj\Debug\net9.0\compressed\axnfbc2ach-ik6i2hrs65.gz
+C:\Users\admin\prn222_g3\MVC-Client\obj\Debug\net9.0\compressed\ffei3xqhu2-56d2bn4wt9.gz
+C:\Users\admin\prn222_g3\MVC-Client\obj\Debug\net9.0\compressed\xz0mkrh6zl-ozu22stjof.gz
+C:\Users\admin\prn222_g3\MVC-Client\obj\Debug\net9.0\compressed\kd6b50xta6-73kdqttayv.gz
+C:\Users\admin\prn222_g3\MVC-Client\obj\Debug\net9.0\compressed\my09xizxa9-6gzpyzhau4.gz
+C:\Users\admin\prn222_g3\MVC-Client\obj\Debug\net9.0\compressed\azbl8y6ks0-8inm30yfxf.gz
+C:\Users\admin\prn222_g3\MVC-Client\obj\Debug\net9.0\compressed\fz9e30ha76-gjcw7pocpk.gz
+C:\Users\admin\prn222_g3\MVC-Client\obj\Debug\net9.0\compressed\xwd54j8u8u-4gxs3k148c.gz
+C:\Users\admin\prn222_g3\MVC-Client\obj\Debug\net9.0\compressed\e6n39rz0ua-6l4ir0ityv.gz
+C:\Users\admin\prn222_g3\MVC-Client\obj\Debug\net9.0\compressed\81h1bbuh7q-fctod5rc9n.gz
+C:\Users\admin\prn222_g3\MVC-Client\obj\Debug\net9.0\compressed\crhbn8x6pl-f6zq8v6eb3.gz
+C:\Users\admin\prn222_g3\MVC-Client\obj\Debug\net9.0\compressed\dvardle36a-kbynt5jhd9.gz
+C:\Users\admin\prn222_g3\MVC-Client\obj\Debug\net9.0\compressed\f87dp18tsn-89qbw8ngem.gz
+C:\Users\admin\prn222_g3\MVC-Client\obj\Debug\net9.0\compressed\lqsv4lsihn-c2nslu3uf3.gz
+C:\Users\admin\prn222_g3\MVC-Client\obj\Debug\net9.0\compressed\ryxvk4w7xk-n5w6o92d9r.gz
+C:\Users\admin\prn222_g3\MVC-Client\obj\Debug\net9.0\compressed\sqtui2lkd4-2lgwfvgpvi.gz
+C:\Users\admin\prn222_g3\MVC-Client\obj\Debug\net9.0\compressed\bdzh6x2c8q-jqwzsa9uv6.gz
+C:\Users\admin\prn222_g3\MVC-Client\obj\Debug\net9.0\compressed\xrxk4fqw39-wsezl0heh6.gz
+C:\Users\admin\prn222_g3\MVC-Client\obj\Debug\net9.0\compressed\h5v6zencsr-1piudyfv7h.gz
+C:\Users\admin\prn222_g3\MVC-Client\obj\Debug\net9.0\compressed\8kpo44zyzc-6ukhryfubh.gz
+C:\Users\admin\prn222_g3\MVC-Client\obj\Debug\net9.0\compressed\jyvkniu4b6-4908xmbfjr.gz
+C:\Users\admin\prn222_g3\MVC-Client\obj\Debug\net9.0\compressed\961g0qhwpz-u33ctipx7g.gz
+C:\Users\admin\prn222_g3\MVC-Client\obj\Debug\net9.0\compressed\p8o36snh68-03hjc8e09r.gz
+C:\Users\admin\prn222_g3\MVC-Client\obj\Debug\net9.0\compressed\6b72jbjfl8-48y08845bh.gz
+C:\Users\admin\prn222_g3\MVC-Client\obj\Debug\net9.0\compressed\17k9vkhl4w-03hjc8e09r.gz
+C:\Users\admin\prn222_g3\MVC-Client\obj\Debug\net9.0\compressed\um4vju67hx-48y08845bh.gz
+C:\Users\admin\prn222_g3\MVC-Client\obj\Debug\net9.0\compressed\qxyjwifmtr-356vix0kms.gz
+C:\Users\admin\prn222_g3\MVC-Client\obj\Debug\net9.0\compressed\ifahae4jzm-ay5nd8zt9x.gz
+C:\Users\admin\prn222_g3\MVC-Client\obj\Debug\net9.0\compressed\s59d601n6d-9oaff4kq20.gz
+C:\Users\admin\prn222_g3\MVC-Client\obj\Debug\net9.0\compressed\00qwy84tjs-6d0lkjaslc.gz
+C:\Users\admin\prn222_g3\MVC-Client\obj\Debug\net9.0\compressed\yu0cukbb6u-l1zq2mitth.gz
+C:\Users\admin\prn222_g3\MVC-Client\obj\Debug\net9.0\compressed\7f7ve91h12-x0q3zqp4vz.gz
+C:\Users\admin\prn222_g3\MVC-Client\obj\Debug\net9.0\compressed\k7nk8h885c-7s2n0ol71w.gz
+C:\Users\admin\prn222_g3\MVC-Client\obj\Debug\net9.0\compressed\12hnujk9nv-ehgnz7f14e.gz
+C:\Users\admin\prn222_g3\MVC-Client\obj\Debug\net9.0\compressed\5srpgy3kok-5pze98is44.gz
+C:\Users\admin\prn222_g3\MVC-Client\obj\Debug\net9.0\compressed\wwossji9ya-jjsuc0puko.gz
+C:\Users\admin\prn222_g3\MVC-Client\obj\Debug\net9.0\compressed\qlafeo2buy-9vr69e8ynj.gz
+C:\Users\admin\prn222_g3\MVC-Client\obj\Debug\net9.0\compressed\xq4addlc94-87fc7y1x7t.gz
+C:\Users\admin\prn222_g3\MVC-Client\obj\Debug\net9.0\compressed\4zcdujcii5-mlv21k5csn.gz
+C:\Users\admin\prn222_g3\MVC-Client\obj\Debug\net9.0\compressed\bv4sp8jewi-ns5klqe27v.gz
+C:\Users\admin\prn222_g3\MVC-Client\obj\Debug\net9.0\compressed\1yupnmqol6-ns5klqe27v.gz
+C:\Users\admin\prn222_g3\MVC-Client\obj\Debug\net9.0\staticwebassets.build.json
+C:\Users\admin\prn222_g3\MVC-Client\obj\Debug\net9.0\staticwebassets.development.json
+C:\Users\admin\prn222_g3\MVC-Client\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+C:\Users\admin\prn222_g3\MVC-Client\obj\Debug\net9.0\staticwebassets\msbuild.MVC-Client.Microsoft.AspNetCore.StaticWebAssets.props
+C:\Users\admin\prn222_g3\MVC-Client\obj\Debug\net9.0\staticwebassets\msbuild.MVC-Client.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+C:\Users\admin\prn222_g3\MVC-Client\obj\Debug\net9.0\staticwebassets\msbuild.build.MVC-Client.props
+C:\Users\admin\prn222_g3\MVC-Client\obj\Debug\net9.0\staticwebassets\msbuild.buildMultiTargeting.MVC-Client.props
+C:\Users\admin\prn222_g3\MVC-Client\obj\Debug\net9.0\staticwebassets\msbuild.buildTransitive.MVC-Client.props
+C:\Users\admin\prn222_g3\MVC-Client\obj\Debug\net9.0\staticwebassets.pack.json
+C:\Users\admin\prn222_g3\MVC-Client\obj\Debug\net9.0\staticwebassets.upToDateCheck.txt
+C:\Users\admin\prn222_g3\MVC-Client\obj\Debug\net9.0\MVC-Client.dll
+C:\Users\admin\prn222_g3\MVC-Client\obj\Debug\net9.0\refint\MVC-Client.dll
+C:\Users\admin\prn222_g3\MVC-Client\obj\Debug\net9.0\MVC-Client.pdb
+C:\Users\admin\prn222_g3\MVC-Client\obj\Debug\net9.0\MVC-Client.genruntimeconfig.cache
+C:\Users\admin\prn222_g3\MVC-Client\obj\Debug\net9.0\ref\MVC-Client.dll

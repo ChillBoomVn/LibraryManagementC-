@@ -50,13 +50,11 @@ app.UseAuthorization();
 
 app.MapStaticAssets();
 
+
 app.MapControllerRoute(
     name: "default",
-<<<<<<< HEAD
-    pattern: "{controller=Home}/{action=Index}/{id?}")
-=======
+
     pattern: "{controller=Accountant}/{action=Index}/{id?}")
->>>>>>> 04a192a9da84c0a101cbca7c09f16aa4f16e9526
     .WithStaticAssets();
 
 app.Run();

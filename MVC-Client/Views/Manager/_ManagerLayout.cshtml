@@ -1,0 +1,64 @@
+﻿@* Views/Manager/_ManagerLayout.cshtml *@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - Manager Dashboard</title>
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="~/css/manager.css" asp-append-version="true" />
+</head>
+<body>
+    <!-- HEADER -->
+    <nav class="navbar navbar-expand-lg navbar-manager">
+        <div class="container-fluid">
+            <a class="navbar-brand" asp-controller="Manager" asp-action="Index">
+                <i class="bi bi-journal-bookmark-fill"></i> Library Manager
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav me-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" asp-controller="Manager" asp-action="BorrowReport">Báo cáo mượn trả</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" asp-controller="Manager" asp-action="BookStats">Tồn sách</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" asp-controller="Manager" asp-action="ActiveUsers">Người dùng tích cực</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" asp-controller="Manager" asp-action="StaffPerformance">Hiệu suất nhân viên</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" asp-controller="Manager" asp-action="PurchaseSuggestions">Đề xuất mua sách</a>
+                    </li>
+                </ul>
+
+                <div class="navbar-user">
+                    <i class="bi bi-person-circle"></i>
+                    <a class="nav-link text-white" asp-controller="Users" asp-action="Logout">Đăng xuất</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container mt-4">
+        <main role="main" class="pb-3">
+            @RenderBody()
+        </main>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="bg-light text-center py-3 mt-5 border-top">
+        <p class="text-muted mb-0">© 2025 Library Management System - Manager Module</p>
+    </footer>
+
+    @RenderSection("Scripts", required: false)
+</body>
+</html>

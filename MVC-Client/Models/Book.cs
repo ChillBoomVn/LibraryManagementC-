@@ -12,15 +12,9 @@
 
         public Category? Category { get; set; }
 
-        public string Status { get; set; } = null!;
+       // public string Status { get; set; } = null!;
         public string? Description { get; set; }
-        public string? ImagePath { get; set; }  
-<<<<<<< HEAD
-=======
-
->>>>>>> 04a192a9da84c0a101cbca7c09f16aa4f16e9526
-        //public ICollection<BorrowCard> BorrowCards { get; set; } = new List<BorrowCard>();
-        //public ICollection<CartItem> CartItems { get; set; } = new List<CartItem>();
+        public string? ImagePath { get; set; } 
     }
 
     public class Category
