@@ -1,50 +1,158 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "D:\\nguyen_dang_nguyen\\Term7_FALL2025\\PRN222\\PRN222_ProjectFinal\\prn222_g3\\",
+  "WorkspaceRootPath": "C:\\PRN222_TuanND\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|d:\\nguyen_dang_nguyen\\term7_fall2025\\prn222\\prn222_projectfinal\\prn222_g3\\mvc-client\\views\\users\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|solutionrelative:mvc-client\\views\\users\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|c:\\prn222_tuannd\\mvc-client\\views\\librarian\\borrowrequests.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|solutionrelative:mvc-client\\views\\librarian\\borrowrequests.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|d:\\nguyen_dang_nguyen\\term7_fall2025\\prn222\\prn222_projectfinal\\prn222_g3\\mvc-client\\wwwroot\\css\\register.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
-      "RelativeMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|solutionrelative:mvc-client\\wwwroot\\css\\register.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+      "AbsoluteMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|c:\\prn222_tuannd\\mvc-client\\views\\librarian\\cards.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|solutionrelative:mvc-client\\views\\librarian\\cards.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|d:\\nguyen_dang_nguyen\\term7_fall2025\\prn222\\prn222_projectfinal\\prn222_g3\\mvc-client\\models\\viewmodels\\registerviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|solutionrelative:mvc-client\\models\\viewmodels\\registerviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|c:\\prn222_tuannd\\mvc-client\\models\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|solutionrelative:mvc-client\\models\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|d:\\nguyen_dang_nguyen\\term7_fall2025\\prn222\\prn222_projectfinal\\prn222_g3\\mvc-client\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|solutionrelative:mvc-client\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|c:\\prn222_tuannd\\mvc-client\\models\\librarian\\borrowrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|solutionrelative:mvc-client\\models\\librarian\\borrowrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{48C712F1-E257-F5DE-0408-7B2FC87CF822}|WPF-SERVER\\WPF-SERVER.csproj|d:\\nguyen_dang_nguyen\\term7_fall2025\\prn222\\prn222_projectfinal\\prn222_g3\\wpf-server\\services\\implementations\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{48C712F1-E257-F5DE-0408-7B2FC87CF822}|WPF-SERVER\\WPF-SERVER.csproj|solutionrelative:wpf-server\\services\\implementations\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|c:\\prn222_tuannd\\mvc-client\\controllers\\librariancontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|solutionrelative:mvc-client\\controllers\\librariancontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{48C712F1-E257-F5DE-0408-7B2FC87CF822}|WPF-SERVER\\WPF-SERVER.csproj|d:\\nguyen_dang_nguyen\\term7_fall2025\\prn222\\prn222_projectfinal\\prn222_g3\\wpf-server\\network\\tcpprotocol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{48C712F1-E257-F5DE-0408-7B2FC87CF822}|WPF-SERVER\\WPF-SERVER.csproj|solutionrelative:wpf-server\\network\\tcpprotocol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|c:\\prn222_tuannd\\mvc-client\\views\\librarian\\bookform.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|solutionrelative:mvc-client\\views\\librarian\\bookform.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{48C712F1-E257-F5DE-0408-7B2FC87CF822}|WPF-SERVER\\WPF-SERVER.csproj|d:\\nguyen_dang_nguyen\\term7_fall2025\\prn222\\prn222_projectfinal\\prn222_g3\\wpf-server\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{48C712F1-E257-F5DE-0408-7B2FC87CF822}|WPF-SERVER\\WPF-SERVER.csproj|solutionrelative:wpf-server\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|c:\\prn222_tuannd\\mvc-client\\views\\librarian\\borrowhistory.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|solutionrelative:mvc-client\\views\\librarian\\borrowhistory.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{48C712F1-E257-F5DE-0408-7B2FC87CF822}|WPF-SERVER\\WPF-SERVER.csproj|d:\\nguyen_dang_nguyen\\term7_fall2025\\prn222\\prn222_projectfinal\\prn222_g3\\wpf-server\\network\\tcpserver.cs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{48C712F1-E257-F5DE-0408-7B2FC87CF822}|WPF-SERVER\\WPF-SERVER.csproj|solutionrelative:wpf-server\\network\\tcpserver.cs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|c:\\prn222_tuannd\\mvc-client\\views\\librarian\\books.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|solutionrelative:mvc-client\\views\\librarian\\books.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{48C712F1-E257-F5DE-0408-7B2FC87CF822}|WPF-SERVER\\WPF-SERVER.csproj|d:\\nguyen_dang_nguyen\\term7_fall2025\\prn222\\prn222_projectfinal\\prn222_g3\\wpf-server\\services\\servicemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|c:\\prn222_tuannd\\mvc-client\\views\\librarian\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|solutionrelative:mvc-client\\views\\librarian\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|c:\\prn222_tuannd\\mvc-client\\models\\librarian\\statsviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|solutionrelative:mvc-client\\models\\librarian\\statsviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|c:\\prn222_tuannd\\mvc-client\\models\\card.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|solutionrelative:mvc-client\\models\\card.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|c:\\prn222_tuannd\\mvc-client\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|solutionrelative:mvc-client\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{48C712F1-E257-F5DE-0408-7B2FC87CF822}|WPF-SERVER\\WPF-SERVER.csproj|c:\\prn222_tuannd\\wpf-server\\services\\implementations\\bookservice_duytuan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{48C712F1-E257-F5DE-0408-7B2FC87CF822}|WPF-SERVER\\WPF-SERVER.csproj|solutionrelative:wpf-server\\services\\implementations\\bookservice_duytuan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{48C712F1-E257-F5DE-0408-7B2FC87CF822}|WPF-SERVER\\WPF-SERVER.csproj|c:\\prn222_tuannd\\wpf-server\\services\\servicemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{48C712F1-E257-F5DE-0408-7B2FC87CF822}|WPF-SERVER\\WPF-SERVER.csproj|solutionrelative:wpf-server\\services\\servicemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{48C712F1-E257-F5DE-0408-7B2FC87CF822}|WPF-SERVER\\WPF-SERVER.csproj|d:\\nguyen_dang_nguyen\\term7_fall2025\\prn222\\prn222_projectfinal\\prn222_g3\\wpf-server\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{48C712F1-E257-F5DE-0408-7B2FC87CF822}|WPF-SERVER\\WPF-SERVER.csproj|c:\\prn222_tuannd\\wpf-server\\services\\implementations\\bookservice_hoangson.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{48C712F1-E257-F5DE-0408-7B2FC87CF822}|WPF-SERVER\\WPF-SERVER.csproj|solutionrelative:wpf-server\\services\\implementations\\bookservice_hoangson.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|c:\\prn222_tuannd\\mvc-client\\models\\borrowcartitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|solutionrelative:mvc-client\\models\\borrowcartitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|c:\\prn222_tuannd\\mvc-client\\controllers\\bookscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|solutionrelative:mvc-client\\controllers\\bookscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|c:\\prn222_tuannd\\mvc-client\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|solutionrelative:mvc-client\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|c:\\prn222_tuannd\\mvc-client\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|solutionrelative:mvc-client\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{48C712F1-E257-F5DE-0408-7B2FC87CF822}|WPF-SERVER\\WPF-SERVER.csproj|c:\\prn222_tuannd\\wpf-server\\models\\bookcopy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{48C712F1-E257-F5DE-0408-7B2FC87CF822}|WPF-SERVER\\WPF-SERVER.csproj|solutionrelative:wpf-server\\models\\bookcopy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{48C712F1-E257-F5DE-0408-7B2FC87CF822}|WPF-SERVER\\WPF-SERVER.csproj|c:\\prn222_tuannd\\wpf-server\\services\\interfaces\\ibookservice_duytuan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{48C712F1-E257-F5DE-0408-7B2FC87CF822}|WPF-SERVER\\WPF-SERVER.csproj|solutionrelative:wpf-server\\services\\interfaces\\ibookservice_duytuan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|c:\\prn222_tuannd\\mvc-client\\controllers\\basecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|solutionrelative:mvc-client\\controllers\\basecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{48C712F1-E257-F5DE-0408-7B2FC87CF822}|WPF-SERVER\\WPF-SERVER.csproj|c:\\prn222_tuannd\\wpf-server\\services\\interfaces\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{48C712F1-E257-F5DE-0408-7B2FC87CF822}|WPF-SERVER\\WPF-SERVER.csproj|solutionrelative:wpf-server\\services\\interfaces\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{48C712F1-E257-F5DE-0408-7B2FC87CF822}|WPF-SERVER\\WPF-SERVER.csproj|c:\\prn222_tuannd\\wpf-server\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{48C712F1-E257-F5DE-0408-7B2FC87CF822}|WPF-SERVER\\WPF-SERVER.csproj|solutionrelative:wpf-server\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{48C712F1-E257-F5DE-0408-7B2FC87CF822}|WPF-SERVER\\WPF-SERVER.csproj|c:\\prn222_tuannd\\wpf-server\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{48C712F1-E257-F5DE-0408-7B2FC87CF822}|WPF-SERVER\\WPF-SERVER.csproj|solutionrelative:wpf-server\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|d:\\nguyen_dang_nguyen\\term7_fall2025\\prn222\\prn222_projectfinal\\prn222_g3\\mvc-client\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|solutionrelative:mvc-client\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{48C712F1-E257-F5DE-0408-7B2FC87CF822}|WPF-SERVER\\WPF-SERVER.csproj|c:\\prn222_tuannd\\wpf-server\\data\\librarycontextfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{48C712F1-E257-F5DE-0408-7B2FC87CF822}|WPF-SERVER\\WPF-SERVER.csproj|solutionrelative:wpf-server\\data\\librarycontextfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{48C712F1-E257-F5DE-0408-7B2FC87CF822}|WPF-SERVER\\WPF-SERVER.csproj|c:\\prn222_tuannd\\wpf-server\\data\\databaseinitializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{48C712F1-E257-F5DE-0408-7B2FC87CF822}|WPF-SERVER\\WPF-SERVER.csproj|solutionrelative:wpf-server\\data\\databaseinitializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{48C712F1-E257-F5DE-0408-7B2FC87CF822}|WPF-SERVER\\WPF-SERVER.csproj|c:\\prn222_tuannd\\wpf-server\\data\\librarycontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{48C712F1-E257-F5DE-0408-7B2FC87CF822}|WPF-SERVER\\WPF-SERVER.csproj|solutionrelative:wpf-server\\data\\librarycontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{48C712F1-E257-F5DE-0408-7B2FC87CF822}|WPF-SERVER\\WPF-SERVER.csproj|c:\\prn222_tuannd\\wpf-server\\network\\tcpprotocol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{48C712F1-E257-F5DE-0408-7B2FC87CF822}|WPF-SERVER\\WPF-SERVER.csproj|solutionrelative:wpf-server\\network\\tcpprotocol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{48C712F1-E257-F5DE-0408-7B2FC87CF822}|WPF-SERVER\\WPF-SERVER.csproj|c:\\prn222_tuannd\\wpf-server\\network\\clienthandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{48C712F1-E257-F5DE-0408-7B2FC87CF822}|WPF-SERVER\\WPF-SERVER.csproj|solutionrelative:wpf-server\\network\\clienthandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{48C712F1-E257-F5DE-0408-7B2FC87CF822}|WPF-SERVER\\WPF-SERVER.csproj|c:\\prn222_tuannd\\wpf-server\\services\\interfaces\\ibookservice_hoangson.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{48C712F1-E257-F5DE-0408-7B2FC87CF822}|WPF-SERVER\\WPF-SERVER.csproj|solutionrelative:wpf-server\\services\\interfaces\\ibookservice_hoangson.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{48C712F1-E257-F5DE-0408-7B2FC87CF822}|WPF-SERVER\\WPF-SERVER.csproj|c:\\prn222_tuannd\\wpf-server\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{48C712F1-E257-F5DE-0408-7B2FC87CF822}|WPF-SERVER\\WPF-SERVER.csproj|solutionrelative:wpf-server\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|c:\\prn222_tuannd\\mvc-client\\views\\users\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|solutionrelative:mvc-client\\views\\users\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|c:\\prn222_tuannd\\mvc-client\\wwwroot\\css\\register.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|solutionrelative:mvc-client\\wwwroot\\css\\register.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|c:\\prn222_tuannd\\mvc-client\\models\\viewmodels\\registerviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|solutionrelative:mvc-client\\models\\viewmodels\\registerviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{48C712F1-E257-F5DE-0408-7B2FC87CF822}|WPF-SERVER\\WPF-SERVER.csproj|c:\\prn222_tuannd\\wpf-server\\services\\implementations\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{48C712F1-E257-F5DE-0408-7B2FC87CF822}|WPF-SERVER\\WPF-SERVER.csproj|solutionrelative:wpf-server\\services\\implementations\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{48C712F1-E257-F5DE-0408-7B2FC87CF822}|WPF-SERVER\\WPF-SERVER.csproj|c:\\prn222_tuannd\\wpf-server\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{48C712F1-E257-F5DE-0408-7B2FC87CF822}|WPF-SERVER\\WPF-SERVER.csproj|solutionrelative:wpf-server\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{48C712F1-E257-F5DE-0408-7B2FC87CF822}|WPF-SERVER\\WPF-SERVER.csproj|c:\\prn222_tuannd\\wpf-server\\network\\tcpserver.cs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{48C712F1-E257-F5DE-0408-7B2FC87CF822}|WPF-SERVER\\WPF-SERVER.csproj|solutionrelative:wpf-server\\network\\tcpserver.cs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -54,54 +162,39 @@
       "DocumentGroups": [
         {
           "DockedWidth": 225,
-          "SelectedChildIndex": 15,
+          "SelectedChildIndex": 142,
           "Children": [
             {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "register.css",
-              "DocumentMoniker": "D:\\nguyen_dang_nguyen\\Term7_FALL2025\\PRN222\\PRN222_ProjectFinal\\prn222_g3\\MVC-Client\\wwwroot\\css\\register.css",
-              "RelativeDocumentMoniker": "MVC-Client\\wwwroot\\css\\register.css",
-              "ToolTip": "D:\\nguyen_dang_nguyen\\Term7_FALL2025\\PRN222\\PRN222_ProjectFinal\\prn222_g3\\MVC-Client\\wwwroot\\css\\register.css",
-              "RelativeToolTip": "MVC-Client\\wwwroot\\css\\register.css",
-              "ViewState": "AgIAAJ8AAAAAAAAAAAAAAL0AAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
-              "WhenOpened": "2025-11-01T03:09:19.125Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "User.cs",
-              "DocumentMoniker": "D:\\nguyen_dang_nguyen\\Term7_FALL2025\\PRN222\\PRN222_ProjectFinal\\prn222_g3\\WPF-SERVER\\Models\\User.cs",
-              "RelativeDocumentMoniker": "WPF-SERVER\\Models\\User.cs",
-              "ToolTip": "D:\\nguyen_dang_nguyen\\Term7_FALL2025\\PRN222\\PRN222_ProjectFinal\\prn222_g3\\WPF-SERVER\\Models\\User.cs",
-              "RelativeToolTip": "WPF-SERVER\\Models\\User.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-01T02:47:49.772Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "AuthService.cs",
-              "DocumentMoniker": "D:\\nguyen_dang_nguyen\\Term7_FALL2025\\PRN222\\PRN222_ProjectFinal\\prn222_g3\\WPF-SERVER\\Services\\Implementations\\AuthService.cs",
-              "RelativeDocumentMoniker": "WPF-SERVER\\Services\\Implementations\\AuthService.cs",
-              "ToolTip": "D:\\nguyen_dang_nguyen\\Term7_FALL2025\\PRN222\\PRN222_ProjectFinal\\prn222_g3\\WPF-SERVER\\Services\\Implementations\\AuthService.cs",
-              "RelativeToolTip": "WPF-SERVER\\Services\\Implementations\\AuthService.cs",
-              "ViewState": "AgIAAFMAAAAAAAAAAAAwwFUAAAA3AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-01T02:41:56.585Z",
-              "EditorCaption": ""
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
             },
             {
               "$type": "Bookmark",
-              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+              "Name": "ST:0:0:{26341fe2-71dd-46fd-bb1b-2e51a92a0d64}"
             },
             {
               "$type": "Bookmark",
-              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+              "Name": "ST:62:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:54:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:8:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{fbcae063-e2c0-4ab1-a516-996ea3dafb72}"
             },
             {
               "$type": "Bookmark",
@@ -109,71 +202,679 @@
             },
             {
               "$type": "Bookmark",
-              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+              "Name": "ST:1:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:20:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:10:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:9:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:5:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:25:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
             },
             {
               "$type": "Bookmark",
               "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
             },
             {
+              "$type": "Bookmark",
+              "Name": "ST:49:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:51:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:53:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:55:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:51:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:60:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:61:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e5c86464-96be-4d7c-9a8b-abcb3bbf5f92}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:33:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:436189107:0:{83107a3e-496a-485e-b455-16ddb978e55e}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{74946827-37a0-11d2-a273-00c04f8ef4ff}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:19:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:18:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:2:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{873151d0-cf2e-48cc-b4bf-ad0394f6a3c3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{c9c0ae26-aa77-11d2-b3f0-0000f87570ee}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1377497384:0:{83107a3e-496a-485e-b455-16ddb978e55e}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:15:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:16:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:17:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:14:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:13:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:12:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:11:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:10:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:9:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:8:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:7:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:6:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:5:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:4:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:3:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:16:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:17:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1928210406:0:{bf84ea66-d821-4dba-b1b1-2777d8574775}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:350743133:0:{bf84ea66-d821-4dba-b1b1-2777d8574775}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:12:0:{2456bd12-ecf7-4988-a4a6-67d49173f565}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:13:0:{2456bd12-ecf7-4988-a4a6-67d49173f565}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:71:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:69:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:73:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:72:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:63:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:64:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:65:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:133:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:134:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:135:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:136:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:137:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:138:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:144:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:146:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:148:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:149:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:150:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:151:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:152:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:153:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:154:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:147:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:133:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:134:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0504ff91-9d61-11d0-a794-00a0c9110051}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e506b91c-c606-466a-90a9-123d1d1e12b3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{004be353-6879-467c-9d1e-9ac23cdf6d49}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:26:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:133:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:134:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8b06f53-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{f5cd1b51-c771-5648-966f-646d419b1e7c}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:148:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:144:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:146:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:142:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:136:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:138:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:135:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:139:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:137:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:138:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:38:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:125:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:27:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:29:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:32:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:28:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:12:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{004be353-6879-467c-9d1e-9ac23cdf6d49}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:76:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:76:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:72:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:74:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:75:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:73:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:75:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:70:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:69:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:5:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
               "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "ServiceManager.cs",
-              "DocumentMoniker": "D:\\nguyen_dang_nguyen\\Term7_FALL2025\\PRN222\\PRN222_ProjectFinal\\prn222_g3\\WPF-SERVER\\Services\\ServiceManager.cs",
-              "RelativeDocumentMoniker": "WPF-SERVER\\Services\\ServiceManager.cs",
-              "ToolTip": "D:\\nguyen_dang_nguyen\\Term7_FALL2025\\PRN222\\PRN222_ProjectFinal\\prn222_g3\\WPF-SERVER\\Services\\ServiceManager.cs",
-              "RelativeToolTip": "WPF-SERVER\\Services\\ServiceManager.cs",
-              "ViewState": "AgIAAA8AAAAAAAAAAAAowCIAAAAmAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-01T02:41:50.325Z",
+              "DocumentIndex": 1,
+              "Title": "Cards.cshtml",
+              "DocumentMoniker": "C:\\PRN222_TuanND\\MVC-Client\\Views\\Librarian\\Cards.cshtml",
+              "RelativeDocumentMoniker": "MVC-Client\\Views\\Librarian\\Cards.cshtml",
+              "ToolTip": "C:\\PRN222_TuanND\\MVC-Client\\Views\\Librarian\\Cards.cshtml",
+              "RelativeToolTip": "MVC-Client\\Views\\Librarian\\Cards.cshtml",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAAAA4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-05T15:31:16.22Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "MainWindow.xaml.cs",
-              "DocumentMoniker": "D:\\nguyen_dang_nguyen\\Term7_FALL2025\\PRN222\\PRN222_ProjectFinal\\prn222_g3\\WPF-SERVER\\MainWindow.xaml.cs",
-              "RelativeDocumentMoniker": "WPF-SERVER\\MainWindow.xaml.cs",
-              "ToolTip": "D:\\nguyen_dang_nguyen\\Term7_FALL2025\\PRN222\\PRN222_ProjectFinal\\prn222_g3\\WPF-SERVER\\MainWindow.xaml.cs",
-              "RelativeToolTip": "WPF-SERVER\\MainWindow.xaml.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "DocumentIndex": 2,
+              "Title": "Book.cs",
+              "DocumentMoniker": "C:\\PRN222_TuanND\\MVC-Client\\Models\\Book.cs",
+              "RelativeDocumentMoniker": "MVC-Client\\Models\\Book.cs",
+              "ToolTip": "C:\\PRN222_TuanND\\MVC-Client\\Models\\Book.cs",
+              "RelativeToolTip": "MVC-Client\\Models\\Book.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-01T02:41:41.128Z",
+              "WhenOpened": "2025-11-05T15:29:35.359Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 7,
-              "Title": "TcpServer.cs.cs",
-              "DocumentMoniker": "D:\\nguyen_dang_nguyen\\Term7_FALL2025\\PRN222\\PRN222_ProjectFinal\\prn222_g3\\WPF-SERVER\\Network\\TcpServer.cs.cs",
-              "RelativeDocumentMoniker": "WPF-SERVER\\Network\\TcpServer.cs.cs",
-              "ToolTip": "D:\\nguyen_dang_nguyen\\Term7_FALL2025\\PRN222\\PRN222_ProjectFinal\\prn222_g3\\WPF-SERVER\\Network\\TcpServer.cs.cs",
-              "RelativeToolTip": "WPF-SERVER\\Network\\TcpServer.cs.cs",
+              "Title": "Books.cshtml",
+              "DocumentMoniker": "C:\\PRN222_TuanND\\MVC-Client\\Views\\Librarian\\Books.cshtml",
+              "RelativeDocumentMoniker": "MVC-Client\\Views\\Librarian\\Books.cshtml",
+              "ToolTip": "C:\\PRN222_TuanND\\MVC-Client\\Views\\Librarian\\Books.cshtml",
+              "RelativeToolTip": "MVC-Client\\Views\\Librarian\\Books.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-01T02:38:28.917Z",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-05T15:29:16.202Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "BorrowHistory.cshtml",
+              "DocumentMoniker": "C:\\PRN222_TuanND\\MVC-Client\\Views\\Librarian\\BorrowHistory.cshtml",
+              "RelativeDocumentMoniker": "MVC-Client\\Views\\Librarian\\BorrowHistory.cshtml",
+              "ToolTip": "C:\\PRN222_TuanND\\MVC-Client\\Views\\Librarian\\BorrowHistory.cshtml",
+              "RelativeToolTip": "MVC-Client\\Views\\Librarian\\BorrowHistory.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-05T15:28:46.338Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 5,
-              "Title": "TcpProtocol.cs",
-              "DocumentMoniker": "D:\\nguyen_dang_nguyen\\Term7_FALL2025\\PRN222\\PRN222_ProjectFinal\\prn222_g3\\WPF-SERVER\\Network\\TcpProtocol.cs",
-              "RelativeDocumentMoniker": "WPF-SERVER\\Network\\TcpProtocol.cs",
-              "ToolTip": "D:\\nguyen_dang_nguyen\\Term7_FALL2025\\PRN222\\PRN222_ProjectFinal\\prn222_g3\\WPF-SERVER\\Network\\TcpProtocol.cs",
-              "RelativeToolTip": "WPF-SERVER\\Network\\TcpProtocol.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAZAAAAAAAAAA==",
+              "Title": "BookForm.cshtml",
+              "DocumentMoniker": "C:\\PRN222_TuanND\\MVC-Client\\Views\\Librarian\\BookForm.cshtml",
+              "RelativeDocumentMoniker": "MVC-Client\\Views\\Librarian\\BookForm.cshtml",
+              "ToolTip": "C:\\PRN222_TuanND\\MVC-Client\\Views\\Librarian\\BookForm.cshtml",
+              "RelativeToolTip": "MVC-Client\\Views\\Librarian\\BookForm.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-05T15:08:10.345Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "BorrowRequests.cshtml",
+              "DocumentMoniker": "C:\\PRN222_TuanND\\MVC-Client\\Views\\Librarian\\BorrowRequests.cshtml",
+              "RelativeDocumentMoniker": "MVC-Client\\Views\\Librarian\\BorrowRequests.cshtml",
+              "ToolTip": "C:\\PRN222_TuanND\\MVC-Client\\Views\\Librarian\\BorrowRequests.cshtml",
+              "RelativeToolTip": "MVC-Client\\Views\\Librarian\\BorrowRequests.cshtml",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAAAAAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-05T15:28:17.236Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\PRN222_TuanND\\MVC-Client\\Views\\Librarian\\Index.cshtml",
+              "RelativeDocumentMoniker": "MVC-Client\\Views\\Librarian\\Index.cshtml",
+              "ToolTip": "C:\\PRN222_TuanND\\MVC-Client\\Views\\Librarian\\Index.cshtml",
+              "RelativeToolTip": "MVC-Client\\Views\\Librarian\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-05T15:27:59.014Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "StatsViewModel.cs",
+              "DocumentMoniker": "C:\\PRN222_TuanND\\MVC-Client\\Models\\Librarian\\StatsViewModel.cs",
+              "RelativeDocumentMoniker": "MVC-Client\\Models\\Librarian\\StatsViewModel.cs",
+              "ToolTip": "C:\\PRN222_TuanND\\MVC-Client\\Models\\Librarian\\StatsViewModel.cs",
+              "RelativeToolTip": "MVC-Client\\Models\\Librarian\\StatsViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-01T02:33:44.76Z",
+              "WhenOpened": "2025-11-05T15:24:29.087Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 10,
+              "Title": "Card.cs",
+              "DocumentMoniker": "C:\\PRN222_TuanND\\MVC-Client\\Models\\Card.cs",
+              "RelativeDocumentMoniker": "MVC-Client\\Models\\Card.cs",
+              "ToolTip": "C:\\PRN222_TuanND\\MVC-Client\\Models\\Card.cs",
+              "RelativeToolTip": "MVC-Client\\Models\\Card.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T15:23:40.533Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "BorrowRequest.cs",
+              "DocumentMoniker": "C:\\PRN222_TuanND\\MVC-Client\\Models\\Librarian\\BorrowRequest.cs",
+              "RelativeDocumentMoniker": "MVC-Client\\Models\\Librarian\\BorrowRequest.cs",
+              "ToolTip": "C:\\PRN222_TuanND\\MVC-Client\\Models\\Librarian\\BorrowRequest.cs",
+              "RelativeToolTip": "MVC-Client\\Models\\Librarian\\BorrowRequest.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAwAIAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T15:23:37.42Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "LibrarianController.cs",
+              "DocumentMoniker": "C:\\PRN222_TuanND\\MVC-Client\\Controllers\\LibrarianController.cs",
+              "RelativeDocumentMoniker": "MVC-Client\\Controllers\\LibrarianController.cs",
+              "ToolTip": "C:\\PRN222_TuanND\\MVC-Client\\Controllers\\LibrarianController.cs",
+              "RelativeToolTip": "MVC-Client\\Controllers\\LibrarianController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAMIBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T15:05:07.571Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "BookService_DuyTuan.cs",
+              "DocumentMoniker": "C:\\PRN222_TuanND\\WPF-SERVER\\Services\\Implementations\\BookService_DuyTuan.cs",
+              "RelativeDocumentMoniker": "WPF-SERVER\\Services\\Implementations\\BookService_DuyTuan.cs",
+              "ToolTip": "C:\\PRN222_TuanND\\WPF-SERVER\\Services\\Implementations\\BookService_DuyTuan.cs",
+              "RelativeToolTip": "WPF-SERVER\\Services\\Implementations\\BookService_DuyTuan.cs",
+              "ViewState": "AgIAAOsBAAAAAAAAAAAawPwBAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T14:56:25.245Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
               "Title": "User.cs",
-              "DocumentMoniker": "D:\\nguyen_dang_nguyen\\Term7_FALL2025\\PRN222\\PRN222_ProjectFinal\\prn222_g3\\MVC-Client\\Models\\User.cs",
+              "DocumentMoniker": "C:\\PRN222_TuanND\\MVC-Client\\Models\\User.cs",
               "RelativeDocumentMoniker": "MVC-Client\\Models\\User.cs",
-              "ToolTip": "D:\\nguyen_dang_nguyen\\Term7_FALL2025\\PRN222\\PRN222_ProjectFinal\\prn222_g3\\MVC-Client\\Models\\User.cs",
+              "ToolTip": "C:\\PRN222_TuanND\\MVC-Client\\Models\\User.cs",
               "RelativeToolTip": "MVC-Client\\Models\\User.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAYAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -182,42 +883,313 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "RegisterViewModel.cs",
-              "DocumentMoniker": "D:\\nguyen_dang_nguyen\\Term7_FALL2025\\PRN222\\PRN222_ProjectFinal\\prn222_g3\\MVC-Client\\Models\\ViewModels\\RegisterViewModel.cs",
-              "RelativeDocumentMoniker": "MVC-Client\\Models\\ViewModels\\RegisterViewModel.cs",
-              "ToolTip": "D:\\nguyen_dang_nguyen\\Term7_FALL2025\\PRN222\\PRN222_ProjectFinal\\prn222_g3\\MVC-Client\\Models\\ViewModels\\RegisterViewModel.cs",
-              "RelativeToolTip": "MVC-Client\\Models\\ViewModels\\RegisterViewModel.cs",
-              "ViewState": "AgIAAAUAAAAAAAAAAAAQwCoAAAAnAAAAAAAAAA==",
+              "DocumentIndex": 14,
+              "Title": "BookService_HoangSon.cs",
+              "DocumentMoniker": "C:\\PRN222_TuanND\\WPF-SERVER\\Services\\Implementations\\BookService_HoangSon.cs",
+              "RelativeDocumentMoniker": "WPF-SERVER\\Services\\Implementations\\BookService_HoangSon.cs",
+              "ToolTip": "C:\\PRN222_TuanND\\WPF-SERVER\\Services\\Implementations\\BookService_HoangSon.cs",
+              "RelativeToolTip": "WPF-SERVER\\Services\\Implementations\\BookService_HoangSon.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-01T02:13:08.131Z",
+              "WhenOpened": "2025-11-05T14:42:11.311Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 13,
+              "Title": "ServiceManager.cs",
+              "DocumentMoniker": "C:\\PRN222_TuanND\\WPF-SERVER\\Services\\ServiceManager.cs",
+              "RelativeDocumentMoniker": "WPF-SERVER\\Services\\ServiceManager.cs",
+              "ToolTip": "C:\\PRN222_TuanND\\WPF-SERVER\\Services\\ServiceManager.cs",
+              "RelativeToolTip": "WPF-SERVER\\Services\\ServiceManager.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAIwCAAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-01T02:41:50.325Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "BorrowCartItem.cs",
+              "DocumentMoniker": "C:\\PRN222_TuanND\\MVC-Client\\Models\\BorrowCartItem.cs",
+              "RelativeDocumentMoniker": "MVC-Client\\Models\\BorrowCartItem.cs",
+              "ToolTip": "C:\\PRN222_TuanND\\MVC-Client\\Models\\BorrowCartItem.cs",
+              "RelativeToolTip": "MVC-Client\\Models\\BorrowCartItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T15:06:28.609Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\PRN222_TuanND\\MVC-Client\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "MVC-Client\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\PRN222_TuanND\\MVC-Client\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "MVC-Client\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T15:05:13.745Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "BooksController.cs",
+              "DocumentMoniker": "C:\\PRN222_TuanND\\MVC-Client\\Controllers\\BooksController.cs",
+              "RelativeDocumentMoniker": "MVC-Client\\Controllers\\BooksController.cs",
+              "ToolTip": "C:\\PRN222_TuanND\\MVC-Client\\Controllers\\BooksController.cs",
+              "RelativeToolTip": "MVC-Client\\Controllers\\BooksController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T14:42:44.645Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
               "Title": "UsersController.cs",
-              "DocumentMoniker": "D:\\nguyen_dang_nguyen\\Term7_FALL2025\\PRN222\\PRN222_ProjectFinal\\prn222_g3\\MVC-Client\\Controllers\\UsersController.cs",
+              "DocumentMoniker": "C:\\PRN222_TuanND\\MVC-Client\\Controllers\\UsersController.cs",
               "RelativeDocumentMoniker": "MVC-Client\\Controllers\\UsersController.cs",
-              "ToolTip": "D:\\nguyen_dang_nguyen\\Term7_FALL2025\\PRN222\\PRN222_ProjectFinal\\prn222_g3\\MVC-Client\\Controllers\\UsersController.cs",
+              "ToolTip": "C:\\PRN222_TuanND\\MVC-Client\\Controllers\\UsersController.cs",
               "RelativeToolTip": "MVC-Client\\Controllers\\UsersController.cs",
-              "ViewState": "AgIAALYAAAAAAAAAAAAuwIsAAAAaAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAsAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-11-01T02:09:32.048Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 19,
+              "Title": "BookCopy.cs",
+              "DocumentMoniker": "C:\\PRN222_TuanND\\WPF-SERVER\\Models\\BookCopy.cs",
+              "RelativeDocumentMoniker": "WPF-SERVER\\Models\\BookCopy.cs",
+              "ToolTip": "C:\\PRN222_TuanND\\WPF-SERVER\\Models\\BookCopy.cs",
+              "RelativeToolTip": "WPF-SERVER\\Models\\BookCopy.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T15:00:42.939Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "IBookService_DuyTuan.cs",
+              "DocumentMoniker": "C:\\PRN222_TuanND\\WPF-SERVER\\Services\\Interfaces\\IBookService_DuyTuan.cs",
+              "RelativeDocumentMoniker": "WPF-SERVER\\Services\\Interfaces\\IBookService_DuyTuan.cs",
+              "ToolTip": "C:\\PRN222_TuanND\\WPF-SERVER\\Services\\Interfaces\\IBookService_DuyTuan.cs",
+              "RelativeToolTip": "WPF-SERVER\\Services\\Interfaces\\IBookService_DuyTuan.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T14:56:07.779Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "LibraryContext.cs",
+              "DocumentMoniker": "C:\\PRN222_TuanND\\WPF-SERVER\\Data\\LibraryContext.cs",
+              "RelativeDocumentMoniker": "WPF-SERVER\\Data\\LibraryContext.cs",
+              "ToolTip": "C:\\PRN222_TuanND\\WPF-SERVER\\Data\\LibraryContext.cs",
+              "RelativeToolTip": "WPF-SERVER\\Data\\LibraryContext.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAswAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T14:45:10.052Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "BaseController.cs",
+              "DocumentMoniker": "C:\\PRN222_TuanND\\MVC-Client\\Controllers\\BaseController.cs",
+              "RelativeDocumentMoniker": "MVC-Client\\Controllers\\BaseController.cs",
+              "ToolTip": "C:\\PRN222_TuanND\\MVC-Client\\Controllers\\BaseController.cs",
+              "RelativeToolTip": "MVC-Client\\Controllers\\BaseController.cs",
+              "ViewState": "AgIAADwAAAAAAAAAAAAiwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T14:42:43.449Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "DatabaseInitializer.cs",
+              "DocumentMoniker": "C:\\PRN222_TuanND\\WPF-SERVER\\Data\\DatabaseInitializer.cs",
+              "RelativeDocumentMoniker": "WPF-SERVER\\Data\\DatabaseInitializer.cs",
+              "ToolTip": "C:\\PRN222_TuanND\\WPF-SERVER\\Data\\DatabaseInitializer.cs",
+              "RelativeToolTip": "WPF-SERVER\\Data\\DatabaseInitializer.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T14:45:15.755Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "LibraryContextFactory.cs",
+              "DocumentMoniker": "C:\\PRN222_TuanND\\WPF-SERVER\\Data\\LibraryContextFactory.cs",
+              "RelativeDocumentMoniker": "WPF-SERVER\\Data\\LibraryContextFactory.cs",
+              "ToolTip": "C:\\PRN222_TuanND\\WPF-SERVER\\Data\\LibraryContextFactory.cs",
+              "RelativeToolTip": "WPF-SERVER\\Data\\LibraryContextFactory.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAAAoAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T14:45:19.761Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "ClientHandler.cs",
+              "DocumentMoniker": "C:\\PRN222_TuanND\\WPF-SERVER\\Network\\ClientHandler.cs",
+              "RelativeDocumentMoniker": "WPF-SERVER\\Network\\ClientHandler.cs",
+              "ToolTip": "C:\\PRN222_TuanND\\WPF-SERVER\\Network\\ClientHandler.cs",
+              "RelativeToolTip": "WPF-SERVER\\Network\\ClientHandler.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T14:44:00.37Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "IAuthService.cs",
+              "DocumentMoniker": "C:\\PRN222_TuanND\\WPF-SERVER\\Services\\Interfaces\\IAuthService.cs",
+              "RelativeDocumentMoniker": "WPF-SERVER\\Services\\Interfaces\\IAuthService.cs",
+              "ToolTip": "C:\\PRN222_TuanND\\WPF-SERVER\\Services\\Interfaces\\IAuthService.cs",
+              "RelativeToolTip": "WPF-SERVER\\Services\\Interfaces\\IAuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T14:42:21.427Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\PRN222_TuanND\\WPF-SERVER\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "WPF-SERVER\\MainWindow.xaml",
+              "ToolTip": "C:\\PRN222_TuanND\\WPF-SERVER\\MainWindow.xaml",
+              "RelativeToolTip": "WPF-SERVER\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-05T14:41:51.798Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\PRN222_TuanND\\WPF-SERVER\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "WPF-SERVER\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\PRN222_TuanND\\WPF-SERVER\\MainWindow.xaml.cs",
+              "RelativeToolTip": "WPF-SERVER\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-01T02:41:41.128Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "IBookService_HoangSon.cs",
+              "DocumentMoniker": "C:\\PRN222_TuanND\\WPF-SERVER\\Services\\Interfaces\\IBookService_HoangSon.cs",
+              "RelativeDocumentMoniker": "WPF-SERVER\\Services\\Interfaces\\IBookService_HoangSon.cs",
+              "ToolTip": "C:\\PRN222_TuanND\\WPF-SERVER\\Services\\Interfaces\\IBookService_HoangSon.cs",
+              "RelativeToolTip": "WPF-SERVER\\Services\\Interfaces\\IBookService_HoangSon.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T14:42:26.272Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\PRN222_TuanND\\WPF-SERVER\\appsettings.json",
+              "RelativeDocumentMoniker": "WPF-SERVER\\appsettings.json",
+              "ToolTip": "C:\\PRN222_TuanND\\WPF-SERVER\\appsettings.json",
+              "RelativeToolTip": "WPF-SERVER\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-05T14:41:24.932Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "register.css",
+              "DocumentMoniker": "C:\\PRN222_TuanND\\MVC-Client\\wwwroot\\css\\register.css",
+              "RelativeDocumentMoniker": "MVC-Client\\wwwroot\\css\\register.css",
+              "ToolTip": "C:\\PRN222_TuanND\\MVC-Client\\wwwroot\\css\\register.css",
+              "RelativeToolTip": "MVC-Client\\wwwroot\\css\\register.css",
+              "ViewState": "AgIAAJ8AAAAAAAAAAAAAAL0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-11-01T03:09:19.125Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\PRN222_TuanND\\WPF-SERVER\\Models\\User.cs",
+              "RelativeDocumentMoniker": "WPF-SERVER\\Models\\User.cs",
+              "ToolTip": "C:\\PRN222_TuanND\\WPF-SERVER\\Models\\User.cs",
+              "RelativeToolTip": "WPF-SERVER\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-01T02:47:49.772Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "C:\\PRN222_TuanND\\WPF-SERVER\\Services\\Implementations\\AuthService.cs",
+              "RelativeDocumentMoniker": "WPF-SERVER\\Services\\Implementations\\AuthService.cs",
+              "ToolTip": "C:\\PRN222_TuanND\\WPF-SERVER\\Services\\Implementations\\AuthService.cs",
+              "RelativeToolTip": "WPF-SERVER\\Services\\Implementations\\AuthService.cs",
+              "ViewState": "AgIAAFMAAAAAAAAAAAAwwFUAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-01T02:41:56.585Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "TcpProtocol.cs",
+              "DocumentMoniker": "C:\\PRN222_TuanND\\WPF-SERVER\\Network\\TcpProtocol.cs",
+              "RelativeDocumentMoniker": "WPF-SERVER\\Network\\TcpProtocol.cs",
+              "ToolTip": "C:\\PRN222_TuanND\\WPF-SERVER\\Network\\TcpProtocol.cs",
+              "RelativeToolTip": "WPF-SERVER\\Network\\TcpProtocol.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA8AAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-01T02:33:44.76Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "TcpServer.cs.cs",
+              "DocumentMoniker": "C:\\PRN222_TuanND\\WPF-SERVER\\Network\\TcpServer.cs.cs",
+              "RelativeDocumentMoniker": "WPF-SERVER\\Network\\TcpServer.cs.cs",
+              "ToolTip": "C:\\PRN222_TuanND\\WPF-SERVER\\Network\\TcpServer.cs.cs",
+              "RelativeToolTip": "WPF-SERVER\\Network\\TcpServer.cs.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-01T02:38:28.917Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "RegisterViewModel.cs",
+              "DocumentMoniker": "C:\\PRN222_TuanND\\MVC-Client\\Models\\ViewModels\\RegisterViewModel.cs",
+              "RelativeDocumentMoniker": "MVC-Client\\Models\\ViewModels\\RegisterViewModel.cs",
+              "ToolTip": "C:\\PRN222_TuanND\\MVC-Client\\Models\\ViewModels\\RegisterViewModel.cs",
+              "RelativeToolTip": "MVC-Client\\Models\\ViewModels\\RegisterViewModel.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAQwCoAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-01T02:13:08.131Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
               "Title": "Register.cshtml",
-              "DocumentMoniker": "D:\\nguyen_dang_nguyen\\Term7_FALL2025\\PRN222\\PRN222_ProjectFinal\\prn222_g3\\MVC-Client\\Views\\Users\\Register.cshtml",
+              "DocumentMoniker": "C:\\PRN222_TuanND\\MVC-Client\\Views\\Users\\Register.cshtml",
               "RelativeDocumentMoniker": "MVC-Client\\Views\\Users\\Register.cshtml",
-              "ToolTip": "D:\\nguyen_dang_nguyen\\Term7_FALL2025\\PRN222\\PRN222_ProjectFinal\\prn222_g3\\MVC-Client\\Views\\Users\\Register.cshtml",
+              "ToolTip": "C:\\PRN222_TuanND\\MVC-Client\\Views\\Users\\Register.cshtml",
               "RelativeToolTip": "MVC-Client\\Views\\Users\\Register.cshtml",
               "ViewState": "AgIAALAAAAAAAAAAAAAcwNIAAAAOAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-11-01T01:55:34.625Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-01T01:55:34.625Z"
             }
           ]
         },
@@ -227,7 +1199,63 @@
           "Children": [
             {
               "$type": "Bookmark",
-              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+              "Name": "ST:0:0:{5b6781c0-e99d-11d0-9954-00a0c91bc8e5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:14:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:13:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:15:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:142:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:139:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:140:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:141:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:143:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:145:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:2:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:4:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:6:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:7:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:3:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
             }
           ]
         }

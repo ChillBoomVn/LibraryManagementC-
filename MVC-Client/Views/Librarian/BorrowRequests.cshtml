@@ -1,0 +1,459 @@
+﻿@model List<MVC_Client.Models.Librarian.BorrowRequest>
+@{
+    Layout = "_headerandfooter";
+    ViewData["Title"] = "Quản lý Yêu cầu Mượn Sách";
+}
+
+<section class="py-4" style="margin-top: 100px;">
+    <div class="container">
+        <h2>Duyệt yêu cầu mượn</h2>
+        @if (TempData["Message"] != null)
+        {
+            <div class="alert alert-success">@TempData["Message"]</div>
+        }
+        @if (TempData["Error"] != null)
+        {
+            <div class="alert alert-danger">@TempData["Error"]</div>
+        }
+
+        <div class="card shadow-sm">
+            <div class="card-body">
+                <div class="table-responsive">
+                    <table class="table table-hover align-middle">
+                        <thead class="table-light">
+                            <tr>
+                                <th>#</th>
+                                <th>Sách</th>
+                                <th>Bản thể (Barcode)</th>
+                                <th>CardID</th>
+                                <th>Ngày yêu cầu</th>
+                                <th>Trạng thái</th>
+                                <th class="text-end">Hành động</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            @if (Model == null || !Model.Any())
+                            {
+                                <tr>
+                                    <td colspan="7" class="text-center text-muted p-4">
+                                        Hiện không có yêu cầu mượn nào.
+                                    </td>
+                                </tr>
+                            }
+                            else
+                            {
+                                @foreach (var r in Model)
+                                {
+                                    <tr>
+                                        <td>@r.BorrowID</td>
+                                        <td>
+                                            <strong class="d-block">@(r.BookCopy?.Book?.Title ?? r.Book?.Title ?? "Chưa xác định")</strong>
+                                        </td>
+                                        <td>
+                                            <span class="font-monospace">@(r.BookCopy?.Barcode ?? (r.CopyID.HasValue ? r.CopyID.Value.ToString() : "Chưa chỉ định bản thể"))</span>
+                                        </td>
+
+                                        <td>
+                                            <button type="button"
+                                                    class="btn btn-link p-0 font-monospace text-decoration-underline"
+                                                    data-bs-toggle="modal"
+                                                    data-bs-target="#cardDetailsModal"
+                                                    data-card-id="@r.CardID"
+                                                    title="Xem chi tiết thẻ @r.CardID">
+                                                @r.CardID
+                                            </button>
+                                        </td>
+
+                                        <td>
+                                            @(r.BorrowDate == DateTime.MinValue ? "-" : r.BorrowDate.ToString("dd/MM/yyyy HH:mm"))
+                                        </td>
+                                        <td>
+                                            @* Logic trạng thái (giữ nguyên) *@
+                                            @if (r.Status == "Requested")
+                                            {
+                                                <span class="badge bg-warning text-dark">Chờ duyệt</span>
+                                            }
+                                            else if (r.Status == "Borrowed")
+                                            {
+                                                <span class="badge bg-success">Đã duyệt</span>
+                                            }
+                                            else if (r.Status == "Returned")
+                                            {
+                                                <span class="badge bg-secondary">Đã trả</span>
+                                            }
+                                            else if (r.Status != null && r.Status.StartsWith("Denied", System.StringComparison.OrdinalIgnoreCase))
+                                            {
+                                                <span class="badge bg-danger">Đã từ chối</span>
+                                            }
+                                            else
+                                            {
+                                                <span class="badge bg-dark">@r.Status</span>
+                                            }
+                                        </td>
+                                        <td class="text-end" style="min-width: 200px;">
+                                            @* Logic nút hành động (giữ nguyên) *@
+                                            @if (r.Status == "Requested")
+                                            {
+                                                <button type="button"
+                                                        class="btn btn-sm btn-success"
+                                                        data-bs-toggle="modal"
+                                                        data-bs-target="#selectCopyModal"
+                                                        data-borrow-id="@r.BorrowID"
+                                                        data-book-id="@(r.BookCopy?.Book?.BookID ?? r.BookID)"
+                                                        data-book-title="@(r.BookCopy?.Book?.Title ?? r.Book?.Title ?? "N/A")">
+                                                    Chọn bản thể & duyệt
+                                                </button>
+                                                <form asp-action="DenyBorrow" method="post" class="d-inline">
+                                                    <button type="button" class="btn btn-sm btn-danger ms-1"
+                                                            data-bs-toggle="modal"
+                                                            data-bs-target="#denyModal"
+                                                            data-borrow-id="@r.BorrowID"
+                                                            data-book-title="@(r.BookCopy?.Book?.Title ?? r.Book?.Title ?? "N/A")">
+                                                        Từ chối
+                                                    </button>
+                                                </form>
+                                            }
+                                            else if (r.Status == "Borrowed")
+                                            {
+                                                var isOverdue = r.DueDate < DateTime.Now;
+                                                <button type="button" class="btn btn-sm btn-primary ms-1"
+                                                        data-bs-toggle="modal"
+                                                        data-bs-target="#returnModal"
+                                                        data-borrow-id="@r.BorrowID"
+                                                        data-book-title="@(r.BookCopy?.Book?.Title ?? r.Book?.Title ?? "N/A")">
+                                                    Xác nhận trả
+                                                </button>
+
+                                                @if (isOverdue)
+                                                {
+                                                    <form asp-action="MarkOverdue" method="post" class="d-inline ms-1">
+                                                        <input type="hidden" name="borrowId" value="@r.BorrowID" />
+                                                        <button class="btn btn-sm btn-warning">Đánh dấu quá hạn</button>
+                                                    </form>
+                                                }
+                                            }
+                                            else
+                                            {
+                                                <span class="text-muted fst-italic">Đã xử lý</span>
+                                            }
+                                        </td>
+                                    </tr>
+                                }
+                            }
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<div class="modal fade" id="denyModal" tabindex="-1">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <form asp-action="DenyBorrow" method="post">
+                <div class="modal-header">
+                    <h5 class="modal-title">Từ chối yêu cầu</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <p>
+                        Bạn có chắc muốn từ chối yêu cầu mượn sách:
+                        <br /><strong id="denyBookTitle" class="text-danger"></strong>
+                    </p>
+                    <input type="hidden" name="borrowId" id="denyBorrowId" />
+
+                    <div class="mb-3">
+                        <label class="form-label">Lý do</label>
+                        <textarea name="reason" class="form-control" required></textarea>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Hủy</button>
+                    <button type="submit" class="btn btn-danger">Xác nhận từ chối</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
+<div class="modal fade" id="returnModal" tabindex="-1">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <form asp-action="ConfirmReturn" method="post">
+                <div class="modal-header">
+                    <h5 class="modal-title">Xác nhận trả sách</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <p>
+                        Xác nhận bạn đã nhận lại cuốn sách:
+                        <br /><strong id="returnBookTitle" class="text-primary"></strong>
+                    </p>
+                    <input type="hidden" name="borrowId" id="returnBorrowId" />
+
+                    <div class="mb-3">
+                        <label class="form-label">Trạng thái bản thể sau trả</label>
+                        <select name="newCopyStatus" class="form-select">
+                            <option value="Available">Bình thường (Available)</option>
+                            <option value="Damaged">Hư hỏng (Damaged)</option>
+                            <option value="Lost">Mất (Lost)</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Hủy</button>
+                    <button type="submit" class="btn btn-primary">Xác nhận trả</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
+
+<div class="modal fade" id="cardDetailsModal" tabindex="-1">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title">Chi tiết Thẻ thư viện</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+            </div>
+            <div class="modal-body">
+                <div id="cardDetailsSpinner" class="text-center">
+                    <div class="spinner-border" role="status">
+                        <span class="visually-hidden">Loading...</span>
+                    </div>
+                </div>
+
+                <div id="cardDetailsError" class="alert alert-danger d-none">
+                </div>
+
+                <dl id="cardDetailsContent" class="row d-none">
+                    <dt class="col-sm-5">Chủ thẻ (FullName):</dt>
+                    <dd class="col-sm-7" id="modalCardFullName"></dd>
+
+                    <dt class="col-sm-5">Số Thẻ (CardID):</dt>
+                    <dd class="col-sm-7" id="modalCardID"></dd>
+
+                    <dt class="col-sm-5">Ngày cấp (IssueDate):</dt>
+                    <dd class="col-sm-7" id="modalCardIssueDate"></dd>
+
+                    <dt class="col-sm-5">Ngày hết hạn (ExpiryDate):</dt>
+                    <dd class="col-sm-7" id="modalCardExpiryDate"></dd>
+
+                    <dt class="col-sm-5">Trạng thái (Status):</dt>
+                    <dd class="col-sm-7" id="modalCardStatus"></dd>
+                </dl>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Đóng</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+<!-- Select Copy and Approve Modal -->
+<div class="modal fade" id="selectCopyModal" tabindex="-1">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <form asp-action="ApproveBorrow" method="post">
+                <div class="modal-header">
+                    <h5 class="modal-title">Chọn bản thể để duyệt</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <p>
+                        Sách: <strong id="selectCopyBookTitle"></strong>
+                    </p>
+                    <input type="hidden" name="borrowId" id="selectCopyBorrowId" />
+                    <div id="selectCopyError" class="alert alert-danger d-none"></div>
+                    <div class="mb-3">
+                        <label class="form-label">Chọn bản thể (Available)</label>
+                        <select name="selectedCopyId" id="selectCopyDropdown" class="form-select">
+                        </select>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Hủy</button>
+                    <button type="submit" class="btn btn-success">Duyệt</button>
+                </div>
+            </form>
+        </div>
+    </div>
+    
+</div>
+
+<script>
+    document.addEventListener('DOMContentLoaded', function () {
+
+        // 1. Xử lý cho Deny Modal (Giữ nguyên)
+        var denyModal = document.getElementById('denyModal');
+        if (denyModal) {
+            denyModal.addEventListener('show.bs.modal', function (event) {
+                var button = event.relatedTarget;
+                var borrowId = button.getAttribute('data-borrow-id');
+                var bookTitle = button.getAttribute('data-book-title');
+
+                denyModal.querySelector('#denyBorrowId').value = borrowId;
+                denyModal.querySelector('#denyBookTitle').textContent = bookTitle;
+            });
+        }
+
+        // 2. Xử lý cho Return Modal (Giữ nguyên)
+        var returnModal = document.getElementById('returnModal');
+        if (returnModal) {
+            returnModal.addEventListener('show.bs.modal', function (event) {
+                var button = event.relatedTarget;
+                var borrowId = button.getAttribute('data-borrow-id');
+                var bookTitle = button.getAttribute('data-book-title');
+
+                returnModal.querySelector('#returnBorrowId').value = borrowId;
+                returnModal.querySelector('#returnBookTitle').textContent = bookTitle;
+            });
+        }
+
+        // 3. Xử lý cho Card Details Modal (AJAX)
+        var cardModal = document.getElementById('cardDetailsModal');
+        if (cardModal) {
+            cardModal.addEventListener('show.bs.modal', function (event) {
+                var button = event.relatedTarget;
+                var cardId = button.getAttribute('data-card-id');
+
+                // Lấy các element trong modal
+                var spinner = cardModal.querySelector('#cardDetailsSpinner');
+                var errorDiv = cardModal.querySelector('#cardDetailsError');
+                var contentDl = cardModal.querySelector('#cardDetailsContent');
+
+                // Reset trạng thái modal
+                spinner.classList.remove('d-none'); // Hiện spinner
+                errorDiv.classList.add('d-none');    // Ẩn lỗi
+                contentDl.classList.add('d-none');   // Ẩn nội dung
+
+                // Gọi AJAX (fetch) đến Controller
+                fetch(`/Librarian/GetCardInfoAsJson?id=${cardId}`)
+                    .then(response => {
+                        if (!response.ok) {
+                            throw new Error('Network response error');
+                        }
+                        return response.json();
+                    })
+                    .then(data => {
+                        spinner.classList.add('d-none'); // Tắt spinner
+
+                        if (data.success && data.card) {
+                            var card = data.card;
+
+                            // Điền dữ liệu vào modal
+                            // (Kiểm tra 'card.user' vì nó có thể null nếu server không .Include())
+                            var user = card.user || card.User;
+                            var fullName = (user && (user.fullName || user.FullName)) ? (user.fullName || user.FullName) : 'N/A';
+                            cardModal.querySelector('#modalCardFullName').textContent = fullName;
+                            cardModal.querySelector('#modalCardID').textContent = card.cardID || card.CardID;
+                                // ...
+                                // ...
+    // SỬA LỖI:
+    // 1. Lấy chuỗi ISO, kiểm tra cả 2 kiểu chữ (camelCase và PascalCase)
+    var issueDateISO = card.issueDate || card.IssueDate || card.issue_date;
+    var expiryDateISO = card.expiryDate || card.ExpiryDate || card.expiry_date;
+
+    // 2. Kiểm tra xem chuỗi có tồn tại không (không bị undefined/null)
+    if (issueDateISO) {
+        // 3. Dùng new Date() để đọc (parse) chuỗi ISO 8601 (vd: "2025-01-12T00:00:00")
+        var issueDateObj = new Date(issueDateISO);
+
+        // 4. Dùng .toLocaleDateString() để chuyển sang định dạng "dd/MM/yyyy"
+        cardModal.querySelector('#modalCardIssueDate').textContent = issueDateObj.toLocaleDateString('vi-VN');
+    } else {
+        // Nếu không tìm thấy, hiển thị N/A
+        cardModal.querySelector('#modalCardIssueDate').textContent = 'N/A';
+    }
+
+    // Làm tương tự cho ngày hết hạn
+    if (expiryDateISO) {
+        var expiryDateObj = new Date(expiryDateISO);
+        cardModal.querySelector('#modalCardExpiryDate').textContent = expiryDateObj.toLocaleDateString('vi-VN');
+    } else {
+        cardModal.querySelector('#modalCardExpiryDate').textContent = 'N/A';
+    }
+    // ...
+
+                            // Xử lý status badge
+                            var statusValue = card.status || card.Status;
+                            var statusHtml = '';
+                            if (statusValue === 'Active') {
+                                statusHtml = '<span class="badge bg-success">Hoạt động</span>';
+                            } else if (statusValue === 'Expired') {
+                                statusHtml = '<span class="badge bg-danger">Hết hạn</span>';
+                            } else {
+                                statusHtml = `<span class="badge bg-secondary">${statusValue || 'N/A'}</span>`;
+                            }
+                            cardModal.querySelector('#modalCardStatus').innerHTML = statusHtml;
+
+                            contentDl.classList.remove('d-none'); // Hiện nội dung
+                        } else {
+                            // Hiển thị lỗi từ server (vd: "ERROR: Card not found")
+                            errorDiv.textContent = data.message || 'Không thể tải dữ liệu thẻ.';
+                            errorDiv.classList.remove('d-none');
+                        }
+                    })
+                    .catch(error => {
+                        // Lỗi mạng hoặc lỗi JSON parse
+                        spinner.classList.add('d-none');
+                        errorDiv.textContent = 'Lỗi kết nối máy chủ: ' + error.message;
+                        errorDiv.classList.remove('d-none');
+                    });
+            });
+        }
+
+        // 4. Modal chọn bản thể để duyệt
+        var selectCopyModal = document.getElementById('selectCopyModal');
+        if (selectCopyModal) {
+            selectCopyModal.addEventListener('show.bs.modal', function (event) {
+                var button = event.relatedTarget;
+                var borrowId = button.getAttribute('data-borrow-id');
+                var bookId = button.getAttribute('data-book-id');
+                var bookTitle = button.getAttribute('data-book-title');
+
+                // Fill modal fields
+                selectCopyModal.querySelector('#selectCopyBorrowId').value = borrowId;
+                selectCopyModal.querySelector('#selectCopyBookTitle').textContent = bookTitle;
+                var errorDiv = selectCopyModal.querySelector('#selectCopyError');
+                var dropdown = selectCopyModal.querySelector('#selectCopyDropdown');
+                errorDiv.classList.add('d-none');
+                dropdown.innerHTML = '<option value="">Đang tải...</option>';
+
+                // Fetch available copies for this book
+                fetch(`/Librarian/GetAvailableCopiesAsJson?bookId=${bookId}`)
+                    .then(r => r.json())
+                    .then(data => {
+                        if (!data.success) {
+                            errorDiv.textContent = data.message || 'Không tải được danh sách bản thể.';
+                            errorDiv.classList.remove('d-none');
+                            dropdown.innerHTML = '';
+                            return;
+                        }
+                        var copies = data.copies || [];
+                        if (copies.length === 0) {
+                            dropdown.innerHTML = '<option value="">Không có bản thể Available</option>';
+                            return;
+                        }
+                        dropdown.innerHTML = '';
+                        copies.forEach(function (c) {
+                            var label = (c.barcode || c.Barcode || ('Copy #' + c.copyID || c.CopyID)) + ' - ' + (c.status || c.Status);
+                            var value = c.copyID || c.CopyID;
+                            var opt = document.createElement('option');
+                            opt.value = value;
+                            opt.textContent = label;
+                            dropdown.appendChild(opt);
+                        });
+                    })
+                    .catch(err => {
+                        errorDiv.textContent = 'Lỗi tải bản thể: ' + err.message;
+                        errorDiv.classList.remove('d-none');
+                        dropdown.innerHTML = '';
+                    });
+            });
+        }
+    });
+</script>

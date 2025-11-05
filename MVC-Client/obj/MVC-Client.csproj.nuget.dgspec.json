@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "D:\\nguyen_dang_nguyen\\Term7_FALL2025\\PRN222\\PRN222_ProjectFinal\\prn222_g3\\MVC-Client\\MVC-Client.csproj": {}
+    "C:\\PRN222_TuanND\\MVC-Client\\MVC-Client.csproj": {}
   },
   "projects": {
-    "D:\\nguyen_dang_nguyen\\Term7_FALL2025\\PRN222\\PRN222_ProjectFinal\\prn222_g3\\MVC-Client\\MVC-Client.csproj": {
+    "C:\\PRN222_TuanND\\MVC-Client\\MVC-Client.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\nguyen_dang_nguyen\\Term7_FALL2025\\PRN222\\PRN222_ProjectFinal\\prn222_g3\\MVC-Client\\MVC-Client.csproj",
+        "projectUniqueName": "C:\\PRN222_TuanND\\MVC-Client\\MVC-Client.csproj",
         "projectName": "MVC-Client",
-        "projectPath": "D:\\nguyen_dang_nguyen\\Term7_FALL2025\\PRN222\\PRN222_ProjectFinal\\prn222_g3\\MVC-Client\\MVC-Client.csproj",
+        "projectPath": "C:\\PRN222_TuanND\\MVC-Client\\MVC-Client.csproj",
         "packagesPath": "C:\\Users\\admin\\.nuget\\packages\\",
-        "outputPath": "D:\\nguyen_dang_nguyen\\Term7_FALL2025\\PRN222\\PRN222_ProjectFinal\\prn222_g3\\MVC-Client\\obj\\",
+        "outputPath": "C:\\PRN222_TuanND\\MVC-Client\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -68,7 +68,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.302/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.306/PortableRuntimeIdentifierGraph.json"
         }
       }
     }

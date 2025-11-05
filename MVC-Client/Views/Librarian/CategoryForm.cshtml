@@ -1,0 +1,53 @@
+﻿@model MVC_Client.Models.Category
+@{
+    Layout = "_headerandfooter";
+    var isNew = Model.CategoryID == 0;
+    ViewData["Title"] = isNew ? "Thêm Thể loại Mới" : "Chỉnh Sửa Thể loại";
+}
+
+<section class="py-4" style="margin-top: 100px;">
+    <div class="container">
+        <div class="row justify-content-center">
+            <div class="col-md-8">
+
+                <div class="card shadow-sm">
+                    <div class="card-header">
+                        <h2 class="mb-0">@ViewData["Title"]</h2>
+                    </div>
+
+                    <form method="post" asp-action="@(isNew ? "CreateCategory" : "EditCategory")" role="form">
+
+                        <div class="card-body">
+                            @if (ViewBag.Error != null)
+                            {
+                                <div class="alert alert-danger">@ViewBag.Error</div>
+                            }
+                            <div asp-validation-summary="ModelOnly" class="alert alert-danger" role="alert"></div>
+
+                            <input type="hidden" asp-for="CategoryID" />
+
+                            <div class="mb-3">
+                                <label asp-for="CategoryName" class="form-label">Tên thể loại</label>
+                                <input class="form-control" asp-for="CategoryName" placeholder="Nhập tên thể loại..." />
+
+                                <span asp-validation-for="CategoryName" class="text-danger small"></span>
+                            </div>
+
+                        </div> <div class="card-footer text-end">
+                            <a asp-action="Categories" class="btn btn-secondary">
+                                <i class="bi bi-x-circle"></i> Hủy
+                            </a>
+                            <button type="submit" class="btn btn-success ms-2">
+                                <i class="bi bi-check-circle"></i> Lưu
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}
