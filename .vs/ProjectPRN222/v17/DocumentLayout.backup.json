@@ -3,20 +3,20 @@
   "WorkspaceRootPath": "D:\\nguyen_dang_nguyen\\Term7_FALL2025\\PRN222\\PRN222_ProjectFinal\\prn222_g3\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|d:\\nguyen_dang_nguyen\\term7_fall2025\\prn222\\prn222_projectfinal\\prn222_g3\\mvc-client\\wwwroot\\css\\user-management.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
-      "RelativeMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|solutionrelative:mvc-client\\wwwroot\\css\\user-management.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|d:\\nguyen_dang_nguyen\\term7_fall2025\\prn222\\prn222_projectfinal\\prn222_g3\\mvc-client\\views\\users\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|solutionrelative:mvc-client\\views\\users\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|d:\\nguyen_dang_nguyen\\term7_fall2025\\prn222\\prn222_projectfinal\\prn222_g3\\mvc-client\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|solutionrelative:mvc-client\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|d:\\nguyen_dang_nguyen\\term7_fall2025\\prn222\\prn222_projectfinal\\prn222_g3\\mvc-client\\views\\shared\\_headerandfooter.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|solutionrelative:mvc-client\\views\\shared\\_headerandfooter.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|d:\\nguyen_dang_nguyen\\term7_fall2025\\prn222\\prn222_projectfinal\\prn222_g3\\mvc-client\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|solutionrelative:mvc-client\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|d:\\nguyen_dang_nguyen\\term7_fall2025\\prn222\\prn222_projectfinal\\prn222_g3\\mvc-client\\views\\users\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|solutionrelative:mvc-client\\views\\users\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|d:\\nguyen_dang_nguyen\\term7_fall2025\\prn222\\prn222_projectfinal\\prn222_g3\\mvc-client\\views\\librarian\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|solutionrelative:mvc-client\\views\\librarian\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     }
   ],
   "DocumentGroupContainers": [
@@ -26,7 +26,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 225,
-          "SelectedChildIndex": 5,
+          "SelectedChildIndex": 8,
           "Children": [
             {
               "$type": "Bookmark",
@@ -50,55 +50,59 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "user-management.css",
-              "DocumentMoniker": "D:\\nguyen_dang_nguyen\\Term7_FALL2025\\PRN222\\PRN222_ProjectFinal\\prn222_g3\\MVC-Client\\wwwroot\\css\\user-management.css",
-              "RelativeDocumentMoniker": "MVC-Client\\wwwroot\\css\\user-management.css",
-              "ToolTip": "D:\\nguyen_dang_nguyen\\Term7_FALL2025\\PRN222\\PRN222_ProjectFinal\\prn222_g3\\MVC-Client\\wwwroot\\css\\user-management.css",
-              "RelativeToolTip": "MVC-Client\\wwwroot\\css\\user-management.css",
-              "ViewState": "AgIAABwAAAAAAAAAAAAowDYAAAApAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
-              "WhenOpened": "2025-11-05T16:15:51.095Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "Index.cshtml",
-              "DocumentMoniker": "D:\\nguyen_dang_nguyen\\Term7_FALL2025\\PRN222\\PRN222_ProjectFinal\\prn222_g3\\MVC-Client\\Views\\Users\\Index.cshtml",
-              "RelativeDocumentMoniker": "MVC-Client\\Views\\Users\\Index.cshtml",
-              "ToolTip": "D:\\nguyen_dang_nguyen\\Term7_FALL2025\\PRN222\\PRN222_ProjectFinal\\prn222_g3\\MVC-Client\\Views\\Users\\Index.cshtml",
-              "RelativeToolTip": "MVC-Client\\Views\\Users\\Index.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAoAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-11-05T16:09:51.428Z",
+              "Title": "UsersController.cs",
+              "DocumentMoniker": "D:\\nguyen_dang_nguyen\\Term7_FALL2025\\PRN222\\PRN222_ProjectFinal\\prn222_g3\\MVC-Client\\Controllers\\UsersController.cs",
+              "RelativeDocumentMoniker": "MVC-Client\\Controllers\\UsersController.cs",
+              "ToolTip": "D:\\nguyen_dang_nguyen\\Term7_FALL2025\\PRN222\\PRN222_ProjectFinal\\prn222_g3\\MVC-Client\\Controllers\\UsersController.cs",
+              "RelativeToolTip": "MVC-Client\\Controllers\\UsersController.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAwwD0AAABUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T15:18:47.835Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 2,
-              "Title": "Index.cshtml",
-              "DocumentMoniker": "D:\\nguyen_dang_nguyen\\Term7_FALL2025\\PRN222\\PRN222_ProjectFinal\\prn222_g3\\MVC-Client\\Views\\Home\\Index.cshtml",
-              "RelativeDocumentMoniker": "MVC-Client\\Views\\Home\\Index.cshtml",
-              "ToolTip": "D:\\nguyen_dang_nguyen\\Term7_FALL2025\\PRN222\\PRN222_ProjectFinal\\prn222_g3\\MVC-Client\\Views\\Home\\Index.cshtml",
-              "RelativeToolTip": "MVC-Client\\Views\\Home\\Index.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAGAAAAAAAAAA==",
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "D:\\nguyen_dang_nguyen\\Term7_FALL2025\\PRN222\\PRN222_ProjectFinal\\prn222_g3\\MVC-Client\\Views\\Users\\Login.cshtml",
+              "RelativeDocumentMoniker": "MVC-Client\\Views\\Users\\Login.cshtml",
+              "ToolTip": "D:\\nguyen_dang_nguyen\\Term7_FALL2025\\PRN222\\PRN222_ProjectFinal\\prn222_g3\\MVC-Client\\Views\\Users\\Login.cshtml",
+              "RelativeToolTip": "MVC-Client\\Views\\Users\\Login.cshtml",
+              "ViewState": "AgIAACoAAAAAAAAAAAAAAEgAAAAuAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-11-05T16:09:34.101Z",
+              "WhenOpened": "2025-11-06T15:18:18.943Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 3,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\nguyen_dang_nguyen\\Term7_FALL2025\\PRN222\\PRN222_ProjectFinal\\prn222_g3\\MVC-Client\\Views\\Librarian\\Index.cshtml",
+              "RelativeDocumentMoniker": "MVC-Client\\Views\\Librarian\\Index.cshtml",
+              "ToolTip": "D:\\nguyen_dang_nguyen\\Term7_FALL2025\\PRN222\\PRN222_ProjectFinal\\prn222_g3\\MVC-Client\\Views\\Librarian\\Index.cshtml",
+              "RelativeToolTip": "MVC-Client\\Views\\Librarian\\Index.cshtml",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAACkAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-06T15:09:45.601Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
               "Title": "_headerandfooter.cshtml",
               "DocumentMoniker": "D:\\nguyen_dang_nguyen\\Term7_FALL2025\\PRN222\\PRN222_ProjectFinal\\prn222_g3\\MVC-Client\\Views\\Shared\\_headerandfooter.cshtml",
               "RelativeDocumentMoniker": "MVC-Client\\Views\\Shared\\_headerandfooter.cshtml",
               "ToolTip": "D:\\nguyen_dang_nguyen\\Term7_FALL2025\\PRN222\\PRN222_ProjectFinal\\prn222_g3\\MVC-Client\\Views\\Shared\\_headerandfooter.cshtml",
               "RelativeToolTip": "MVC-Client\\Views\\Shared\\_headerandfooter.cshtml",
-              "ViewState": "AgIAABIAAAAAAAAAAAAiwNABAAAHAAAAAAAAAA==",
+              "ViewState": "AgIAAK8AAAAAAAAAAAAewLsAAABIAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
               "WhenOpened": "2025-11-05T15:58:21.751Z",
               "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
             }
           ]
         },

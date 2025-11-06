@@ -1,0 +1,123 @@
+﻿@model List<MVC_Client.Models.Category>
+@{
+    Layout = "_headerandfooter";
+    ViewData["Title"] = "Quản lý Thể loại";
+}
+
+<section class="py-4" style="margin-top: 100px;">
+    <div class="container">
+
+        <div class="d-flex justify-content-between align-items-center mb-3">
+            <h2 class="mb-0">Quản lý thể loại</h2>
+            <a asp-action="CreateCategory" class="btn btn-primary">
+                <i class="bi bi-plus-circle"></i> Thêm thể loại
+            </a>
+        </div>
+
+        @if (TempData["Message"] != null)
+        {
+            <div class="alert alert-success">@TempData["Message"]</div>
+        }
+        @if (TempData["Error"] != null)
+        {
+            <div class="alert alert-danger">@TempData["Error"]</div>
+        }
+
+
+        <div class="card shadow-sm">
+            <div class="card-body">
+                <div class="table-responsive">
+                    <table class="table table-hover align-middle">
+                        <thead class="table-light">
+                            <tr>
+                                <th style="width: 10%;">#</th>
+                                <th>Tên thể loại</th>
+                                <th class="text-end">Hành động</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            @if (Model == null || !Model.Any())
+                            {
+                                <tr>
+                                    <td colspan="3" class="text-center text-muted p-4">
+                                        Không tìm thấy thể loại nào.
+                                    </td>
+                                </tr>
+                            }
+                            else
+                            {
+                                @foreach (var c in Model)
+                                {
+                                    <tr>
+                                        <td>@c.CategoryID</td>
+                                        <td>@c.CategoryName</td>
+                                        <td class="text-end" style="min-width: 140px;">
+                                            <a class="btn btn-sm btn-outline-secondary" asp-action="EditCategory" asp-route-id="@c.CategoryID">Sửa</a>
+
+                                            <button type="button" class="btn btn-sm btn-outline-danger ms-1"
+                                                    data-bs-toggle="modal"
+                                                    data-bs-target="#deleteModal"
+                                                    data-category-id="@c.CategoryID"
+                                                    data-category-name="@c.CategoryName">
+                                                Xóa
+                                            </button>
+                                        </td>
+                                    </tr>
+                                }
+                            }
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<div class="modal fade" id="deleteModal" tabindex="-1" aria-labelledby="deleteModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" id="deleteModalLabel">Xác nhận xóa</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                Bạn có chắc chắn muốn xóa thể loại này không?
+                <br />
+                <strong id="categoryTitleToDelete" class="text-danger"></strong>
+                <p class="text-muted mt-2">Hành động này không thể hoàn tác.</p>
+            </div>
+            <div class="modal-footer">
+                <form asp-action="DeleteCategory" method="post" id="deleteForm">
+                    <input type="hidden" name="id" id="categoryIdToDelete" />
+
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Hủy</button>
+                    <button type="submit" class="btn btn-danger">Xác nhận Xóa</button>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+<script>
+    document.addEventListener('DOMContentLoaded', function () {
+        var deleteModal = document.getElementById('deleteModal');
+
+        if (deleteModal) {
+            deleteModal.addEventListener('show.bs.modal', function (event) {
+                var button = event.relatedTarget;
+
+                // Lấy thông tin từ thuộc tính data-* của nút "Xóa"
+                var categoryId = button.getAttribute('data-category-id');
+                var categoryName = button.getAttribute('data-category-name');
+
+                // Cập nhật nội dung bên trong modal
+                var modalBodyStrong = deleteModal.querySelector('#categoryTitleToDelete');
+                var modalFormInput = deleteModal.querySelector('#categoryIdToDelete');
+
+                modalBodyStrong.textContent = categoryName;
+                modalFormInput.value = categoryId;
+            });
+        }
+    });
+</script>

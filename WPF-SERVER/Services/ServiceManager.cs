@@ -14,10 +14,13 @@ namespace WPF_SERVER.Services
         public BookService_HoangSon BookService { get; }
         public AuthService AuthService { get; }
 
+        public BookService_DuyTuan LibrarianService { get; }
+
         public ServiceManager(LibraryContext context)
         {
             BookService = new BookService_HoangSon(context);
             AuthService = new AuthService(context);
+            LibrarianService = new BookService_DuyTuan(context);
         }
 
         public string ProcessRequest(string request)
@@ -33,6 +36,7 @@ namespace WPF_SERVER.Services
             {
                 "BOOK" => BookService.ProcessRequest(body),
                 "AUTH" => AuthService.ProcessRequest(body),
+                "LIBRARIAN" => LibrarianService.ProcessRequest(body),
                 _ => JsonSerializer.Serialize(new { status = "error", message = "UNKNOWN_COMMAND" })
             };
         }

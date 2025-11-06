@@ -185,9 +185,12 @@
 
 				<div class="collapse navbar-collapse" id="navbarNav">
 					<ul class="navbar-nav ms-lg-auto">
-						<li class="nav-item">
-							<a class="nav-link active" href="/">Home</a>
-						</li>
+						@if (userId.HasValue && (roleId == 1 || roleId == 4 || roleId == 5))
+						{
+							<li class="nav-item">
+								<a class="nav-link active" href="/">Home</a>
+							</li>
+						}
 
 						@* Menu cho người dùng thông thường *@
 						<li class="nav-item dropdown">
@@ -209,7 +212,7 @@
 									<i class="bi bi-book"></i> Quản lý sách
 								</a>
 								<ul class="dropdown-menu dropdown-menu-light" aria-labelledby="bookManagementDropdown">
-									<li><a class="dropdown-item" href="/Book/Manage">Danh sách sách</a></li>
+									<li><a class="dropdown-item" asp-controller="Librarian" asp-action="Books">Danh sách sách</a></li>
 									<li><a class="dropdown-item" href="/Category/Manage">Quản lý thể loại</a></li>
 								</ul>
 							</li>

@@ -1,0 +1,111 @@
+﻿@model MVC_Client.Models.Book
+@{
+    Layout = "_headerandfooter";
+    var isNew = Model.BookID == 0;
+    ViewData["Title"] = isNew ? "Thêm Sách Mới" : "Chỉnh Sửa Sách";
+    // Lấy danh sách categories từ ViewBag, đảm bảo nó không bao giờ null
+    var categories = ViewBag.Categories as List<MVC_Client.Models.Category> ?? new List<MVC_Client.Models.Category>();
+}
+
+<section class="py-4" style="margin-top: 100px;">
+    <div class="container">
+        <div class="row justify-content-center">
+            <div class="col-lg-10 col-xl-8">
+
+                <div class="card shadow-sm">
+                    <div class="card-header">
+                        <h2 class="mb-0">@ViewData["Title"]</h2>
+                    </div>
+
+                    <form method="post" asp-action="@(isNew ? "CreateBook" : "EditBook")" role="form">
+                        <div class="card-body">
+
+                            @if (ViewBag.Error != null)
+                            {
+                                <div class="alert alert-danger">@ViewBag.Error</div>
+                            }
+                            <div asp-validation-summary="ModelOnly" class="alert alert-danger" role="alert"></div>
+
+                            <input type="hidden" asp-for="BookID" />
+
+                            <div class="row g-3">
+
+                                <div class="col-md-6">
+                                    <label asp-for="Title" class="form-label">Tiêu đề</label>
+                                    <input class="form-control" asp-for="Title" placeholder="Nhập tiêu đề sách..." />
+                                    <span asp-validation-for="Title" class="text-danger small"></span>
+                                </div>
+
+                                <div class="col-md-6">
+                                    <label asp-for="Author" class="form-label">Tác giả</label>
+                                    <input class="form-control" asp-for="Author" placeholder="Nhập tên tác giả..." />
+                                    <span asp-validation-for="Author" class="text-danger small"></span>
+                                </div>
+
+                                <div class="col-md-6">
+                                    <label asp-for="Publisher" class="form-label">Nhà xuất bản</label>
+                                    <input class="form-control" asp-for="Publisher" placeholder="Nhập tên NXB..." />
+                                    <span asp-validation-for="Publisher" class="text-danger small"></span>
+                                </div>
+
+                                <div class="col-md-6">
+                                    <label asp-for="CategoryID" class="form-label">Thể loại</label>
+                                    <select class="form-select" asp-for="CategoryID">
+                                        <option value="">-- Chọn thể loại --</option>
+                                        @foreach (var c in categories)
+                                        {
+                                            <option value="@c.CategoryID">@c.CategoryName</option>
+                                        }
+                                    </select>
+                                    <span asp-validation-for="CategoryID" class="text-danger small"></span>
+                                </div>
+
+                                <div class="col-md-6">
+                                    <label asp-for="Quantity" class="form-label">Số lượng</label>
+                                    <input class="form-control" asp-for="Quantity" type="number" min="0" />
+                                    <span asp-validation-for="Quantity" class="text-danger small"></span>
+                                </div>
+
+                                <div class="col-md-6">
+                                    <label asp-for="Status" class="form-label">Trạng thái</label>
+                                    <select class="form-select" asp-for="Status">
+                                        <option>Available</option>
+                                        <option>Borrowed</option>
+                                        <option>Damaged</option>
+                                        <option>Lost</option>
+                                        <option>Removed</option>
+                                    </select>
+                                    <span asp-validation-for="Status" class="text-danger small"></span>
+                                </div>
+
+                                <div class="col-12">
+                                    <label asp-for="ImagePath" class="form-label">Đường dẫn ảnh</label>
+                                    <input class="form-control" asp-for="ImagePath" placeholder="VD: Static/img/book/ten-sach.jpg" />
+                                    <span asp-validation-for="ImagePath" class="text-danger small"></span>
+                                </div>
+
+                                <div class="col-12">
+                                    <label asp-for="Description" class="form-label">Mô tả</label>
+                                    <textarea class="form-control" asp-for="Description" rows="4" placeholder="Nhập mô tả chi tiết..."></textarea>
+                                    <span asp-validation-for="Description" class="text-danger small"></span>
+                                </div>
+
+                            </div>
+                        </div> <div class="card-footer text-end">
+                            <a asp-action="Books" class="btn btn-secondary">
+                                <i class="bi bi-x-circle"></i> Hủy
+                            </a>
+                            <button type="submit" class="btn btn-success ms-2">
+                                <i class="bi bi-check-circle"></i> Lưu
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

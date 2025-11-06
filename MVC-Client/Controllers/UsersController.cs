@@ -59,6 +59,7 @@ namespace MVC_Client.Controllers
                         /// TEST demo to redirect to action
                         return roleId switch
                         {
+                            2 => RedirectToAction("Index", "Librarian"),  // Thủ thư
                             5 => RedirectToAction("Index", "Users"),      // Admin
                             _ => RedirectToAction("Index", "Home")        // Mặc định
                         };

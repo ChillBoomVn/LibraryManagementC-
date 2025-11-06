@@ -1,0 +1,59 @@
+﻿@model MVC_Client.Models.Librarian.StatsViewModel
+@{
+    Layout = "_headerandfooter";
+    ViewData["Title"] = "Librarian Dashboard";
+}
+
+<section class="py-4" style="margin-top: 100px;">
+    <div class="container">
+        <h2>Librarian Dashboard</h2>
+
+        @if (!string.IsNullOrEmpty(ViewBag.Error))
+        {
+            <div class="alert alert-danger">@ViewBag.Error</div>
+        }
+
+        <h4 class="mt-4">Thống kê</h4>
+        <div class="row g-3">
+            <div class="col-md-4">
+                <div class="card p-3">
+                    <h5>Tổng sách</h5>
+                    <h3>@Model.TotalBooks</h3>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card p-3">
+                    <h5>Đang mượn</h5>
+                    <h3>@Model.CurrentlyBorrowed</h3>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card p-3">
+                    <h5>Quá hạn</h5>
+                    <h3>@Model.Overdue</h3>
+                </div>
+            </div>
+        </div>
+
+        <h4 class="mt-4 pt-2">Chức năng</h4>
+        <div class="row g-3">
+
+            <div class="col-12 col-md-6 col-lg-3">
+                <a class="btn btn-primary w-100" asp-action="Books">Quản lý sách</a>
+            </div>
+            <div class="col-12 col-md-6 col-lg-3">
+                <a class="btn btn-secondary w-100" asp-action="Categories">Quản lý thể loại</a>
+            </div>
+            <div class="col-12 col-md-6 col-lg-3">
+                <a class="btn btn-warning w-100" asp-action="BorrowRequests">Duyệt yêu cầu mượn</a>
+            </div>
+            <div class="col-12 col-md-6 col-lg-3">
+                <a class="btn btn-info w-100" asp-action="BorrowHistory">Lịch sử mượn-trả</a>
+            </div>
+            <div class="col-12 col-md-6 col-lg-3">
+                <a class="btn btn-info w-100" asp-action="Cards">Duyệt yêu cầu tạo thẻ</a>
+            </div>
+        </div>
+
+    </div>
+</section>
