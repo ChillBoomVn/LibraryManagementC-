@@ -1,10 +1,12 @@
 ﻿@*
-  đây là file _header.cshtml and _footer.cshtml
+  Header và Footer với Profile Dropdown
 *@
 @{
 	var userId = Context.Session.GetInt32("UserId");
 	var email = Context.Session.GetString("Email");
 	var roleId = Context.Session.GetInt32("RoleId");
+	var userName = Context.Session.GetString("UserName") ?? "User";
+	var userAvatar = Context.Session.GetString("UserAvatar") ?? "~/Static/img/default-avatar.png";
 }
 
 <!doctype html>
@@ -21,6 +23,139 @@
 	<link rel="stylesheet" href="~/css/bootstrap-icons.css" asp-append-version="true" />
 	<link rel="stylesheet" href="~/css/owl.carousel.min.css" asp-append-version="true" />
 	<link rel="stylesheet" href="~/css/templatemo-pod-talk.css" asp-append-version="true" />
+
+	<style>
+		.user-profile-dropdown {
+			position: relative;
+		}
+
+		.user-avatar {
+			width: 40px;
+			height: 40px;
+			border-radius: 50%;
+			object-fit: cover;
+			cursor: pointer;
+			border: 2px solid #dee2e6;
+			transition: all 0.3s ease;
+		}
+
+			.user-avatar:hover {
+				border-color: #0d6efd;
+				transform: scale(1.05);
+			}
+
+		.profile-dropdown-menu {
+			min-width: 280px;
+			padding: 0;
+			border: none;
+			box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+			margin-top: 8px;
+		}
+
+		.profile-dropdown-header {
+			padding: 15px 20px;
+			background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+			color: white;
+			border-radius: 0.375rem 0.375rem 0 0;
+		}
+
+			.profile-dropdown-header .user-avatar-large {
+				width: 50px;
+				height: 50px;
+				border-radius: 50%;
+				object-fit: cover;
+				border: 3px solid white;
+			}
+
+			.profile-dropdown-header .user-info {
+				margin-left: 12px;
+			}
+
+			.profile-dropdown-header .user-name {
+				font-weight: 600;
+				font-size: 16px;
+				margin: 0;
+			}
+
+			.profile-dropdown-header .user-email {
+				font-size: 13px;
+				opacity: 0.9;
+				margin: 0;
+			}
+
+		.profile-dropdown-body {
+			padding: 8px 0;
+		}
+
+		.profile-dropdown-item {
+			padding: 10px 20px;
+			display: flex;
+			align-items: center;
+			color: #333;
+			text-decoration: none;
+			transition: background-color 0.2s;
+		}
+
+			.profile-dropdown-item:hover {
+				background-color: #f8f9fa;
+				color: #0d6efd;
+			}
+
+			.profile-dropdown-item i {
+				width: 20px;
+				margin-right: 12px;
+				font-size: 18px;
+			}
+
+		.profile-dropdown-divider {
+			margin: 8px 0;
+			border-top: 1px solid #e9ecef;
+		}
+
+		.role-badge {
+			display: inline-block;
+			padding: 4px 10px;
+			border-radius: 12px;
+			font-size: 11px;
+			font-weight: 600;
+			margin-top: 4px;
+		}
+
+			.role-badge.admin {
+				background-color: #dc3545;
+				color: white;
+			}
+
+			.role-badge.manager {
+				background-color: #28a745;
+				color: white;
+			}
+
+			.role-badge.accountant {
+				background-color: #17a2b8;
+				color: white;
+			}
+
+			.role-badge.librarian {
+				background-color: #ffc107;
+				color: #333;
+			}
+
+			.role-badge.user {
+				background-color: #6c757d;
+				color: white;
+			}
+
+		.logout-btn {
+			color: #dc3545;
+			font-weight: 500;
+		}
+
+			.logout-btn:hover {
+				background-color: #fff5f5;
+				color: #dc3545;
+			}
+	</style>
 
 	@RenderSection("Styles", required: false)
 </head>
@@ -54,20 +189,16 @@
 							<a class="nav-link active" href="/">Home</a>
 						</li>
 
-						@* <li class="nav-item">
-							<a class="nav-link" href="/Home/About">About</a>
-						</li> *@
-
 						@* Menu cho người dùng thông thường *@
-							<li class="nav-item dropdown">
-								<a class="nav-link dropdown-toggle" href="#" id="navbarLightDropdownMenuLink" role="button"
-								data-bs-toggle="dropdown" aria-expanded="false">Pages</a>
+						<li class="nav-item dropdown">
+							<a class="nav-link dropdown-toggle" href="#" id="navbarLightDropdownMenuLink" role="button"
+							   data-bs-toggle="dropdown" aria-expanded="false">Pages</a>
 
-								<ul class="dropdown-menu dropdown-menu-light" aria-labelledby="navbarLightDropdownMenuLink">
-									<li><a class="dropdown-item" href="/Book/Listing">Listing Page</a></li>
-									<li><a class="dropdown-item" href="/Book/Detail">Detail Page</a></li>
-								</ul>
-							</li>
+							<ul class="dropdown-menu dropdown-menu-light" aria-labelledby="navbarLightDropdownMenuLink">
+								<li><a class="dropdown-item" href="/Book/Listing">Listing Page</a></li>
+								<li><a class="dropdown-item" href="/Book/Detail">Detail Page</a></li>
+							</ul>
+						</li>
 
 						@* Menu Quản lý sách - Cho Thủ thư (2), Quản lý (4) *@
 						@if (userId.HasValue && (roleId == 2 || roleId == 4))
@@ -156,6 +287,8 @@
 							</li>
 						}
 					</ul>
+
+					@* User Profile Dropdown hoặc Login Button *@
 					@if (!userId.HasValue)
 					{
 						<div class="ms-4">
@@ -164,47 +297,88 @@
 					}
 					else
 					{
-						<span class="navbar-text me-3">
-							@if (roleId == 5)
-							{
-								<span class="badge bg-danger">Admin</span>
-							}
-							else if (roleId == 4)
-							{
-								<span class="badge bg-success">Quản lý</span>
-							}
-							else if (roleId == 3)
-							{
-								<span class="badge bg-info">Kế toán</span>
-							}
-							else if (roleId == 2)
-							{
-								<span class="badge bg-info">Thủ thư</span>
-							}
-							else if (roleId == 1)
-							{
-								<span class="badge bg-info">Người dùng</span>
-							}
-						</span>
-						<form asp-action="Logout" asp-controller="Users" method="post" class="d-inline">
-							<button type="submit" class="btn btn-outline-danger btn-sm">Đăng xuất</button>
-						</form>
+						<div class="ms-4 user-profile-dropdown dropdown">
+							<a href="#" class="d-flex align-items-center" id="userProfileDropdown" data-bs-toggle="dropdown" aria-expanded="false">
+								<img src="@userAvatar" alt="User Avatar" class="user-avatar" />
+							</a>
+
+							<ul class="dropdown-menu dropdown-menu-end profile-dropdown-menu" aria-labelledby="userProfileDropdown">
+								<li class="profile-dropdown-header">
+									<div class="d-flex align-items-center">
+										<img src="@userAvatar" alt="User Avatar" class="user-avatar-large" />
+										<div class="user-info">
+											<p class="user-name">@userName</p>
+											<p class="user-email">@email</p>
+											@if (roleId == 5)
+											{
+												<span class="role-badge admin">Admin</span>
+											}
+											else if (roleId == 4)
+											{
+												<span class="role-badge manager">Quản lý</span>
+											}
+											else if (roleId == 3)
+											{
+												<span class="role-badge accountant">Kế toán</span>
+											}
+											else if (roleId == 2)
+											{
+												<span class="role-badge librarian">Thủ thư</span>
+											}
+											else if (roleId == 1)
+											{
+												<span class="role-badge user">Người dùng</span>
+											}
+										</div>
+									</div>
+								</li>
+
+								<li class="profile-dropdown-body">
+									<a href="/Users/Profile" class="profile-dropdown-item">
+										<i class="bi bi-person"></i>
+										<span>Hồ sơ của tôi</span>
+									</a>
+									<a href="/Users/Settings" class="profile-dropdown-item">
+										<i class="bi bi-gear"></i>
+										<span>Cài đặt</span>
+									</a>
+									@if (roleId == 1)
+									{
+										<a href="/Borrow/MyBooks" class="profile-dropdown-item">
+											<i class="bi bi-book"></i>
+											<span>Sách đã mượn</span>
+										</a>
+										<a href="/Card/MyCard" class="profile-dropdown-item">
+											<i class="bi bi-credit-card"></i>
+											<span>Thẻ thư viện</span>
+										</a>
+									}
+									<div class="profile-dropdown-divider"></div>
+								<li>
+									<form asp-action="Logout" asp-controller="Users" method="post" class="m-0">
+										<button type="submit" class="profile-dropdown-item logout-btn w-100 border-0 bg-transparent text-start">
+											<i class="bi bi-box-arrow-right"></i>
+											<span>Đăng xuất</span>
+										</button>
+									</form>
+								</li>
+								</li>
+							</ul>
+						</div>
 					}
 				</div>
 			</div>
 		</nav>
 	</header>
+
 	<footer class="site-footer">
 		<div class="container">
 			<div class="row">
-
 				<div class="col-lg-6 col-12 mb-5 mb-lg-0">
 					<div class="subscribe-form-wrap">
 						<h6>Subscribe. Every weekly.</h6>
-
 						<form class="custom-form subscribe-form" action="#" method="get" role="form">
 							<input type="email" name="subscribe-email" id="subscribe-email" class="form-control" placeholder="Email Address" required="">
-
 							<div class="col-lg-12 col-12">
 								<button type="submit" class="form-control" id="submit">Subscribe</button>
 							</div>
@@ -214,9 +388,7 @@
 
 				<div class="col-lg-3 col-md-6 col-12 mb-4 mb-md-0 mb-lg-0">
 					<h6 class="site-footer-title mb-3">Contact</h6>
-
 					<p class="mb-2"><strong class="d-inline me-2">Phone:</strong> 010-020-0340</p>
-
 					<p>
 						<strong class="d-inline me-2">Email:</strong>
 						<a href="#">inquiry@pod.co</a>
@@ -225,13 +397,11 @@
 
 				<div class="col-lg-3 col-md-6 col-12">
 					<h6 class="site-footer-title mb-3">Download Mobile</h6>
-
 					<div class="site-footer-thumb mb-4 pb-2">
 						<div class="d-flex flex-wrap">
 							<a href="#">
 								<img src="~/Static/img/app-store.png" class="me-3 mb-2 mb-lg-0 img-fluid" alt="">
 							</a>
-
 							<a href="#">
 								<img src="~/Static/img/play-store.png" class="img-fluid" alt="">
 							</a>
@@ -239,28 +409,23 @@
 					</div>
 
 					<h6 class="site-footer-title mb-3">Social</h6>
-
 					<ul class="social-icon">
 						<li class="social-icon-item">
 							<a href="#" class="social-icon-link bi-instagram"></a>
 						</li>
-
 						<li class="social-icon-item">
 							<a href="#" class="social-icon-link bi-twitter"></a>
 						</li>
-
 						<li class="social-icon-item">
 							<a href="#" class="social-icon-link bi-whatsapp"></a>
 						</li>
 					</ul>
 				</div>
-
 			</div>
 		</div>
 
 		<div class="container pt-5">
 			<div class="row align-items-center">
-
 				<div class="col-lg-2 col-md-3 col-12">
 					<a class="navbar-brand" href="index.html">
 						<img src="~/Static/img/logo.png" class="logo-image img-fluid" alt="Footer">
@@ -272,15 +437,12 @@
 						<li class="site-footer-link-item">
 							<a href="#" class="site-footer-link">Homepage</a>
 						</li>
-
 						<li class="site-footer-link-item">
 							<a href="#" class="site-footer-link">Browse episodes</a>
 						</li>
-
 						<li class="site-footer-link-item">
 							<a href="#" class="site-footer-link">Help Center</a>
 						</li>
-
 						<li class="site-footer-link-item">
 							<a href="#" class="site-footer-link">Contact Us</a>
 						</li>
@@ -296,13 +458,7 @@
 				</div>
 			</div>
 		</div>
-
 	</footer>
-	<!-- 👇 DÒNG QUAN TRỌNG NHẤT -->
-
-
-
-
 
 	<script src="~/js/bootstrap.bundle.min.js"></script>
 </body>

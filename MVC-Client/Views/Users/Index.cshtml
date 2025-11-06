@@ -7,8 +7,16 @@
 
 <div class="management-container">
 	<div class="header">
-		<h1><i class="fas fa-users"></i> Quản Lý Người Dùng</h1>
-		<p>Quản lý thông tin người dùng trong hệ thống thư viện</p>
+		<div class="header-content">
+			<h1><i class="fas fa-users"></i> Quản Lý Người Dùng</h1>
+			<p>Quản lý thông tin người dùng trong hệ thống thư viện</p>
+		</div>
+		<form asp-action="Logout" asp-controller="Users" method="post">
+			<button type="submit" class="logout-btn">
+				<i class="fas fa-sign-out-alt"></i>
+				Đăng xuất
+			</button>
+		</form>
 	</div>
 
 	<div class="toolbar">
