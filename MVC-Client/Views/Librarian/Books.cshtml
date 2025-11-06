@@ -1,0 +1,327 @@
+﻿@model List<MVC_Client.Models.Book>
+@{
+    Layout = "_headerandfooter";
+    ViewData["Title"] = "Quản lý Sách";
+}
+
+<section class="py-4" style="margin-top: 100px;">
+    <div class="container">
+
+        <div class="d-flex justify-content-between align-items-center mb-3">
+            <h2 class="mb-0">Quản lý sách</h2>
+            <a asp-action="CreateBook" class="btn btn-primary">
+                <i class="bi bi-plus-circle"></i> Thêm sách
+            </a>
+        </div>
+
+        @if (TempData["Message"] != null)
+        {
+            <div class="alert alert-success">@TempData["Message"]</div>
+        }
+        @if (TempData["Error"] != null)
+        {
+            <div class="alert alert-danger">@TempData["Error"]</div>
+        }
+
+        <form class="mb-3" method="get" asp-action="Books">
+            <div class="input-group">
+                <input name="q" value="@ViewBag.Query" class="form-control" placeholder="Tìm theo tiêu đề, tác giả, nhà xuất bản..." />
+                <button class="btn btn-outline-primary" type="submit">
+                    <i class="bi bi-search"></i> Tìm
+                </button>
+            </div>
+        </form>
+
+        <div class="card shadow-sm">
+            <div class="card-body">
+                <div class="table-responsive">
+                    <table class="table table-hover align-middle">
+                        <thead class="table-light">
+                            <tr>
+                                <th>Ảnh</th>
+                                <th>Tiêu đề / Tác giả</th>
+                                <th>Thể loại</th>
+                                <th>Trạng thái</th>
+                                <th class="text-end">Hành động</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            @if (Model == null || !Model.Any())
+                            {
+                                <tr>
+                                    <td colspan="5" class="text-center text-muted p-4">
+                                        Không tìm thấy sách nào.
+                                    </td>
+                                </tr>
+                            }
+                            else
+                            {
+                                @foreach (var b in Model)
+                                {
+                                    <tr>
+                                        <td style="width: 80px;">
+
+                                            @{
+                                                var imagePath = b.ImagePath;
+                                                 
+                                                // 1. Nếu ImagePath rỗng, dùng ảnh default
+                                                if (string.IsNullOrEmpty(imagePath))
+                                                {
+                                                    imagePath = "~/Static/img/book/default.jpg";
+                                                }
+                                                // 2. Nếu không rỗng, tiến hành chuẩn hóa
+                                                else
+                                                {
+                                                    // Xóa mọi ký tự '/' hoặc '~' có thể có ở đầu chuỗi
+                                                    imagePath = imagePath.TrimStart('~', '/');
+
+                                                    // Thêm lại "~/_ duy nhat_ vao_ dau
+                                                    imagePath = "~/" + imagePath;
+                                                }
+
+                                                // Giờ đây, imagePath BẮT BUỘC phải có dạng:
+                                                // "~/Static/img/book/ten_anh.jpg"
+                                            }
+
+                                            <img src="@Url.Content(imagePath)"
+                                                 class="img-fluid rounded"
+                                                 style="max-height: 70px; width: 60px; object-fit: cover;"
+                                                 alt="@b.Title"
+                                                 onerror="this.src='@Url.Content("~/Static/img/book/default.jpg")'" />
+                                        </td>
+
+                                        <td style="min-width: 200px;">
+                                            <strong class="d-block">@b.Title</strong>
+                                            <small class="text-muted">@b.Author</small>
+                                        </td>
+
+                                        <td>@(b.Category?.CategoryName ?? "-")</td>
+
+                                        <td>
+                                            @if (b.Status == "Available")
+                                            {
+                                                <span class="badge bg-success">@b.Status</span>
+                                            }
+                                            else
+                                            {
+                                                <span class="badge bg-secondary">@b.Status</span>
+                                            }
+                                        </td>
+
+                                        <td class="text-end" style="min-width: 220px;">
+
+                                            <button type="button" class="btn btn-sm btn-outline-info"
+                                                    data-bs-toggle="modal"
+                                                    data-bs-target="#copiesModal"
+                                                    data-book-id="@b.BookID"
+                                                    data-book-title="@b.Title">
+                                                Bản sao
+                                            </button>
+
+                                            <a class="btn btn-sm btn-outline-secondary ms-1" asp-action="EditBook" asp-route-id="@b.BookID">Sửa</a>
+
+                                            <button type="button" class="btn btn-sm btn-outline-danger ms-1"
+                                                    data-bs-toggle="modal"
+                                                    data-bs-target="#deleteModal"
+                                                    data-book-id="@b.BookID"
+                                                    data-book-title="@b.Title">
+                                                Xóa
+                                            </button>
+                                        </td>
+                                    </tr>
+                                }
+                            }
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<div class="modal fade" id="deleteModal" tabindex="-1" aria-labelledby="deleteModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" id="deleteModalLabel">Xác nhận xóa</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                Bạn có chắc chắn muốn xóa cuốn sách này không?
+                <br />
+                <strong id="bookTitleToDelete" class="text-danger"></strong>
+                <p class="text-muted mt-2">Hành động này không thể hoàn tác.</p>
+            </div>
+            <div class="modal-footer">
+                <form asp-action="DeleteBook" method="post" id="deleteForm">
+                    <input type="hidden" name="id" id="bookIdToDelete" />
+
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Hủy</button>
+                    <button type="submit" class="btn btn-danger">Xác nhận Xóa</button>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="modal fade" id="copiesModal" tabindex="-1" aria-labelledby="copiesModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" id="copiesModalLabel">Các bản sao của sách</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <div id="copiesSpinner" class="text-center">
+                    <div class="spinner-border" role="status">
+                        <span class="visually-hidden">Loading...</span>
+                    </div>
+                </div>
+
+                <div id="copiesError" class="alert alert-danger d-none"></div>
+
+                <div id="copiesContent" class="table-responsive d-none">
+                    <table class="table table-sm table-striped">
+                        <thead class="table-light">
+                            <tr>
+                                <th>Copy ID</th>
+                                <th>Barcode</th>
+                                <th>Vị trí</th>
+                                <th>Trạng thái</th>
+                                <th>Ngày tạo</th>
+                            </tr>
+                        </thead>
+                        <tbody id="copiesTableBody"></tbody>
+                    </table>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Đóng</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+<script>
+    document.addEventListener('DOMContentLoaded', function () {
+
+        // 1. Xử lý cho Modal Xóa (Giữ nguyên)
+        var deleteModal = document.getElementById('deleteModal');
+        if (deleteModal) {
+            deleteModal.addEventListener('show.bs.modal', function (event) {
+                var button = event.relatedTarget;
+                var bookId = button.getAttribute('data-book-id');
+                var bookTitle = button.getAttribute('data-book-title');
+
+                var modalBodyStrong = deleteModal.querySelector('#bookTitleToDelete');
+                var modalFormInput = deleteModal.querySelector('#bookIdToDelete');
+
+                modalBodyStrong.textContent = bookTitle;
+                modalFormInput.value = bookId;
+            });
+        }
+
+        // 2. Xử lý cho Modal "Xem Bản sao" (MỚI)
+        var copiesModal = document.getElementById('copiesModal');
+        if (copiesModal) {
+            copiesModal.addEventListener('show.bs.modal', function (event) {
+                var button = event.relatedTarget;
+                var bookId = button.getAttribute('data-book-id');
+                var bookTitle = button.getAttribute('data-book-title');
+
+                // Lấy các element trong modal
+                var modalTitle = copiesModal.querySelector('#copiesModalLabel');
+                var spinner = copiesModal.querySelector('#copiesSpinner');
+                var errorDiv = copiesModal.querySelector('#copiesError');
+                var contentDiv = copiesModal.querySelector('#copiesContent');
+                var tableBody = copiesModal.querySelector('#copiesTableBody');
+
+                // Reset trạng thái modal
+                modalTitle.textContent = 'Các bản sao của: ' + bookTitle;
+                spinner.classList.remove('d-none');
+                errorDiv.classList.add('d-none');
+                contentDiv.classList.add('d-none');
+                tableBody.innerHTML = ''; // Xóa nội dung bảng cũ
+
+                // Gọi AJAX (fetch) đến Controller
+                fetch(`/Librarian/GetBookCopiesAsJson?id=${bookId}`)
+                    .then(response => {
+                        if (!response.ok) {
+                            throw new Error('Network response error');
+                        }
+                        return response.json();
+                    })
+                    .then(data => {
+                        spinner.classList.add('d-none'); // Tắt spinner
+
+                        if (data.success && data.copies) {
+                            var copies = data.copies;
+
+                            // Nếu không có bản sao nào
+                                // ...
+                                // Nếu không có bản sao nào
+                                // Sửa colspan="5"
+                                if (copies.length === 0) {
+                                    tableBody.innerHTML = '<tr><td colspan="5" class="text-center text-muted">Cuốn sách này chưa có bản sao nào.</td></tr>';
+                                } else {
+                                    // Tạo các hàng (rows) cho bảng
+                                    var rowsHtml = copies.map(function(copy) {
+
+                                        // Xử lý status badge
+                                        var statusBadge = '';
+                                        var copyStatus = copy.status || copy.Status; // Kiểm tra 2 kiểu chữ
+                                        if (copyStatus === 'Available') {
+                                            statusBadge = '<span class="badge bg-success">Available</span>';
+                                        } else if (copyStatus === 'Borrowed') {
+                                            statusBadge = '<span class="badge bg-warning text-dark">Borrowed</span>';
+                                        } else {
+                                            statusBadge = `<span class="badge bg-secondary">${copyStatus}</span>`;
+                                        }
+
+                                        // Xử lý ngày tạo
+                                        var createdDate = 'N/A';
+                                        var createdAtStr = copy.createdAt || copy.CreatedAt; // Kiểm tra 2 kiểu chữ
+                                        if (createdAtStr) {
+                                            createdDate = new Date(createdAtStr).toLocaleDateString('vi-VN');
+                                        }
+
+                                        // (MỚI) Xử lý Vị trí
+                                        var locationStr = copy.location || copy.Location; // Kiểm tra 2 kiểu chữ
+                                        var locationDisplay = locationStr ? locationStr : 'N/A';
+
+                                        var copyIdVal = copy.copyID || copy.CopyID;
+                                        var barcodeVal = copy.barcode || copy.Barcode;
+
+                                        return `
+                                            <tr>
+                                                <td>${copyIdVal}</td>
+                                                <td class="font-monospace">${barcodeVal}</td>
+                                                <td>${locationDisplay}</td> <td>${statusBadge}</td>
+                                                <td>${createdDate}</td>
+                                            </tr>
+                                        `;
+    // ...
+                                }).join('');
+
+                                tableBody.innerHTML = rowsHtml;
+                            }
+
+                            contentDiv.classList.remove('d-none'); // Hiển thị bảng
+                        } else {
+                            // Hiển thị lỗi từ server
+                            errorDiv.textContent = data.message || 'Không thể tải dữ liệu.';
+                            errorDiv.classList.remove('d-none');
+                        }
+                    })
+                    .catch(error => {
+                        // Lỗi mạng hoặc lỗi JSON
+                        spinner.classList.add('d-none');
+                        errorDiv.textContent = 'Lỗi kết nối máy chủ: ' + error.message;
+                        errorDiv.classList.remove('d-none');
+                    });
+            });
+        }
+
+    });
+</script>
