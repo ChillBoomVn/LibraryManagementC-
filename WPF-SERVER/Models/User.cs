@@ -1,6 +1,4 @@
-﻿using WPF_SERVER.Models;
-
-namespace MVC_Client.Models
+﻿namespace WPF_SERVER.Models
 {
     public class User
     {
@@ -19,11 +17,4 @@ namespace MVC_Client.Models
         public ICollection<Card> Cards { get; set; } = new List<Card>();
         public ICollection<Cart> Carts { get; set; } = new List<Cart>();
     }
-}
-
-public class UserStats
-{
-    public int TotalUsers { get; set; }
-    public int TotalManagers { get; set; }
-    public int TotalMembers { get; set; }
 }

@@ -1,10 +1,8 @@
-﻿// WPF_SERVER/Services/Implementations/ManagerService.cs
+﻿
+
 using Microsoft.EntityFrameworkCore;
-using Microsoft.Extensions.Logging;
 using System.Text.Json;
-using System.Text.Json.Serialization;
 using WPF_SERVER.Data;
-using WPF_SERVER.Models;
 using WPF_SERVER.Services.Interfaces;
 
 namespace WPF_SERVER.Services.Implementations
@@ -14,16 +12,11 @@ namespace WPF_SERVER.Services.Implementations
         private readonly LibraryContext _context;
         private readonly JsonSerializerOptions _options;
 
-        // 👇 Thêm logger để ghi log ra ListBox GUI
-        private readonly Action<string>? _logger;
-
-        public ManagerService(LibraryContext context, Action<string>? logger = null)
+        public ManagerService(LibraryContext context)
         {
             _context = context;
-            _logger = logger;
             _options = new JsonSerializerOptions
             {
-                ReferenceHandler = ReferenceHandler.IgnoreCycles,
                 PropertyNameCaseInsensitive = true
             };
         }
@@ -31,128 +24,124 @@ namespace WPF_SERVER.Services.Implementations
         public string ProcessRequest(string body)
         {
             if (string.IsNullOrWhiteSpace(body))
-                return JsonSerializer.Serialize(new { status = "error", message = "Empty request" });
+                return Error("Empty request");
 
             var parts = body.Split('|');
             var action = parts[0].ToUpper();
 
             return action switch
             {
-                "GET_BORROW_REPORT" => GetBorrowReport(parts),
-                "GET_BOOK_STATS" => GetBookStats(),
                 "GET_ACTIVE_USERS" => GetActiveUsers(parts),
-                "GET_STAFF_PERFORMANCE" => GetStaffPerformance(parts),
-                "GET_PURCHASE_SUGGESTIONS" => GetPurchaseSuggestions(),
-                _ => JsonSerializer.Serialize(new { status = "error", message = "UNKNOWN_ACTION" })
+                "GET_BOOK_STATS" => GetBookStats(parts),
+                _ => Error("UNKNOWN_ACTION")
             };
         }
 
-        private string GetBorrowReport(string[] parts)
-        {
-            var start = DateTime.Parse(parts[1]);
-            var end = DateTime.Parse(parts[2]);
-            var groupBy = parts.Length > 3 ? parts[3].ToLower() : "day";
 
-            var query = _context.BorrowCards
-                .Where(b => b.BorrowDate >= start && b.BorrowDate <= end);
-
-            var grouped = groupBy switch
-            {
-                "month" => query.GroupBy(b => new { b.BorrowDate.Year, b.BorrowDate.Month, Day = 0 }),
-                "year" => query.GroupBy(b => new { b.BorrowDate.Year, Month = 0, Day = 0 }),
-                _ => query.GroupBy(b => new { b.BorrowDate.Year, b.BorrowDate.Month, b.BorrowDate.Day })
-            };
-
-            var result = grouped.Select(g => new
-            {
-                Period = groupBy == "year" ? g.Key.Year.ToString() :
-                         groupBy == "month" ? $"{g.Key.Year}-{g.Key.Month:D2}" :
-                         $"{g.Key.Year}-{g.Key.Month:D2}-{g.Key.Day:D2}",
-                Borrowed = g.Count(),
-                Returned = g.Count(b => b.ReturnDate != null),
-                Overdue = g.Count(b => b.DueDate < DateTime.Today && b.ReturnDate == null)
-            })
-            .OrderBy(x => x.Period)
-            .ToList();
-
-            return JsonSerializer.Serialize(new { status = "success", data = result });
-        }
-
-        private string GetBookStats()
-        {
-            var totalCopies = _context.BookCopies.Count();
-            var borrowed = _context.BorrowCards.Count(b => b.ReturnDate == null);
-            var available = _context.BookCopies.Count(c => c.Status == "Available");
-            var unavailable = totalCopies - available;
-
-            return JsonSerializer.Serialize(new
-            {
-                status = "success",
-                data = new { totalCopies, borrowed, available, unavailable }
-            });
-        }
 
         private string GetActiveUsers(string[] parts)
         {
-            int top = parts.Length > 1 ? int.Parse(parts[1]) : 10;
+            int top = parts.Length > 1 && int.TryParse(parts[1], out var t) ? t : 10;
+            string searchName = null;
+            DateTime? start = null, end = null;
+            int page = 1, pageSize = 10;
 
-            var users = _context.BorrowCards
-                .Include(b => b.Card.User)
-                .GroupBy(b => b.Card.User.FullName)
+            for (int i = 2; i < parts.Length; i++)
+            {
+                var kv = parts[i].Split('=');
+                if (kv.Length == 2)
+                {
+                    if (kv[0] == "searchName") searchName = kv[1];
+                    if (kv[0] == "startDate" && DateTime.TryParse(kv[1], out var s)) start = s;
+                    if (kv[0] == "endDate" && DateTime.TryParse(kv[1], out var e)) end = e;
+                    if (kv[0] == "page" && int.TryParse(kv[1], out var p)) page = p;
+                }
+            }
+
+            var query = _context.BorrowCards
+                .Include(b => b.Card)
+                .ThenInclude(c => c.User)
+                .AsQueryable();
+
+            query = query.Where(b => b.ReturnDate.HasValue && b.ReturnDate.Value <= b.DueDate);
+
+            if (!string.IsNullOrEmpty(searchName))
+                query = query.Where(b => b.Card.User.FullName.Contains(searchName));
+
+            if (start.HasValue)
+                query = query.Where(b => b.BorrowDate >= start.Value);
+            if (end.HasValue)
+                query = query.Where(b => b.BorrowDate <= end.Value);
+
+            var users = query
+                .GroupBy(b => new { b.Card.User.UserID, b.Card.User.FullName })
                 .Select(g => new
                 {
-                    FullName = g.Key,
+                    UserID = g.Key.UserID,
+                    FullName = g.Key.FullName,
                     BorrowCount = g.Count(),
-                    LastBorrow = g.Max(b => b.BorrowDate)
+                    LastBorrowDate = g.Max(b => (DateTime?)b.BorrowDate)
                 })
                 .OrderByDescending(x => x.BorrowCount)
                 .Take(top)
                 .ToList();
 
-            return JsonSerializer.Serialize(new { status = "success", data = users });
-        }
+            int totalCount = users.Count;
+            int totalPages = totalCount > 0 ? (int)Math.Ceiling(totalCount / (double)pageSize) : 1;
+            var paged = users.Skip((page - 1) * pageSize).Take(pageSize).ToList();
 
-        private string GetStaffPerformance(string[] parts)
+            return Success(paged, totalPages);
+        }
+        private string GetBookStats(string[] parts)
         {
-            var start = DateTime.Parse(parts[1]);
-            var end = DateTime.Parse(parts[2]);
+            int page = 1, pageSize = 10;
+            string searchTitle = null;
 
-            var staff = _context.Users
-                .Include(u => u.Role)
-                .Where(u => u.Role.RoleName == "Librarian" || u.Role.RoleName == "Accountant")
-                .Select(u => new
+            for (int i = 1; i < parts.Length; i++)
+            {
+                var kv = parts[i].Split('=');
+                if (kv.Length == 2)
                 {
-                    FullName = u.FullName,
-                    Role = u.Role.RoleName,
-                    BorrowProcessed = _context.BorrowCards.Count(b => b.BorrowDate >= start && b.BorrowDate <= end),
-                    ReturnProcessed = _context.BorrowCards.Count(b => b.ReturnDate >= start && b.ReturnDate <= end && b.ReturnDate != null)
-                })
-                .ToList();
+                    if (kv[0] == "page" && int.TryParse(kv[1], out var p)) page = p;
+                    if (kv[0] == "pageSize" && int.TryParse(kv[1], out var ps)) pageSize = ps;
+                    if (kv[0] == "searchTitle") searchTitle = kv[1];
+                }
+            }
 
-            return JsonSerializer.Serialize(new { status = "success", data = staff });
+            var query = from bc in _context.BookCopies
+                        join b in _context.Books on bc.BookID equals b.BookID
+                        group bc by new { b.BookID, b.Title } into g
+                        select new
+                        {
+                            BookID = g.Key.BookID,
+                            Title = g.Key.Title,
+                            Total = g.Count(),
+                            Available = g.Count(c => c.Status == "Available"),
+                            Borrowed = g.Count(c => c.Status == "Borrowed")
+                        };
+
+            if (!string.IsNullOrEmpty(searchTitle))
+                query = query.Where(x => x.Title.Contains(searchTitle));
+
+            var result = query.OrderBy(x => x.BookID).ToList();
+
+            int totalCount = result.Count;
+            int totalPages = totalCount > 0 ? (int)Math.Ceiling(totalCount / (double)pageSize) : 1;
+            var paged = result.Skip((page - 1) * pageSize).Take(pageSize).ToList();
+
+            return Success(paged, totalPages);
         }
 
-        private string GetPurchaseSuggestions()
+        private string Success(object data, int? totalPages = null)
         {
-            var suggestions = _context.Books
-                .Include(b => b.BorrowCards)
-                .Select(b => new
-                {
-                    b.BookID,
-                    b.Title,
-                    b.Author,
-                    CurrentQuantity = b.Quantity,
-                    BorrowedTimes = b.BorrowCards.Count,
-                    AvailableCopies = _context.BookCopies.Count(c => c.BookID == b.BookID && c.Status == "Available"),
-                    SuggestedBuy = b.Quantity < 3 ? 5 - b.Quantity : (b.Quantity < 5 && b.BorrowCards.Count > 10) ? 3 : 0
-                })
-                .Where(b => b.SuggestedBuy > 0)
-                .OrderBy(b => b.CurrentQuantity)
-                .ThenByDescending(b => b.BorrowedTimes)
-                .Take(10)
-                .ToList();
+            object payload = totalPages.HasValue
+                ? new { status = "success", data, totalPages }
+                : new { status = "success", data };
 
-            return JsonSerializer.Serialize(new { status = "success", data = suggestions });
+            return JsonSerializer.Serialize(payload, _options);
         }
+
+        private string Error(string msg) =>
+            JsonSerializer.Serialize(new { status = "error", message = msg }, _options);
     }
 }

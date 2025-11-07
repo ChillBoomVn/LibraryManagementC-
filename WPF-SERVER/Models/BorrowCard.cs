@@ -1,14 +1,13 @@
-﻿using System;
+﻿﻿using System;
 using System.ComponentModel.DataAnnotations;
 using System.ComponentModel.DataAnnotations.Schema;
-using WPF_SERVER.Models;
 
-namespace MVC_Client.Models
+namespace WPF_SERVER.Models
 {
     public class BorrowCard
     {
         [Key]
-        public int BorrowID { get; set; }
+        public int BorrowID { get; set; }   
 
         [ForeignKey("Card")]
         public int CardID { get; set; }

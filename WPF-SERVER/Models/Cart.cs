@@ -1,6 +1,4 @@
-﻿using WPF_SERVER.Models;
-
-namespace MVC_Client.Models
+﻿namespace WPF_SERVER.Models
 {
 
     // giỏ hàng của sơn 

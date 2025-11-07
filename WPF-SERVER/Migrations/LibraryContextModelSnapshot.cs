@@ -22,635 +22,6 @@ namespace WPF_SERVER.Migrations
 
             SqlServerModelBuilderExtensions.UseIdentityColumns(modelBuilder);
 
-            modelBuilder.Entity("BorrowCard", b =>
-                {
-                    b.Property<int>("BorrowID")
-                        .ValueGeneratedOnAdd()
-                        .HasColumnType("int");
-
-                    SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("BorrowID"));
-
-                    b.Property<int>("BookID")
-                        .HasColumnType("int");
-
-                    b.Property<int?>("BookID1")
-                        .HasColumnType("int");
-
-                    b.Property<DateTime>("BorrowDate")
-                        .HasColumnType("datetime2");
-
-                    b.Property<int>("CardID")
-                        .HasColumnType("int");
-
-                    b.Property<int?>("CopyID")
-                        .HasColumnType("int");
-
-                    b.Property<DateTime>("DueDate")
-                        .HasColumnType("datetime2");
-
-                    b.Property<DateTime?>("ReturnDate")
-                        .HasColumnType("datetime2");
-
-                    b.Property<string>("Status")
-                        .IsRequired()
-                        .HasMaxLength(20)
-                        .HasColumnType("nvarchar(20)");
-
-                    b.HasKey("BorrowID");
-
-                    b.HasIndex("BookID");
-
-                    b.HasIndex("BookID1");
-
-                    b.HasIndex("CardID");
-
-                    b.HasIndex("CopyID");
-
-                    b.ToTable("BorrowCards");
-
-                    b.HasData(
-                        new
-                        {
-                            BorrowID = 1,
-                            BookID = 1,
-                            BorrowDate = new DateTime(2025, 1, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            CardID = 1,
-                            CopyID = 1,
-                            DueDate = new DateTime(2025, 1, 15, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Status = "Borrowed"
-                        },
-                        new
-                        {
-                            BorrowID = 2,
-                            BookID = 2,
-                            BorrowDate = new DateTime(2025, 1, 2, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            CardID = 2,
-                            CopyID = 2,
-                            DueDate = new DateTime(2025, 1, 16, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Status = "Borrowed"
-                        },
-                        new
-                        {
-                            BorrowID = 3,
-                            BookID = 3,
-                            BorrowDate = new DateTime(2025, 1, 3, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            CardID = 3,
-                            CopyID = 3,
-                            DueDate = new DateTime(2025, 1, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Status = "Borrowed"
-                        },
-                        new
-                        {
-                            BorrowID = 4,
-                            BookID = 4,
-                            BorrowDate = new DateTime(2025, 1, 4, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            CardID = 4,
-                            CopyID = 4,
-                            DueDate = new DateTime(2025, 1, 18, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Status = "Borrowed"
-                        },
-                        new
-                        {
-                            BorrowID = 5,
-                            BookID = 5,
-                            BorrowDate = new DateTime(2025, 1, 5, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            CardID = 5,
-                            CopyID = 5,
-                            DueDate = new DateTime(2025, 1, 19, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Status = "Borrowed"
-                        },
-                        new
-                        {
-                            BorrowID = 6,
-                            BookID = 6,
-                            BorrowDate = new DateTime(2025, 1, 6, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            CardID = 6,
-                            CopyID = 6,
-                            DueDate = new DateTime(2025, 1, 20, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Status = "Borrowed"
-                        },
-                        new
-                        {
-                            BorrowID = 7,
-                            BookID = 7,
-                            BorrowDate = new DateTime(2025, 1, 7, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            CardID = 7,
-                            CopyID = 7,
-                            DueDate = new DateTime(2025, 1, 21, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Status = "Borrowed"
-                        },
-                        new
-                        {
-                            BorrowID = 8,
-                            BookID = 8,
-                            BorrowDate = new DateTime(2025, 1, 8, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            CardID = 8,
-                            CopyID = 8,
-                            DueDate = new DateTime(2025, 1, 22, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Status = "Borrowed"
-                        },
-                        new
-                        {
-                            BorrowID = 9,
-                            BookID = 9,
-                            BorrowDate = new DateTime(2025, 1, 9, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            CardID = 9,
-                            CopyID = 9,
-                            DueDate = new DateTime(2025, 1, 23, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Status = "Borrowed"
-                        },
-                        new
-                        {
-                            BorrowID = 10,
-                            BookID = 10,
-                            BorrowDate = new DateTime(2025, 1, 10, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            CardID = 10,
-                            CopyID = 10,
-                            DueDate = new DateTime(2025, 1, 24, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Status = "Borrowed"
-                        },
-                        new
-                        {
-                            BorrowID = 11,
-                            BookID = 11,
-                            BorrowDate = new DateTime(2025, 1, 11, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            CardID = 1,
-                            CopyID = 11,
-                            DueDate = new DateTime(2025, 1, 25, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            ReturnDate = new DateTime(2025, 1, 20, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Status = "Returned"
-                        },
-                        new
-                        {
-                            BorrowID = 12,
-                            BookID = 12,
-                            BorrowDate = new DateTime(2025, 1, 12, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            CardID = 2,
-                            CopyID = 12,
-                            DueDate = new DateTime(2025, 1, 26, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            ReturnDate = new DateTime(2025, 1, 24, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Status = "Returned"
-                        },
-                        new
-                        {
-                            BorrowID = 13,
-                            BookID = 13,
-                            BorrowDate = new DateTime(2025, 1, 13, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            CardID = 3,
-                            CopyID = 13,
-                            DueDate = new DateTime(2025, 1, 27, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            ReturnDate = new DateTime(2025, 1, 25, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Status = "Returned"
-                        },
-                        new
-                        {
-                            BorrowID = 14,
-                            BookID = 14,
-                            BorrowDate = new DateTime(2025, 1, 14, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            CardID = 4,
-                            CopyID = 14,
-                            DueDate = new DateTime(2025, 1, 28, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            ReturnDate = new DateTime(2025, 1, 26, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Status = "Returned"
-                        },
-                        new
-                        {
-                            BorrowID = 15,
-                            BookID = 15,
-                            BorrowDate = new DateTime(2025, 1, 15, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            CardID = 5,
-                            CopyID = 15,
-                            DueDate = new DateTime(2025, 1, 29, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            ReturnDate = new DateTime(2025, 1, 27, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Status = "Returned"
-                        },
-                        new
-                        {
-                            BorrowID = 16,
-                            BookID = 16,
-                            BorrowDate = new DateTime(2025, 1, 16, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            CardID = 6,
-                            CopyID = 16,
-                            DueDate = new DateTime(2025, 1, 30, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            ReturnDate = new DateTime(2025, 1, 28, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Status = "Returned"
-                        },
-                        new
-                        {
-                            BorrowID = 17,
-                            BookID = 17,
-                            BorrowDate = new DateTime(2025, 1, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            CardID = 7,
-                            CopyID = 17,
-                            DueDate = new DateTime(2025, 1, 31, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            ReturnDate = new DateTime(2025, 1, 29, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Status = "Returned"
-                        },
-                        new
-                        {
-                            BorrowID = 18,
-                            BookID = 18,
-                            BorrowDate = new DateTime(2025, 1, 18, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            CardID = 8,
-                            CopyID = 18,
-                            DueDate = new DateTime(2025, 2, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            ReturnDate = new DateTime(2025, 1, 30, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Status = "Returned"
-                        },
-                        new
-                        {
-                            BorrowID = 19,
-                            BookID = 19,
-                            BorrowDate = new DateTime(2025, 1, 19, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            CardID = 9,
-                            CopyID = 19,
-                            DueDate = new DateTime(2025, 2, 2, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            ReturnDate = new DateTime(2025, 1, 31, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Status = "Returned"
-                        },
-                        new
-                        {
-                            BorrowID = 20,
-                            BookID = 20,
-                            BorrowDate = new DateTime(2025, 1, 20, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            CardID = 10,
-                            CopyID = 20,
-                            DueDate = new DateTime(2025, 2, 3, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            ReturnDate = new DateTime(2025, 2, 2, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Status = "Returned"
-                        },
-                        new
-                        {
-                            BorrowID = 21,
-                            BookID = 21,
-                            BorrowDate = new DateTime(2024, 12, 20, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            CardID = 11,
-                            CopyID = 21,
-                            DueDate = new DateTime(2025, 1, 3, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Status = "Overdue"
-                        },
-                        new
-                        {
-                            BorrowID = 22,
-                            BookID = 22,
-                            BorrowDate = new DateTime(2024, 12, 21, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            CardID = 12,
-                            CopyID = 22,
-                            DueDate = new DateTime(2025, 1, 4, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Status = "Overdue"
-                        },
-                        new
-                        {
-                            BorrowID = 23,
-                            BookID = 23,
-                            BorrowDate = new DateTime(2024, 12, 22, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            CardID = 13,
-                            CopyID = 23,
-                            DueDate = new DateTime(2025, 1, 5, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Status = "Overdue"
-                        },
-                        new
-                        {
-                            BorrowID = 24,
-                            BookID = 24,
-                            BorrowDate = new DateTime(2024, 12, 23, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            CardID = 14,
-                            CopyID = 24,
-                            DueDate = new DateTime(2025, 1, 6, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Status = "Overdue"
-                        },
-                        new
-                        {
-                            BorrowID = 25,
-                            BookID = 25,
-                            BorrowDate = new DateTime(2024, 12, 24, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            CardID = 15,
-                            CopyID = 25,
-                            DueDate = new DateTime(2025, 1, 7, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Status = "Overdue"
-                        },
-                        new
-                        {
-                            BorrowID = 26,
-                            BookID = 26,
-                            BorrowDate = new DateTime(2024, 12, 25, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            CardID = 16,
-                            CopyID = 26,
-                            DueDate = new DateTime(2025, 1, 8, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Status = "Overdue"
-                        },
-                        new
-                        {
-                            BorrowID = 27,
-                            BookID = 27,
-                            BorrowDate = new DateTime(2024, 12, 26, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            CardID = 17,
-                            CopyID = 27,
-                            DueDate = new DateTime(2025, 1, 9, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Status = "Overdue"
-                        },
-                        new
-                        {
-                            BorrowID = 28,
-                            BookID = 28,
-                            BorrowDate = new DateTime(2024, 12, 27, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            CardID = 18,
-                            CopyID = 28,
-                            DueDate = new DateTime(2025, 1, 10, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Status = "Overdue"
-                        },
-                        new
-                        {
-                            BorrowID = 29,
-                            BookID = 29,
-                            BorrowDate = new DateTime(2024, 12, 28, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            CardID = 19,
-                            CopyID = 29,
-                            DueDate = new DateTime(2025, 1, 11, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Status = "Overdue"
-                        },
-                        new
-                        {
-                            BorrowID = 30,
-                            BookID = 30,
-                            BorrowDate = new DateTime(2024, 12, 29, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            CardID = 20,
-                            CopyID = 30,
-                            DueDate = new DateTime(2025, 1, 12, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Status = "Overdue"
-                        },
-                        new
-                        {
-                            BorrowID = 31,
-                            BookID = 31,
-                            BorrowDate = new DateTime(2025, 2, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            CardID = 21,
-                            CopyID = 31,
-                            DueDate = new DateTime(2025, 2, 15, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Status = "Borrowed"
-                        },
-                        new
-                        {
-                            BorrowID = 32,
-                            BookID = 32,
-                            BorrowDate = new DateTime(2025, 2, 2, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            CardID = 22,
-                            CopyID = 32,
-                            DueDate = new DateTime(2025, 2, 16, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Status = "Borrowed"
-                        },
-                        new
-                        {
-                            BorrowID = 33,
-                            BookID = 33,
-                            BorrowDate = new DateTime(2025, 2, 3, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            CardID = 23,
-                            CopyID = 33,
-                            DueDate = new DateTime(2025, 2, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Status = "Borrowed"
-                        },
-                        new
-                        {
-                            BorrowID = 34,
-                            BookID = 34,
-                            BorrowDate = new DateTime(2025, 2, 4, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            CardID = 24,
-                            CopyID = 34,
-                            DueDate = new DateTime(2025, 2, 18, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Status = "Borrowed"
-                        },
-                        new
-                        {
-                            BorrowID = 35,
-                            BookID = 35,
-                            BorrowDate = new DateTime(2025, 2, 5, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            CardID = 25,
-                            CopyID = 35,
-                            DueDate = new DateTime(2025, 2, 19, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Status = "Borrowed"
-                        },
-                        new
-                        {
-                            BorrowID = 36,
-                            BookID = 36,
-                            BorrowDate = new DateTime(2025, 2, 6, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            CardID = 26,
-                            CopyID = 36,
-                            DueDate = new DateTime(2025, 2, 20, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Status = "Borrowed"
-                        },
-                        new
-                        {
-                            BorrowID = 37,
-                            BookID = 37,
-                            BorrowDate = new DateTime(2025, 2, 7, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            CardID = 27,
-                            CopyID = 37,
-                            DueDate = new DateTime(2025, 2, 21, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Status = "Borrowed"
-                        },
-                        new
-                        {
-                            BorrowID = 38,
-                            BookID = 38,
-                            BorrowDate = new DateTime(2025, 2, 8, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            CardID = 28,
-                            CopyID = 38,
-                            DueDate = new DateTime(2025, 2, 22, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Status = "Borrowed"
-                        },
-                        new
-                        {
-                            BorrowID = 39,
-                            BookID = 39,
-                            BorrowDate = new DateTime(2025, 2, 9, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            CardID = 29,
-                            CopyID = 39,
-                            DueDate = new DateTime(2025, 2, 23, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Status = "Borrowed"
-                        },
-                        new
-                        {
-                            BorrowID = 40,
-                            BookID = 40,
-                            BorrowDate = new DateTime(2025, 2, 10, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            CardID = 30,
-                            CopyID = 40,
-                            DueDate = new DateTime(2025, 2, 24, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Status = "Borrowed"
-                        },
-                        new
-                        {
-                            BorrowID = 41,
-                            BookID = 41,
-                            BorrowDate = new DateTime(2025, 2, 11, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            CardID = 31,
-                            CopyID = 41,
-                            DueDate = new DateTime(2025, 2, 25, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            ReturnDate = new DateTime(2025, 2, 20, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Status = "Returned"
-                        },
-                        new
-                        {
-                            BorrowID = 42,
-                            BookID = 42,
-                            BorrowDate = new DateTime(2025, 2, 12, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            CardID = 32,
-                            CopyID = 42,
-                            DueDate = new DateTime(2025, 2, 26, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            ReturnDate = new DateTime(2025, 2, 22, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Status = "Returned"
-                        },
-                        new
-                        {
-                            BorrowID = 43,
-                            BookID = 43,
-                            BorrowDate = new DateTime(2025, 2, 13, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            CardID = 33,
-                            CopyID = 43,
-                            DueDate = new DateTime(2025, 2, 27, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            ReturnDate = new DateTime(2025, 2, 24, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Status = "Returned"
-                        },
-                        new
-                        {
-                            BorrowID = 44,
-                            BookID = 44,
-                            BorrowDate = new DateTime(2025, 2, 14, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            CardID = 34,
-                            CopyID = 44,
-                            DueDate = new DateTime(2025, 2, 28, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            ReturnDate = new DateTime(2025, 2, 26, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Status = "Returned"
-                        },
-                        new
-                        {
-                            BorrowID = 45,
-                            BookID = 45,
-                            BorrowDate = new DateTime(2025, 2, 15, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            CardID = 35,
-                            CopyID = 45,
-                            DueDate = new DateTime(2025, 3, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            ReturnDate = new DateTime(2025, 2, 27, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Status = "Returned"
-                        },
-                        new
-                        {
-                            BorrowID = 46,
-                            BookID = 46,
-                            BorrowDate = new DateTime(2025, 2, 16, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            CardID = 36,
-                            CopyID = 46,
-                            DueDate = new DateTime(2025, 3, 2, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            ReturnDate = new DateTime(2025, 2, 28, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Status = "Returned"
-                        },
-                        new
-                        {
-                            BorrowID = 47,
-                            BookID = 47,
-                            BorrowDate = new DateTime(2025, 2, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            CardID = 37,
-                            CopyID = 47,
-                            DueDate = new DateTime(2025, 3, 3, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            ReturnDate = new DateTime(2025, 3, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Status = "Returned"
-                        },
-                        new
-                        {
-                            BorrowID = 48,
-                            BookID = 48,
-                            BorrowDate = new DateTime(2025, 2, 18, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            CardID = 38,
-                            CopyID = 48,
-                            DueDate = new DateTime(2025, 3, 4, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            ReturnDate = new DateTime(2025, 3, 2, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Status = "Returned"
-                        },
-                        new
-                        {
-                            BorrowID = 49,
-                            BookID = 49,
-                            BorrowDate = new DateTime(2025, 2, 19, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            CardID = 39,
-                            CopyID = 49,
-                            DueDate = new DateTime(2025, 3, 5, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            ReturnDate = new DateTime(2025, 3, 3, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Status = "Returned"
-                        },
-                        new
-                        {
-                            BorrowID = 50,
-                            BookID = 50,
-                            BorrowDate = new DateTime(2025, 2, 20, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            CardID = 40,
-                            CopyID = 50,
-                            DueDate = new DateTime(2025, 3, 6, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            ReturnDate = new DateTime(2025, 3, 4, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Status = "Returned"
-                        },
-                        new
-                        {
-                            BorrowID = 51,
-                            BookID = 1,
-                            BorrowDate = new DateTime(2025, 1, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            CardID = 41,
-                            CopyID = 51,
-                            DueDate = new DateTime(2025, 1, 15, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Status = "Overdue"
-                        },
-                        new
-                        {
-                            BorrowID = 52,
-                            BookID = 2,
-                            BorrowDate = new DateTime(2025, 1, 2, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            CardID = 42,
-                            CopyID = 52,
-                            DueDate = new DateTime(2025, 1, 16, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Status = "Overdue"
-                        },
-                        new
-                        {
-                            BorrowID = 53,
-                            BookID = 3,
-                            BorrowDate = new DateTime(2025, 1, 3, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            CardID = 43,
-                            CopyID = 53,
-                            DueDate = new DateTime(2025, 1, 17, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Status = "Overdue"
-                        },
-                        new
-                        {
-                            BorrowID = 54,
-                            BookID = 4,
-                            BorrowDate = new DateTime(2025, 1, 4, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            CardID = 44,
-                            CopyID = 54,
-                            DueDate = new DateTime(2025, 1, 18, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Status = "Overdue"
-                        },
-                        new
-                        {
-                            BorrowID = 55,
-                            BookID = 5,
-                            BorrowDate = new DateTime(2025, 1, 5, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            CardID = 45,
-                            CopyID = 55,
-                            DueDate = new DateTime(2025, 1, 19, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Status = "Overdue"
-                        },
-                        new
-                        {
-                            BorrowID = 56,
-                            BookID = 6,
-                            BorrowDate = new DateTime(2025, 1, 6, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            CardID = 46,
-                            CopyID = 56,
-                            DueDate = new DateTime(2025, 1, 20, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Status = "Overdue"
-                        });
-                });
-
             modelBuilder.Entity("WPF_SERVER.Models.Book", b =>
                 {
                     b.Property<int>("BookID")
@@ -1459,211 +830,6 @@ namespace WPF_SERVER.Migrations
                         },
                         new
                         {
-<<<<<<< HEAD
-=======
-                            CopyID = 18,
-                            Barcode = "BC-018",
-                            BookID = 3,
-                            CreatedAt = new DateTime(2025, 1, 19, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Location = "Shelf-4",
-                            Status = "Borrowed"
-                        },
-                        new
-                        {
-                            CopyID = 19,
-                            Barcode = "BC-019",
-                            BookID = 4,
-                            CreatedAt = new DateTime(2025, 1, 20, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Location = "Shelf-5",
-                            Status = "Available"
-                        },
-                        new
-                        {
-                            CopyID = 20,
-                            Barcode = "BC-020",
-                            BookID = 5,
-                            CreatedAt = new DateTime(2025, 1, 21, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Location = "Shelf-1",
-                            Status = "Available"
-                        });
-                });
-
-            modelBuilder.Entity("WPF_SERVER.Models.BorrowCard", b =>
-                {
-                    b.Property<int>("BorrowID")
-                        .ValueGeneratedOnAdd()
-                        .HasColumnType("int");
-
-                    SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("BorrowID"));
-
-                    b.Property<DateTime>("BorrowDate")
-                        .HasColumnType("datetime2");
-
-                    b.Property<int>("CardID")
-                        .HasColumnType("int");
-
-                    b.Property<int>("CopyID")
-                        .HasColumnType("int");
-
-                    b.Property<DateTime>("DueDate")
-                        .HasColumnType("datetime2");
-
-                    b.Property<DateTime?>("ReturnDate")
-                        .HasColumnType("datetime2");
-
-                    b.Property<string>("Status")
-                        .IsRequired()
-                        .HasMaxLength(20)
-                        .HasColumnType("nvarchar(20)");
-
-                    b.HasKey("BorrowID");
-
-                    b.HasIndex("CardID");
-
-                    b.HasIndex("CopyID");
-
-                    b.ToTable("BorrowCards");
-
-                    b.HasData(
-                        new
-                        {
-                            BorrowID = 1,
-                            BorrowDate = new DateTime(2025, 2, 2, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            CardID = 1,
-                            CopyID = 1,
-                            DueDate = new DateTime(2025, 3, 2, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Status = "Borrowed"
-                        },
-                        new
-                        {
-                            BorrowID = 2,
-                            BorrowDate = new DateTime(2025, 2, 3, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            CardID = 2,
-                            CopyID = 2,
-                            DueDate = new DateTime(2025, 3, 3, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            ReturnDate = new DateTime(2025, 3, 3, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Status = "Returned"
-                        },
-                        new
-                        {
-                            BorrowID = 3,
-                            BorrowDate = new DateTime(2025, 2, 4, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            CardID = 3,
-                            CopyID = 3,
-                            DueDate = new DateTime(2025, 3, 4, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Status = "Borrowed"
-                        },
-                        new
-                        {
-                            BorrowID = 4,
-                            BorrowDate = new DateTime(2025, 2, 5, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            CardID = 4,
-                            CopyID = 4,
-                            DueDate = new DateTime(2025, 3, 5, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            ReturnDate = new DateTime(2025, 3, 5, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Status = "Returned"
-                        },
-                        new
-                        {
-                            BorrowID = 5,
-                            BorrowDate = new DateTime(2025, 2, 6, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            CardID = 5,
-                            CopyID = 5,
-                            DueDate = new DateTime(2025, 3, 6, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Status = "Borrowed"
-                        },
-                        new
-                        {
-                            BorrowID = 6,
-                            BorrowDate = new DateTime(2025, 2, 7, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            CardID = 6,
-                            CopyID = 6,
-                            DueDate = new DateTime(2025, 3, 7, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            ReturnDate = new DateTime(2025, 3, 7, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Status = "Returned"
-                        },
-                        new
-                        {
-                            BorrowID = 7,
-                            BorrowDate = new DateTime(2025, 2, 8, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            CardID = 7,
-                            CopyID = 7,
-                            DueDate = new DateTime(2025, 3, 8, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Status = "Borrowed"
-                        },
-                        new
-                        {
-                            BorrowID = 8,
-                            BorrowDate = new DateTime(2025, 2, 9, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            CardID = 8,
-                            CopyID = 8,
-                            DueDate = new DateTime(2025, 3, 9, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            ReturnDate = new DateTime(2025, 3, 9, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Status = "Returned"
-                        },
-                        new
-                        {
-                            BorrowID = 9,
-                            BorrowDate = new DateTime(2025, 2, 10, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            CardID = 9,
-                            CopyID = 9,
-                            DueDate = new DateTime(2025, 3, 10, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Status = "Borrowed"
-                        },
-                        new
-                        {
-                            BorrowID = 10,
-                            BorrowDate = new DateTime(2025, 2, 11, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            CardID = 10,
-                            CopyID = 10,
-                            DueDate = new DateTime(2025, 3, 11, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            ReturnDate = new DateTime(2025, 3, 11, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Status = "Returned"
-                        },
-                        new
-                        {
-                            BorrowID = 11,
-                            BorrowDate = new DateTime(2025, 2, 12, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            CardID = 11,
-                            CopyID = 11,
-                            DueDate = new DateTime(2025, 3, 12, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Status = "Borrowed"
-                        },
-                        new
-                        {
-                            BorrowID = 12,
-                            BorrowDate = new DateTime(2025, 2, 13, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            CardID = 12,
-                            CopyID = 12,
-                            DueDate = new DateTime(2025, 3, 13, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            ReturnDate = new DateTime(2025, 3, 13, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Status = "Returned"
-                        },
-                        new
-                        {
-                            BorrowID = 13,
-                            BorrowDate = new DateTime(2025, 2, 14, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            CardID = 13,
-                            CopyID = 13,
-                            DueDate = new DateTime(2025, 3, 14, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Status = "Borrowed"
-                        },
-                        new
-                        {
-                            BorrowID = 14,
-                            BorrowDate = new DateTime(2025, 2, 15, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            CardID = 14,
-                            CopyID = 14,
-                            DueDate = new DateTime(2025, 3, 15, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            ReturnDate = new DateTime(2025, 3, 15, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Status = "Returned"
-                        },
-                        new
-                        {
-                            BorrowID = 15,
-                            BorrowDate = new DateTime(2025, 2, 16, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            CardID = 15,
->>>>>>> origin/main
                             CopyID = 15,
                             Barcode = "BC-02-005",
                             BookID = 2,
@@ -6722,6 +5888,802 @@ namespace WPF_SERVER.Migrations
                         });
                 });
 
+            modelBuilder.Entity("WPF_SERVER.Models.BorrowCard", b =>
+                {
+                    b.Property<int>("BorrowID")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int");
+
+                    SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("BorrowID"));
+
+                    b.Property<DateTime>("BorrowDate")
+                        .HasColumnType("datetime2");
+
+                    b.Property<int>("CardID")
+                        .HasColumnType("int");
+
+                    b.Property<int>("CopyID")
+                        .HasColumnType("int");
+
+                    b.Property<DateTime>("DueDate")
+                        .HasColumnType("datetime2");
+
+                    b.Property<DateTime?>("ReturnDate")
+                        .HasColumnType("datetime2");
+
+                    b.Property<string>("Status")
+                        .IsRequired()
+                        .HasMaxLength(20)
+                        .HasColumnType("nvarchar(20)");
+
+                    b.HasKey("BorrowID");
+
+                    b.HasIndex("CardID");
+
+                    b.HasIndex("CopyID");
+
+                    b.ToTable("BorrowCards");
+
+                    b.HasData(
+                        new
+                        {
+                            BorrowID = 1,
+                            BorrowDate = new DateTime(2024, 11, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            CardID = 1,
+                            CopyID = 231,
+                            DueDate = new DateTime(2024, 12, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            ReturnDate = new DateTime(2024, 12, 10, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Status = "Returned"
+                        },
+                        new
+                        {
+                            BorrowID = 2,
+                            BorrowDate = new DateTime(2024, 11, 5, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            CardID = 2,
+                            CopyID = 56,
+                            DueDate = new DateTime(2024, 12, 5, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            ReturnDate = new DateTime(2024, 12, 5, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Status = "Returned"
+                        },
+                        new
+                        {
+                            BorrowID = 3,
+                            BorrowDate = new DateTime(2024, 12, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            CardID = 3,
+                            CopyID = 421,
+                            DueDate = new DateTime(2025, 1, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            ReturnDate = new DateTime(2025, 1, 10, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Status = "Returned"
+                        },
+                        new
+                        {
+                            BorrowID = 4,
+                            BorrowDate = new DateTime(2024, 12, 5, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            CardID = 4,
+                            CopyID = 17,
+                            DueDate = new DateTime(2025, 1, 5, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            ReturnDate = new DateTime(2025, 1, 30, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Status = "Returned"
+                        },
+                        new
+                        {
+                            BorrowID = 5,
+                            BorrowDate = new DateTime(2024, 12, 10, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            CardID = 5,
+                            CopyID = 509,
+                            DueDate = new DateTime(2025, 1, 10, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            ReturnDate = new DateTime(2025, 1, 15, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Status = "Returned"
+                        },
+                        new
+                        {
+                            BorrowID = 6,
+                            BorrowDate = new DateTime(2025, 1, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            CardID = 6,
+                            CopyID = 153,
+                            DueDate = new DateTime(2025, 2, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            ReturnDate = new DateTime(2025, 2, 15, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Status = "Returned"
+                        },
+                        new
+                        {
+                            BorrowID = 7,
+                            BorrowDate = new DateTime(2025, 1, 10, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            CardID = 7,
+                            CopyID = 301,
+                            DueDate = new DateTime(2025, 2, 10, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            ReturnDate = new DateTime(2025, 2, 28, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Status = "Returned"
+                        },
+                        new
+                        {
+                            BorrowID = 8,
+                            BorrowDate = new DateTime(2025, 1, 20, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            CardID = 8,
+                            CopyID = 455,
+                            DueDate = new DateTime(2025, 2, 20, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            ReturnDate = new DateTime(2025, 2, 15, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Status = "Returned"
+                        },
+                        new
+                        {
+                            BorrowID = 9,
+                            BorrowDate = new DateTime(2025, 2, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            CardID = 9,
+                            CopyID = 22,
+                            DueDate = new DateTime(2025, 3, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            ReturnDate = new DateTime(2025, 3, 15, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Status = "Returned"
+                        },
+                        new
+                        {
+                            BorrowID = 10,
+                            BorrowDate = new DateTime(2025, 2, 15, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            CardID = 10,
+                            CopyID = 340,
+                            DueDate = new DateTime(2025, 3, 15, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            ReturnDate = new DateTime(2025, 3, 20, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Status = "Returned"
+                        },
+                        new
+                        {
+                            BorrowID = 11,
+                            BorrowDate = new DateTime(2025, 2, 20, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            CardID = 11,
+                            CopyID = 480,
+                            DueDate = new DateTime(2025, 3, 20, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            ReturnDate = new DateTime(2025, 3, 20, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Status = "Returned"
+                        },
+                        new
+                        {
+                            BorrowID = 12,
+                            BorrowDate = new DateTime(2025, 3, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            CardID = 12,
+                            CopyID = 129,
+                            DueDate = new DateTime(2025, 4, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            ReturnDate = new DateTime(2025, 4, 10, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Status = "Returned"
+                        },
+                        new
+                        {
+                            BorrowID = 13,
+                            BorrowDate = new DateTime(2025, 3, 15, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            CardID = 13,
+                            CopyID = 388,
+                            DueDate = new DateTime(2025, 4, 15, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            ReturnDate = new DateTime(2025, 4, 25, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Status = "Returned"
+                        },
+                        new
+                        {
+                            BorrowID = 14,
+                            BorrowDate = new DateTime(2025, 3, 25, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            CardID = 14,
+                            CopyID = 210,
+                            DueDate = new DateTime(2025, 4, 25, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            ReturnDate = new DateTime(2025, 4, 20, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Status = "Returned"
+                        },
+                        new
+                        {
+                            BorrowID = 15,
+                            BorrowDate = new DateTime(2025, 4, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            CardID = 15,
+                            CopyID = 451,
+                            DueDate = new DateTime(2025, 5, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            ReturnDate = new DateTime(2025, 5, 5, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Status = "Returned"
+                        },
+                        new
+                        {
+                            BorrowID = 16,
+                            BorrowDate = new DateTime(2025, 4, 10, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            CardID = 16,
+                            CopyID = 166,
+                            DueDate = new DateTime(2025, 5, 10, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            ReturnDate = new DateTime(2025, 5, 15, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Status = "Returned"
+                        },
+                        new
+                        {
+                            BorrowID = 17,
+                            BorrowDate = new DateTime(2025, 5, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            CardID = 17,
+                            CopyID = 40,
+                            DueDate = new DateTime(2025, 6, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            ReturnDate = new DateTime(2025, 6, 10, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Status = "Returned"
+                        },
+                        new
+                        {
+                            BorrowID = 18,
+                            BorrowDate = new DateTime(2025, 5, 15, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            CardID = 18,
+                            CopyID = 560,
+                            DueDate = new DateTime(2025, 6, 15, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            ReturnDate = new DateTime(2025, 6, 15, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Status = "Returned"
+                        },
+                        new
+                        {
+                            BorrowID = 19,
+                            BorrowDate = new DateTime(2024, 11, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            CardID = 19,
+                            CopyID = 45,
+                            DueDate = new DateTime(2024, 12, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Status = "Overdue"
+                        },
+                        new
+                        {
+                            BorrowID = 20,
+                            BorrowDate = new DateTime(2024, 11, 15, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            CardID = 20,
+                            CopyID = 130,
+                            DueDate = new DateTime(2024, 12, 15, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Status = "Overdue"
+                        },
+                        new
+                        {
+                            BorrowID = 21,
+                            BorrowDate = new DateTime(2024, 12, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            CardID = 21,
+                            CopyID = 299,
+                            DueDate = new DateTime(2025, 1, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Status = "Overdue"
+                        },
+                        new
+                        {
+                            BorrowID = 22,
+                            BorrowDate = new DateTime(2024, 12, 15, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            CardID = 22,
+                            CopyID = 402,
+                            DueDate = new DateTime(2025, 1, 15, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Status = "Overdue"
+                        },
+                        new
+                        {
+                            BorrowID = 23,
+                            BorrowDate = new DateTime(2024, 12, 25, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            CardID = 23,
+                            CopyID = 10,
+                            DueDate = new DateTime(2025, 1, 25, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Status = "Overdue"
+                        },
+                        new
+                        {
+                            BorrowID = 24,
+                            BorrowDate = new DateTime(2025, 1, 10, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            CardID = 24,
+                            CopyID = 5,
+                            DueDate = new DateTime(2025, 2, 10, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Status = "Overdue"
+                        },
+                        new
+                        {
+                            BorrowID = 25,
+                            BorrowDate = new DateTime(2025, 1, 20, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            CardID = 25,
+                            CopyID = 570,
+                            DueDate = new DateTime(2025, 2, 20, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Status = "Overdue"
+                        },
+                        new
+                        {
+                            BorrowID = 26,
+                            BorrowDate = new DateTime(2025, 2, 10, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            CardID = 26,
+                            CopyID = 180,
+                            DueDate = new DateTime(2025, 3, 10, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Status = "Overdue"
+                        },
+                        new
+                        {
+                            BorrowID = 27,
+                            BorrowDate = new DateTime(2025, 2, 25, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            CardID = 27,
+                            CopyID = 333,
+                            DueDate = new DateTime(2025, 3, 25, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Status = "Overdue"
+                        },
+                        new
+                        {
+                            BorrowID = 28,
+                            BorrowDate = new DateTime(2025, 3, 10, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            CardID = 28,
+                            CopyID = 541,
+                            DueDate = new DateTime(2025, 4, 10, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Status = "Overdue"
+                        },
+                        new
+                        {
+                            BorrowID = 29,
+                            BorrowDate = new DateTime(2025, 3, 20, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            CardID = 29,
+                            CopyID = 155,
+                            DueDate = new DateTime(2025, 4, 20, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Status = "Overdue"
+                        },
+                        new
+                        {
+                            BorrowID = 30,
+                            BorrowDate = new DateTime(2025, 4, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            CardID = 30,
+                            CopyID = 460,
+                            DueDate = new DateTime(2025, 5, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Status = "Overdue"
+                        },
+                        new
+                        {
+                            BorrowID = 31,
+                            BorrowDate = new DateTime(2025, 4, 15, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            CardID = 31,
+                            CopyID = 27,
+                            DueDate = new DateTime(2025, 5, 15, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Status = "Overdue"
+                        },
+                        new
+                        {
+                            BorrowID = 32,
+                            BorrowDate = new DateTime(2025, 5, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            CardID = 32,
+                            CopyID = 510,
+                            DueDate = new DateTime(2025, 6, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Status = "Overdue"
+                        },
+                        new
+                        {
+                            BorrowID = 33,
+                            BorrowDate = new DateTime(2025, 5, 15, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            CardID = 33,
+                            CopyID = 88,
+                            DueDate = new DateTime(2025, 6, 15, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Status = "Overdue"
+                        },
+                        new
+                        {
+                            BorrowID = 34,
+                            BorrowDate = new DateTime(2025, 6, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            CardID = 34,
+                            CopyID = 444,
+                            DueDate = new DateTime(2025, 7, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Status = "Overdue"
+                        },
+                        new
+                        {
+                            BorrowID = 35,
+                            BorrowDate = new DateTime(2025, 6, 20, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            CardID = 35,
+                            CopyID = 120,
+                            DueDate = new DateTime(2025, 7, 20, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Status = "Overdue"
+                        },
+                        new
+                        {
+                            BorrowID = 36,
+                            BorrowDate = new DateTime(2025, 7, 5, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            CardID = 36,
+                            CopyID = 100,
+                            DueDate = new DateTime(2025, 8, 5, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Status = "Overdue"
+                        },
+                        new
+                        {
+                            BorrowID = 37,
+                            BorrowDate = new DateTime(2025, 7, 15, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            CardID = 37,
+                            CopyID = 533,
+                            DueDate = new DateTime(2025, 8, 15, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Status = "Overdue"
+                        },
+                        new
+                        {
+                            BorrowID = 38,
+                            BorrowDate = new DateTime(2025, 8, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            CardID = 38,
+                            CopyID = 470,
+                            DueDate = new DateTime(2025, 9, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Status = "Overdue"
+                        },
+                        new
+                        {
+                            BorrowID = 39,
+                            BorrowDate = new DateTime(2025, 8, 20, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            CardID = 39,
+                            CopyID = 150,
+                            DueDate = new DateTime(2025, 9, 20, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Status = "Overdue"
+                        },
+                        new
+                        {
+                            BorrowID = 40,
+                            BorrowDate = new DateTime(2025, 9, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            CardID = 40,
+                            CopyID = 280,
+                            DueDate = new DateTime(2025, 10, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Status = "Overdue"
+                        },
+                        new
+                        {
+                            BorrowID = 41,
+                            BorrowDate = new DateTime(2025, 9, 15, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            CardID = 41,
+                            CopyID = 490,
+                            DueDate = new DateTime(2025, 10, 15, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Status = "Overdue"
+                        },
+                        new
+                        {
+                            BorrowID = 42,
+                            BorrowDate = new DateTime(2025, 10, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            CardID = 42,
+                            CopyID = 360,
+                            DueDate = new DateTime(2025, 11, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Status = "Borrowed"
+                        },
+                        new
+                        {
+                            BorrowID = 43,
+                            BorrowDate = new DateTime(2025, 10, 15, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            CardID = 43,
+                            CopyID = 11,
+                            DueDate = new DateTime(2025, 11, 15, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Status = "Borrowed"
+                        },
+                        new
+                        {
+                            BorrowID = 44,
+                            BorrowDate = new DateTime(2024, 11, 10, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            CardID = 1,
+                            CopyID = 102,
+                            DueDate = new DateTime(2024, 12, 10, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            ReturnDate = new DateTime(2024, 12, 15, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Status = "Returned"
+                        },
+                        new
+                        {
+                            BorrowID = 45,
+                            BorrowDate = new DateTime(2024, 11, 20, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            CardID = 2,
+                            CopyID = 399,
+                            DueDate = new DateTime(2024, 12, 20, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            ReturnDate = new DateTime(2024, 12, 28, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Status = "Returned"
+                        },
+                        new
+                        {
+                            BorrowID = 46,
+                            BorrowDate = new DateTime(2024, 12, 10, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            CardID = 3,
+                            CopyID = 77,
+                            DueDate = new DateTime(2025, 1, 10, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            ReturnDate = new DateTime(2025, 1, 11, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Status = "Returned"
+                        },
+                        new
+                        {
+                            BorrowID = 47,
+                            BorrowDate = new DateTime(2024, 12, 20, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            CardID = 4,
+                            CopyID = 250,
+                            DueDate = new DateTime(2025, 1, 20, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            ReturnDate = new DateTime(2025, 1, 25, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Status = "Returned"
+                        },
+                        new
+                        {
+                            BorrowID = 48,
+                            BorrowDate = new DateTime(2025, 2, 10, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            CardID = 5,
+                            CopyID = 511,
+                            DueDate = new DateTime(2025, 3, 10, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            ReturnDate = new DateTime(2025, 3, 20, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Status = "Returned"
+                        },
+                        new
+                        {
+                            BorrowID = 49,
+                            BorrowDate = new DateTime(2025, 3, 15, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            CardID = 6,
+                            CopyID = 55,
+                            DueDate = new DateTime(2025, 4, 15, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            ReturnDate = new DateTime(2025, 4, 10, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Status = "Returned"
+                        },
+                        new
+                        {
+                            BorrowID = 50,
+                            BorrowDate = new DateTime(2025, 4, 10, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            CardID = 7,
+                            CopyID = 320,
+                            DueDate = new DateTime(2025, 5, 10, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            ReturnDate = new DateTime(2025, 5, 18, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Status = "Returned"
+                        },
+                        new
+                        {
+                            BorrowID = 51,
+                            BorrowDate = new DateTime(2024, 11, 20, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            CardID = 41,
+                            CopyID = 500,
+                            DueDate = new DateTime(2024, 12, 20, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Status = "Overdue"
+                        },
+                        new
+                        {
+                            BorrowID = 52,
+                            BorrowDate = new DateTime(2024, 12, 28, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            CardID = 42,
+                            CopyID = 377,
+                            DueDate = new DateTime(2025, 1, 28, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Status = "Overdue"
+                        },
+                        new
+                        {
+                            BorrowID = 53,
+                            BorrowDate = new DateTime(2025, 1, 25, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            CardID = 43,
+                            CopyID = 225,
+                            DueDate = new DateTime(2025, 2, 25, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Status = "Overdue"
+                        },
+                        new
+                        {
+                            BorrowID = 54,
+                            BorrowDate = new DateTime(2025, 3, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            CardID = 44,
+                            CopyID = 401,
+                            DueDate = new DateTime(2025, 3, 30, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Status = "Overdue"
+                        },
+                        new
+                        {
+                            BorrowID = 55,
+                            BorrowDate = new DateTime(2025, 4, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            CardID = 45,
+                            CopyID = 312,
+                            DueDate = new DateTime(2025, 4, 30, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Status = "Overdue"
+                        },
+                        new
+                        {
+                            BorrowID = 56,
+                            BorrowDate = new DateTime(2025, 5, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            CardID = 46,
+                            CopyID = 195,
+                            DueDate = new DateTime(2025, 5, 30, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Status = "Overdue"
+                        },
+                        new
+                        {
+                            BorrowID = 57,
+                            BorrowDate = new DateTime(2025, 6, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            CardID = 10,
+                            CopyID = 305,
+                            DueDate = new DateTime(2025, 6, 30, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Status = "Overdue"
+                        },
+                        new
+                        {
+                            BorrowID = 58,
+                            BorrowDate = new DateTime(2025, 7, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            CardID = 11,
+                            CopyID = 267,
+                            DueDate = new DateTime(2025, 7, 30, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Status = "Overdue"
+                        },
+                        new
+                        {
+                            BorrowID = 59,
+                            BorrowDate = new DateTime(2025, 8, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            CardID = 12,
+                            CopyID = 345,
+                            DueDate = new DateTime(2025, 8, 30, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Status = "Overdue"
+                        },
+                        new
+                        {
+                            BorrowID = 60,
+                            BorrowDate = new DateTime(2025, 9, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            CardID = 13,
+                            CopyID = 555,
+                            DueDate = new DateTime(2025, 9, 30, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Status = "Overdue"
+                        },
+                        new
+                        {
+                            BorrowID = 61,
+                            BorrowDate = new DateTime(2025, 10, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            CardID = 14,
+                            CopyID = 125,
+                            DueDate = new DateTime(2025, 10, 30, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Status = "Overdue"
+                        },
+                        new
+                        {
+                            BorrowID = 62,
+                            BorrowDate = new DateTime(2025, 1, 25, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            CardID = 15,
+                            CopyID = 143,
+                            DueDate = new DateTime(2025, 2, 25, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            ReturnDate = new DateTime(2025, 2, 28, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Status = "Returned"
+                        },
+                        new
+                        {
+                            BorrowID = 63,
+                            BorrowDate = new DateTime(2025, 4, 20, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            CardID = 16,
+                            CopyID = 405,
+                            DueDate = new DateTime(2025, 5, 20, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            ReturnDate = new DateTime(2025, 5, 21, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Status = "Returned"
+                        },
+                        new
+                        {
+                            BorrowID = 64,
+                            BorrowDate = new DateTime(2025, 5, 25, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            CardID = 17,
+                            CopyID = 115,
+                            DueDate = new DateTime(2025, 6, 25, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            ReturnDate = new DateTime(2025, 7, 5, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Status = "Returned"
+                        },
+                        new
+                        {
+                            BorrowID = 65,
+                            BorrowDate = new DateTime(2025, 6, 5, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            CardID = 18,
+                            CopyID = 350,
+                            DueDate = new DateTime(2025, 7, 5, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            ReturnDate = new DateTime(2025, 7, 5, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Status = "Returned"
+                        },
+                        new
+                        {
+                            BorrowID = 66,
+                            BorrowDate = new DateTime(2025, 6, 15, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            CardID = 19,
+                            CopyID = 285,
+                            DueDate = new DateTime(2025, 7, 15, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            ReturnDate = new DateTime(2025, 7, 20, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Status = "Returned"
+                        },
+                        new
+                        {
+                            BorrowID = 67,
+                            BorrowDate = new DateTime(2025, 7, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            CardID = 20,
+                            CopyID = 191,
+                            DueDate = new DateTime(2025, 8, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            ReturnDate = new DateTime(2025, 8, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Status = "Returned"
+                        },
+                        new
+                        {
+                            BorrowID = 68,
+                            BorrowDate = new DateTime(2025, 7, 10, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            CardID = 21,
+                            CopyID = 400,
+                            DueDate = new DateTime(2025, 8, 10, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            ReturnDate = new DateTime(2025, 8, 12, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Status = "Returned"
+                        },
+                        new
+                        {
+                            BorrowID = 69,
+                            BorrowDate = new DateTime(2025, 8, 5, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            CardID = 22,
+                            CopyID = 30,
+                            DueDate = new DateTime(2025, 9, 5, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            ReturnDate = new DateTime(2025, 9, 10, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Status = "Returned"
+                        },
+                        new
+                        {
+                            BorrowID = 70,
+                            BorrowDate = new DateTime(2025, 9, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            CardID = 23,
+                            CopyID = 51,
+                            DueDate = new DateTime(2025, 10, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            ReturnDate = new DateTime(2025, 10, 5, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Status = "Returned"
+                        },
+                        new
+                        {
+                            BorrowID = 71,
+                            BorrowDate = new DateTime(2025, 10, 10, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            CardID = 24,
+                            CopyID = 15,
+                            DueDate = new DateTime(2025, 11, 10, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            ReturnDate = new DateTime(2025, 11, 5, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Status = "Returned"
+                        },
+                        new
+                        {
+                            BorrowID = 72,
+                            BorrowDate = new DateTime(2024, 11, 25, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            CardID = 25,
+                            CopyID = 20,
+                            DueDate = new DateTime(2024, 12, 25, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            ReturnDate = new DateTime(2025, 1, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Status = "Returned"
+                        },
+                        new
+                        {
+                            BorrowID = 73,
+                            BorrowDate = new DateTime(2024, 12, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            CardID = 26,
+                            CopyID = 576,
+                            DueDate = new DateTime(2024, 12, 30, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Status = "Overdue"
+                        },
+                        new
+                        {
+                            BorrowID = 74,
+                            BorrowDate = new DateTime(2025, 1, 5, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            CardID = 27,
+                            CopyID = 1,
+                            DueDate = new DateTime(2025, 1, 25, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Status = "Overdue"
+                        },
+                        new
+                        {
+                            BorrowID = 75,
+                            BorrowDate = new DateTime(2025, 2, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            CardID = 28,
+                            CopyID = 50,
+                            DueDate = new DateTime(2025, 3, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            ReturnDate = new DateTime(2025, 3, 10, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Status = "Returned"
+                        },
+                        new
+                        {
+                            BorrowID = 76,
+                            BorrowDate = new DateTime(2025, 4, 10, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            CardID = 29,
+                            CopyID = 300,
+                            DueDate = new DateTime(2025, 5, 10, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Status = "Overdue"
+                        },
+                        new
+                        {
+                            BorrowID = 77,
+                            BorrowDate = new DateTime(2025, 6, 15, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            CardID = 30,
+                            CopyID = 2,
+                            DueDate = new DateTime(2025, 7, 15, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Status = "Overdue"
+                        },
+                        new
+                        {
+                            BorrowID = 78,
+                            BorrowDate = new DateTime(2025, 8, 10, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            CardID = 31,
+                            CopyID = 404,
+                            DueDate = new DateTime(2025, 9, 10, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Status = "Overdue"
+                        },
+                        new
+                        {
+                            BorrowID = 79,
+                            BorrowDate = new DateTime(2025, 10, 20, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            CardID = 32,
+                            CopyID = 3,
+                            DueDate = new DateTime(2025, 11, 20, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Status = "Borrowed"
+                        },
+                        new
+                        {
+                            BorrowID = 80,
+                            BorrowDate = new DateTime(2025, 10, 25, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            CardID = 33,
+                            CopyID = 575,
+                            DueDate = new DateTime(2025, 11, 25, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            Status = "Borrowed"
+                        });
+                });
+
             modelBuilder.Entity("WPF_SERVER.Models.Card", b =>
                 {
                     b.Property<int>("CardID")
@@ -8239,36 +8201,6 @@ namespace WPF_SERVER.Migrations
                         });
                 });
 
-            modelBuilder.Entity("BorrowCard", b =>
-                {
-                    b.HasOne("WPF_SERVER.Models.Book", "Book")
-                        .WithMany()
-                        .HasForeignKey("BookID")
-                        .OnDelete(DeleteBehavior.Restrict)
-                        .IsRequired();
-
-                    b.HasOne("WPF_SERVER.Models.Book", null)
-                        .WithMany("BorrowCards")
-                        .HasForeignKey("BookID1");
-
-                    b.HasOne("WPF_SERVER.Models.Card", "Card")
-                        .WithMany("BorrowCards")
-                        .HasForeignKey("CardID")
-                        .OnDelete(DeleteBehavior.Cascade)
-                        .IsRequired();
-
-                    b.HasOne("WPF_SERVER.Models.BookCopy", "BookCopy")
-                        .WithMany("BorrowCards")
-                        .HasForeignKey("CopyID")
-                        .OnDelete(DeleteBehavior.SetNull);
-
-                    b.Navigation("Book");
-
-                    b.Navigation("BookCopy");
-
-                    b.Navigation("Card");
-                });
-
             modelBuilder.Entity("WPF_SERVER.Models.Book", b =>
                 {
                     b.HasOne("WPF_SERVER.Models.Category", "Category")
@@ -8290,8 +8222,6 @@ namespace WPF_SERVER.Migrations
                     b.Navigation("Book");
                 });
 
-<<<<<<< HEAD
-=======
             modelBuilder.Entity("WPF_SERVER.Models.BorrowCard", b =>
                 {
                     b.HasOne("WPF_SERVER.Models.Card", "Card")
@@ -8311,7 +8241,6 @@ namespace WPF_SERVER.Migrations
                     b.Navigation("Card");
                 });
 
->>>>>>> origin/main
             modelBuilder.Entity("WPF_SERVER.Models.Card", b =>
                 {
                     b.HasOne("WPF_SERVER.Models.User", "User")
