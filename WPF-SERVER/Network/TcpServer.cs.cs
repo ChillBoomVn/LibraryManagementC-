@@ -37,7 +37,6 @@ namespace WPF_SERVER.Network
                     var client = _server.AcceptTcpClient();
                     _logger("🔗 Client connected");
 
-                    // ✅ Giao cho ClientHandler xử lý
                     var handler = new ClientHandler(client, _logger, _requestProcessor);
                     Task.Run(() => handler.Handle());
                 }

@@ -1,0 +1,321 @@
+﻿@using System.Text.Json
+@using MVC_Client.Models.Phong
+@model List<BorrowCard>
+@{
+    ViewData["Title"] = "Dashboard Kế toán";
+    Layout = "~/Views/Accountant/_AccountantLayout.cshtml";
+}
+
+<style>
+    body {
+        background-color: #f0f2f5; /* Nền nhẹ nhàng hơn */
+    }
+
+    .hover-scale {
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+        .hover-scale:hover {
+            transform: translateY(-5px);
+            box-shadow: 0px 8px 25px rgba(0, 0, 0, 0.15); /* Shadow nổi bật hơn */
+        }
+
+    .card {
+        border-radius: 12px; /* Bo tròn góc */
+    }
+
+    .card-header {
+        font-size: 1.05rem;
+        letter-spacing: 0.5px;
+        font-weight: 600;
+        border-top-left-radius: 12px;
+        border-top-right-radius: 12px;
+    }
+
+        .card-header.bg-warning {
+            background-color: #ffc107 !important;
+            color: #343a40 !important;
+        }
+
+        .card-header.bg-danger {
+            background-color: #dc3545 !important;
+            color: white !important;
+        }
+
+    .form-label {
+        font-size: 0.95rem;
+    }
+
+    .table th {
+        font-weight: 600;
+        color: #6c757d;
+        border-bottom: 2px solid #e9ecef;
+    }
+</style>
+<div class="container-fluid py-4 px-5">
+    <h2 class="fw-bold text-danger mb-4 text-uppercase text-center">
+        📊 Dashboard Kế toán Thư viện
+    </h2>
+
+    <div class="card shadow-sm border-0 mb-4">
+        <div class="card-body">
+            <form method="get" class="row g-3 align-items-end">
+                <div class="col-md-3">
+                    <label class="form-label fw-semibold text-secondary">Năm</label>
+                    <input type="number" name="year" class="form-control shadow-sm"
+                           value="@ViewBag.SelectedYear" min="2000" max="2100" />
+                </div>
+
+                <div class="col-md-3">
+                    <label class="form-label fw-semibold text-secondary">Tháng</label>
+                    <select name="month" class="form-select shadow-sm">
+                        <option value="">-- Tất cả --</option>
+                        @for (int m = 1; m <= 12; m++)
+                        {
+                            <option value="@m" selected="@(m == ViewBag.SelectedMonth)">
+                                Tháng @m
+                            </option>
+                        }
+                    </select>
+                </div>
+
+                <div class="col-md-3">
+                    <button type="submit" class="btn btn-danger w-100 fw-semibold shadow-sm">
+                        🔍 Xem báo cáo
+                    </button>
+                </div>
+
+                <div class="col-md-3">
+                    <a href="@Url.Action("Reports", "Accountant")"
+                       class="btn btn-outline-secondary w-100 fw-semibold shadow-sm">
+                        🔄 Reset
+                    </a>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <div class="row text-center g-4 mb-4">
+        <div class="col-md-3 col-sm-6">
+            <div class="card border-0 shadow-sm bg-light hover-scale">
+                <div class="card-body">
+                    <h6 class="text-muted">Tổng tiền phạt</h6>
+                    <h3 class="text-danger fw-bold">
+                        @String.Format("{0:N0} ₫", ViewBag.TotalFine ?? 0)
+                    </h3>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-3 col-sm-6">
+            <div class="card border-0 shadow-sm bg-light hover-scale">
+                <div class="card-body">
+                    <h6 class="text-muted">Tổng lượt mượn</h6>
+                    <h3 class="text-primary fw-bold">
+                        @ViewBag.GrandTotal
+                    </h3>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-3 col-sm-6">
+            <div class="card border-0 shadow-sm bg-light hover-scale">
+                <div class="card-body">
+                    <h6 class="text-muted">Đã trả</h6>
+                    <h3 class="text-success fw-bold">
+                        @ViewBag.TotalReturned
+                    </h3>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-3 col-sm-6">
+            <div class="card border-0 shadow-sm bg-light hover-scale">
+                <div class="card-body">
+                    <h6 class="text-muted">Quá hạn</h6>
+                    <h3 class="text-warning fw-bold">
+                        @ViewBag.TotalOverdue
+                    </h3>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="row g-4 mb-4">
+        <div class="col-md-6">
+            <div class="card border-0 shadow-sm">
+                <div class="card-header bg-primary text-white fw-semibold">
+                    📘 Tỷ lệ trạng thái mượn
+                </div>
+                <div class="card-body">
+                    <canvas id="statusChart" height="250"></canvas>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-6">
+            <div class="card border-0 shadow-sm">
+                <div class="card-header bg-success text-white fw-semibold">
+                    💰 Doanh thu theo tháng
+                </div>
+                <div class="card-body">
+                    <canvas id="revenueChart" height="250"></canvas>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="row g-4">
+
+        <div class="col-md-6">
+            <div class="card border-0 shadow-sm">
+                <div class="card-header bg-warning text-dark fw-semibold">
+                    🔝 Top 5 Sách Được Mượn Nhiều Nhất
+                </div>
+                <div class="card-body">
+                    <table class="table table-striped">
+                        <thead>
+                            <tr>
+                                <th>#</th>
+                                <th>Tên sách</th>
+                                <th>Số lượt mượn</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            @{
+                                int rank = 1;
+                                List<BorrowCard> topBooksList = ViewBag.TopBooks; // Giữ theo kiểu bạn khai báo
+                                if (topBooksList != null)
+                                {
+                                    foreach (var book in topBooksList)
+                                    {
+                                        <tr>
+                                            <td>@rank</td>
+                                            <td>@book.BookTitle</td>
+                                            <td>@book.BorrowCount</td>
+                                        </tr>
+                                        rank++;
+                                    }
+                                }
+                                else
+                                {
+                                    <tr>
+                                        <td colspan="3">Không có dữ liệu sách mượn.</td>
+                                    </tr>
+                                }
+                            }
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-6">
+            <div class="card border-0 shadow-sm">
+                <div class="card-header bg-danger text-white fw-semibold">
+                    👑 Top 5 Người Dùng Nợ Tiền Phạt Cao Nhất
+                </div>
+                <div class="card-body">
+                    <table class="table table-striped">
+                        <thead>
+                            <tr>
+                                <th>#</th>
+                                <th>Tên khách hàng</th>
+                                <th>Mã thẻ (CardID)</th>
+                                <th>Tổng nợ</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            @{
+                                int userRank = 1;
+                                // SỬA: Ép kiểu thành List<TopDebtorReport>
+                                List<TopDebtorReport> topDebtorsList = ViewBag.TopDebtors as List<TopDebtorReport>;
+
+                                if (topDebtorsList != null && topDebtorsList.Any())
+                                {
+                                    foreach (var debtor in topDebtorsList)
+                                    {
+                                        <tr>
+                                            <td>@userRank</td>
+                                            <td>@debtor.FullName</td>
+                                            <td>@debtor.CardID</td>
+                                            <td class="text-danger fw-bold">
+                                                @String.Format("{0:N0} ₫", debtor.TotalFine)
+                                            </td>
+                                        </tr>
+                                        userRank++;
+                                    }
+                                }
+                                else
+                                {
+                                    <tr>
+                                        <td colspan="4">Không có dữ liệu người dùng nợ.</td>
+                                    </tr>
+                                }
+                            }
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</div>
+
+
+
+@section Scripts {
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script>
+        // Lấy dữ liệu từ ViewBag (đưa xuống JS)
+        const borrowed = @ViewBag.TotalBorrowed ?? 0;
+        const returned = @ViewBag.TotalReturned ?? 0;
+        const overdue = @ViewBag.TotalOverdue ?? 0;
+
+        // --- Biểu đồ trạng thái ---
+        new Chart(document.getElementById('statusChart'), {
+            type: 'doughnut',
+            data: {
+                labels: ['Đang mượn', 'Đã trả', 'Quá hạn'],
+                datasets: [{
+                    data: [borrowed, returned, overdue],
+                    backgroundColor: ['#36A2EB', '#4CAF50', '#FFCE56']
+                }]
+            },
+            options: {
+                plugins: {
+                    title: {
+                        display: true,
+                        text: 'Tỷ lệ trạng thái mượn'
+                    }
+                }
+            }
+        });
+
+        // --- Biểu đồ doanh thu theo tháng ---
+        // Lấy dữ liệu từ ViewBag
+        const monthlyRevenue = @Html.Raw(JsonSerializer.Serialize(ViewBag.MonthlyRevenue ?? new List<object>()));
+        // Note: Đảm bảo tên thuộc tính (Month/month, Revenue/revenue) khớp với JSON
+        const labels = monthlyRevenue.map(m => 'T' + (m.Month ?? m.month));
+        const data = monthlyRevenue.map(m => m.Revenue ?? m.revenue);
+
+
+        new Chart(document.getElementById('revenueChart'), {
+            type: 'bar',
+            data: {
+                labels: labels,
+                datasets: [{
+                    label: 'Doanh thu (₫)',
+                    data: data,
+                    backgroundColor: '#4CAF50'
+                }]
+            },
+            options: {
+                responsive: true,
+                scales: {
+                    y: { beginAtZero: true }
+                }
+            }
+        });
+    </script>
+}

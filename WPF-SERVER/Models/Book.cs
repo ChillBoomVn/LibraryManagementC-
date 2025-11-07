@@ -10,9 +10,6 @@
         public int? CategoryID { get; set; }
         public int Quantity { get; set; } = 0;
 
-        
-
-
         public string? Description { get; set; }
         public string? ImagePath { get; set; }  // Lưu đường dẫn (vd: "Static/img/book/DNT.jpg")
 
@@ -20,7 +17,6 @@
         public Category? Category { get; set; }
         public ICollection<BookCopy> BookCopies { get; set; } = new List<BookCopy>();
 
-        public ICollection<BorrowCard> BorrowCards { get; set; } = new List<BorrowCard>();
         public ICollection<CartItem> CartItems { get; set; } = new List<CartItem>();
     }
 }
