@@ -73,14 +73,13 @@
                     <div class="col-lg-4 col-md-6 col-sm-12 mb-5">
                         <div class="card shadow-sm border-0 h-100 hover-scale">
                             <a href="@Url.Action("Detail_hoangSon", "Books", new { id = book.BookID })">
-                                <img src="@(string.IsNullOrEmpty(book.ImagePath) ? Url.Content("~/Static/img/book/default.jpg") : Url.Content("~/" + book.ImagePath))"
-                                     class="book-img img-fluid"
-                                     alt="@book.Title" />
+                                <img src="@(string.IsNullOrEmpty(book.ImagePath)
+                                         ? Url.Content("~/Static/img/book/default.jpg")
+                                         : book.ImagePath)"
+                             class="book-img img-fluid"
+                             alt="@book.Title" />
 
-
-
-                                
-
+                            
                             </a>
 
                             <div class="card-body text-center">

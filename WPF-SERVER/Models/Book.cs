@@ -13,7 +13,7 @@
         
 
 
-        public string? Desctiption { get; set; }
+        public string? Description { get; set; }
         public string? ImagePath { get; set; }  // Lưu đường dẫn (vd: "Static/img/book/DNT.jpg")
 
         // Quan he

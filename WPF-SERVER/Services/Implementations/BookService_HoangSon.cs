@@ -124,12 +124,12 @@ namespace WPF_SERVER.Services
                             var borrow = new BorrowCard
                             {
                                 CardID = activeCard.CardID,
-                                BookID = item.BookID,
                                 CopyID = availableCopy.CopyID,
                                 BorrowDate = DateTime.Now,
                                 DueDate = DateTime.Now.AddDays(14),
                                 Status = "Pending"
                             };
+
 
                             _context.BorrowCards.Add(borrow);
                             availableCopy.Status = "Borrowed";
@@ -159,9 +159,9 @@ namespace WPF_SERVER.Services
                         if (card == null)
                             return JsonSerializer.Serialize(new { status = "error", message = "User chưa có thẻ mượn" });
 
-                        var borrowedBooks = (from b in _context.Books
-                                             join bc in _context.BookCopies on b.BookID equals bc.BookID
-                                             join br in _context.BorrowCards on bc.CopyID equals br.CopyID
+                        var borrowedBooks = (from br in _context.BorrowCards
+                                             join bc in _context.BookCopies on br.CopyID equals bc.CopyID
+                                             join b in _context.Books on bc.BookID equals b.BookID
                                              where br.CardID == card.CardID
                                              orderby br.BorrowDate descending
                                              select new
@@ -173,6 +173,7 @@ namespace WPF_SERVER.Services
                                                  br.DueDate,
                                                  br.Status
                                              }).ToList();
+
 
                         return JsonSerializer.Serialize(borrowedBooks, _options);
                     }
@@ -200,9 +201,9 @@ namespace WPF_SERVER.Services
                                 BorrowedBooks = c.BorrowCards.Select(br => new
                                 {
                                     br.BorrowID,
-                                    br.Book.Title,
-                                    br.Book.Author,
-                                    br.Book.ImagePath,
+                                    br.BookCopy.Book.Title,
+                                    br.BookCopy.Book.Author,
+                                    br.BookCopy.Book.ImagePath,
                                     br.BorrowDate,
                                     br.DueDate,
                                     br.Status
@@ -219,6 +220,43 @@ namespace WPF_SERVER.Services
                         return JsonSerializer.Serialize(new { status = "error", message = ex.Message });
                     }
                 }
+                if (request.StartsWith("ADD_CARD:", StringComparison.OrdinalIgnoreCase))
+                {
+                    try
+                    {
+                        int userId = int.Parse(request["ADD_CARD:".Length..]);
+                        
+                        // 🔹 Kiểm tra người dùng đã có thẻ Active chưa
+                        var existingActiveCard = _context.Cards
+                            .FirstOrDefault(c => c.UserID == userId && c.Status == "Active" && c.ExpiryDate > DateTime.Now);
+
+                        if (existingActiveCard != null)
+                        {
+                            return $"ERROR: Người dùng  đã có thẻ hoạt động.";
+                        }
+
+                        // 🔹 Tạo thẻ mới
+                        var newCard = new Card
+                        {
+                            UserID = userId,
+                            IssueDate = DateTime.Now,
+                            ExpiryDate = DateTime.Now.AddYears(1),
+                            Status = "Active"
+                        };
+
+                        _context.Cards.Add(newCard);
+                        _context.SaveChanges();
+
+                        _logger?.Invoke($"✅ Đã tạo thẻ mới cho UserID={userId}, CardID={newCard.CardID}");
+                        return "OK";
+                    }
+                    catch (Exception ex)
+                    {
+                        _logger?.Invoke($"❌ Lỗi khi tạo thẻ: {ex}");
+                        return "ERROR: " + ex.Message;
+                    }
+                }
+
                 if (request.StartsWith("DELETE_BORROW_REQUEST:", StringComparison.OrdinalIgnoreCase))
                 {
                     try

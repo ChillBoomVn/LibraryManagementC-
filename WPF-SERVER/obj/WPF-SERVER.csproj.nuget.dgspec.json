@@ -10,14 +10,14 @@
         "projectUniqueName": "D:\\PRN222\\PRN222_Project_24_10\\prn222_g3\\WPF-SERVER\\WPF-SERVER.csproj",
         "projectName": "WPF-SERVER",
         "projectPath": "D:\\PRN222\\PRN222_Project_24_10\\prn222_g3\\WPF-SERVER\\WPF-SERVER.csproj",
-        "packagesPath": "C:\\Users\\vuatr\\.nuget\\packages\\",
+        "packagesPath": "C:\\Users\\admin\\.nuget\\packages\\",
         "outputPath": "D:\\PRN222\\PRN222_Project_24_10\\prn222_g3\\WPF-SERVER\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\vuatr\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\admin\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],

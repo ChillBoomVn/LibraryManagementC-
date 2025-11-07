@@ -9,11 +9,16 @@
         <h1 class="fw-bold mb-2">💳 Thẻ mượn của bạn</h1>
         <p class="text-light">Theo dõi các thẻ và sách đang mượn</p>
     </div>
+  
+
 </section>
 
 <section class="py-5" style="background-color:#f8fafc;">
     <div class="container">
         <div class="card shadow-lg border-0 rounded-4 overflow-hidden p-4 bg-white">
+            <a asp-action="Create" class="btn btn-primary rounded-pill px-4">
+                ➕ Tạo thẻ mượn mới
+            </a>
 
             @if (TempData["Message"] != null)
             {

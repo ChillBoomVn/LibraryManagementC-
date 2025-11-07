@@ -47,6 +47,49 @@ namespace MVC_Client.Controllers
 
             return View(cards ?? new List<CardWithBooksViewModel>());
         }
+        // GET: /Cards/Create
+        public IActionResult Create()
+        {
+            int? userId = HttpContext.Session.GetInt32("UserId");
+            if (userId == null)
+            {
+                TempData["Message"] = "❌ Bạn cần đăng nhập để tạo thẻ.";
+                return RedirectToAction("Login", "Users");
+            }
+
+            return View();
+        }
+
+        // POST: /Cards/CreateConfirmed
+        [HttpPost]
+        [ValidateAntiForgeryToken]
+        public async Task<IActionResult> CreateConfirmed()
+        {
+            int? userId = HttpContext.Session.GetInt32("UserId");
+            if (userId == null)
+            {
+                TempData["Message"] = "❌ Bạn cần đăng nhập để tạo thẻ.";
+                return RedirectToAction("Login", "Users");
+            }
+
+            string response = await _tcpClient.SendRequestAsync($"BOOK|ADD_CARD:{userId}");
+
+            if (response.StartsWith("OK", StringComparison.OrdinalIgnoreCase))
+            {
+                TempData["Message"] = "✅ Đã tạo thẻ mượn mới thành công!";
+                return RedirectToAction("MyCards");
+            }
+            else if (response.StartsWith("ERROR:", StringComparison.OrdinalIgnoreCase))
+            {
+                TempData["Message"] = "❌ " + response["ERROR:".Length..].Trim();
+            }
+            else
+            {
+                TempData["Message"] = $"⚠️ Lỗi không xác định: {response}";
+            }
+
+            return View("Create");
+        }
 
         [HttpPost]
         public async Task<IActionResult> DeleteBorrowRequest(int borrowId)
