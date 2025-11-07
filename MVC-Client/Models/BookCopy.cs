@@ -1,12 +1,10 @@
-﻿using System;
+﻿using System.ComponentModel.DataAnnotations.Schema;
 using System.ComponentModel.DataAnnotations;
-using System.ComponentModel.DataAnnotations.Schema;
 
 namespace MVC_Client.Models
 {
     public class BookCopy
     {
-        [Key]
         public int CopyID { get; set; }
 
         [ForeignKey("Book")]
