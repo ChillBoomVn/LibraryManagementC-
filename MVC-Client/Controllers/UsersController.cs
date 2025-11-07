@@ -301,20 +301,7 @@ namespace MVC_Client.Controllers
             var roleCheck = CheckAdminRole();
             if (roleCheck != null) return roleCheck;
 
-            // Logic lấy danh sách user
-            // 1️. Lấy danh sách user
-            /*string userListResponse = await _tcpClient.SendRequestAsync("GET_ALL_USERS", null);
-            List<User> users = new();
-
-            if (!userListResponse.StartsWith("ERROR"))
-            {
-                users = JsonSerializer.Deserialize<List<User>>(userListResponse, new JsonSerializerOptions
-                {
-                    PropertyNameCaseInsensitive = true
-                });
-            }*/
-
-            string userListResponse = await _tcpClient.SendRequestAsync("GET_ALL_USERS");
+            string userListResponse = await _tcpClient.SendRequestAsync("USER|GET_ALL_USERS");
             if (string.IsNullOrWhiteSpace(userListResponse) || !userListResponse.TrimStart().StartsWith("["))
             {
                 Console.WriteLine("⚠️ Server response is not valid JSON:");
@@ -332,9 +319,12 @@ namespace MVC_Client.Controllers
             {
                 PropertyNameCaseInsensitive = true
             });
+            foreach (User u in users) {
+                Console.WriteLine(u.RoleID + u.Address);
+            }
 
             // 2️. Lấy thống kê
-            string statsResponse = await _tcpClient.SendRequestAsync("GET_USER_STATS");
+            string statsResponse = await _tcpClient.SendRequestAsync("USER|GET_USER_STATS");
             //var stats = new { TotalUsers = 0, TotalManagers = 0, TotalMembers = 0 };
 
             if (statsResponse.StartsWith("ERROR"))

@@ -30,7 +30,14 @@ namespace WPF_SERVER.Services.Implementations
                 {
                     return ProcessProfileUpdateRequest(request);
                 }
-
+                else if (request == "GET_ALL_USERS")
+                {
+                    return GetAllUsers();
+                }
+                else if (request == "GET_USER_STATS")
+                {
+                    return GetUserStats();
+                }
                 else if (request == TcpProtocol.PING)
                 {
                     return TcpProtocol.PONG;
@@ -40,6 +47,57 @@ namespace WPF_SERVER.Services.Implementations
             }
             catch (Exception ex)
             {
+                return $"ERROR|{ex.Message}";
+            }
+        }
+
+        private string GetUserStats()
+        {
+            try
+            {
+                var totalUsers = _context.Users.Count();
+                var totalManagers = _context.Users.Count(u => u.Role != null && u.Role.RoleName == "Manager");
+                var totalMembers = _context.Users.Count(u => u.Role != null && u.Role.RoleName == "Member");
+
+                var stats = new
+                {
+                    TotalUsers = totalUsers,
+                    TotalManagers = totalManagers,
+                    TotalMembers = totalMembers
+                };
+
+                return JsonSerializer.Serialize(stats);
+            }
+            catch (Exception ex)
+            {
+                _logger?.Invoke($"[UserService] GetUserStats error: {ex.Message}");
+                return $"ERROR|{ex.Message}";
+            }
+        }
+
+        private string GetAllUsers()
+        {
+            try
+            {
+                var users = _context.Users
+                    .Select(u => new
+                    {
+                        u.UserID,
+                        u.FullName,
+                        u.Email,
+                        u.Phone,
+                        u.Address,
+                        u.RoleID,
+                        RoleName = u.Role != null ? u.Role.RoleName : "Unknown",
+                        u.CreatedAt
+                    })
+                    .ToList();
+
+                return JsonSerializer.Serialize(users);
+            }
+            catch (Exception ex)
+            {
+                _logger?.Invoke($"[UserService] GetAllUsers error: {ex.Message}");
                 return $"ERROR|{ex.Message}";
             }
         }

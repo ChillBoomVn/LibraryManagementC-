@@ -192,16 +192,6 @@
 							</li>
 						}
 
-						<li class="nav-item dropdown">
-							<a class="nav-link dropdown-toggle" href="#" id="navbarLightDropdownMenuLink" role="button"
-							   data-bs-toggle="dropdown" aria-expanded="false">Pages</a>
-
-							<ul class="dropdown-menu dropdown-menu-light" aria-labelledby="navbarLightDropdownMenuLink">
-								<li><a class="dropdown-item" href="/Book/Listing">Listing Page</a></li>
-								<li><a class="dropdown-item" href="/Book/Detail">Detail Page</a></li>
-							</ul>
-						</li>
-
 						@if (userId.HasValue && (roleId == 2 || roleId == 3))
 						{
 							<li class="nav-item dropdown">
@@ -212,6 +202,20 @@
 								<ul class="dropdown-menu dropdown-menu-light" aria-labelledby="bookManagementDropdown">
 									<li><a class="dropdown-item" asp-controller="Librarian" asp-action="Books">Danh sách sách</a></li>
 									<li><a class="dropdown-item" href="/Category/Manage">Quản lý thể loại</a></li>
+								</ul>
+							</li>
+						}
+
+						@if (userId.HasValue && (roleId == 2))
+						{
+							<li class="nav-item dropdown">
+								<a class="nav-link dropdown-toggle" href="#" id="bookManagementDropdown" role="button"
+								   data-bs-toggle="dropdown" aria-expanded="false">
+									<i class="bi bi-book"></i> Quản lý chung
+								</a>
+								<ul class="dropdown-menu dropdown-menu-light" aria-labelledby="bookManagementDropdown">
+									<li><a class="dropdown-item" asp-controller="Librarian" asp-action="Books">Người dùng tích cực</a></li>
+									<li><a class="dropdown-item" href="/Category/Manage">Thống kê số lượng sách chi tiết</a></li>
 								</ul>
 							</li>
 						}
