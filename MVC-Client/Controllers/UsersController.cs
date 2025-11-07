@@ -50,12 +50,12 @@ namespace MVC_Client.Controllers
                         {
                             1 => RedirectToAction("Index", "Users"),
                             2 => RedirectToAction("Index", "Manager"),
-                            3 => RedirectToAction("Index", "Librarian"),  
+                            3 => RedirectToAction("Index", "Librarian"),
                             4 => RedirectToAction("Index", "Accountant"),
-                            5 => RedirectToAction("Index", "Home"),  
+                            5 => RedirectToAction("Index", "Home"),
                             _ => RedirectToAction("Index", "Home")        // Default
                         };
-               
+
                     }
                     else
                     {
@@ -79,7 +79,7 @@ namespace MVC_Client.Controllers
 
             return RedirectToAction("Login", "Users");
         }
-       
+
         [HttpGet]
         public IActionResult LogoutGet()
         {
@@ -131,7 +131,7 @@ namespace MVC_Client.Controllers
                             5 => RedirectToAction("Index", "Home"),       // Người dùng
                             _ => RedirectToAction("Index", "Home")        // Mặc định
                         };
-                  
+
                     }
                     else if (response.StartsWith("REGISTER_FAIL"))
                     {
@@ -172,7 +172,7 @@ namespace MVC_Client.Controllers
                 1 => "Admin",
                 _ => "Unknown"
             };
-                        return View();
+            return View();
         }
 
         // view profile - all user
@@ -252,7 +252,7 @@ namespace MVC_Client.Controllers
                 string request = $"USER|PROFILE_UPDATE|{userId}|{model.FullName}|{model.Email}|{model.Phone}|{model.Address}";
                 string response = await _tcpClient.SendRequestAsync(request);
 
-                
+
                 if (response.StartsWith("PROFILE_UPDATE_OK"))
                 {
                     // Cập nhật lại session

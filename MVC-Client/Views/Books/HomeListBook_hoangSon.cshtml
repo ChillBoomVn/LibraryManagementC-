@@ -74,11 +74,11 @@ ViewData["Title"] = "Danh sách Sách";
                         <div class="card shadow-sm border-0 h-100 hover-scale">
                             <a href="@Url.Action("Detail_hoangSon", "Books", new { id = book.BookID })">
                                 <img src="@(string.IsNullOrEmpty(book.ImagePath)
-                                                                              ? Url.Content("~/Static/img/book/default.jpg")
-                                                                              : book.ImagePath)"
+
+                                         ? Url.Content("~/Static/img/book/default.jpg")
+                                         : book.ImagePath)"
                              class="book-img img-fluid"
                              alt="@book.Title" />
-
 
                             </a>
 

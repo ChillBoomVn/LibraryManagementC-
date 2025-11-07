@@ -1,0 +1,49 @@
+﻿@{
+    Layout = "_headerandfooter";
+    ViewData["Title"] = "Tạo thẻ mượn mới";
+}
+
+<section class="hero-section text-center text-white d-flex align-items-center justify-content-center">
+    <div>
+        <h1 class="fw-bold mb-2">Tạo thẻ mượn mới</h1>
+        <p class="text-light">Bạn có thể tạo 1 thẻ mượn hợp lệ (hiệu lực 1 năm)</p>
+    </div>
+</section>
+
+<section class="py-5" style="background-color:#f8fafc;">
+    <div class="container">
+        <div class="card shadow-lg border-0 rounded-4 overflow-hidden p-4 bg-white text-center">
+
+            @if (TempData["Message"] != null)
+            {
+                var msg = TempData["Message"].ToString();
+                var isError = msg.Contains("❌");
+                <div class="alert @(isError ? "alert-danger" : "alert-success") fw-semibold rounded-pill py-2 mb-4">
+                    @msg
+                </div>
+            }
+
+            <p class="text-muted mb-4">
+                Khi bạn tạo thẻ, hệ thống sẽ tự động cấp cho bạn 1 thẻ có hiệu lực trong vòng 1 năm kể từ hôm nay.
+            </p>
+
+            <form asp-action="CreateConfirmed" method="post">
+                <button type="submit" class="btn btn-primary rounded-pill px-5 py-2 fs-5 shadow-sm">
+                    ➕ Xác nhận tạo thẻ mới
+                </button>
+                <a asp-action="MyCards" class="btn btn-outline-secondary rounded-pill px-5 py-2 ms-3">
+                    🔙 Quay lại
+                </a>
+            </form>
+        </div>
+    </div>
+</section>
+
+@section Styles {
+    <style>
+        .hero-section {
+            background: linear-gradient(90deg, #007bff, #00b4d8);
+            padding: 100px 0 30px;
+        }
+    </style>
+}

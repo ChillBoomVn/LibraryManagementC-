@@ -80,62 +80,219 @@ namespace WPF_SERVER.Services
                     try
                     {
                         var json = request["ADD_BORROWCARD:".Length..];
-                        var cartItems = JsonSerializer.Deserialize<List<Dictionary<string, object>>>(json);
+                        var jsonDoc = JsonDocument.Parse(json);
+                        var root = jsonDoc.RootElement;
 
-                        int addedCount = 0;
-                        foreach (var item in cartItems)
+                        int userId = root.GetProperty("UserId").GetInt32();
+                        var cartItems = JsonSerializer.Deserialize<List<BorrowCartItem>>(
+                            root.GetProperty("Cart").GetRawText(), _options);
+
+                        // 🔹 1. Kiểm tra xem user có thẻ hợp lệ chưa
+                        var activeCard = _context.Cards
+                            .FirstOrDefault(c => c.UserID == userId && c.Status == "Active" && c.ExpiryDate >= DateTime.Now);
+
+                        if (activeCard == null)
                         {
-                            int copyId = 0;
-                            if (item.ContainsKey("CopyID") || item.ContainsKey("copyid"))
-                            {
-                                copyId = Convert.ToInt32(item.ContainsKey("CopyID") ? item["CopyID"] : item["copyid"]);
-                            }
-                            else if (item.ContainsKey("BookID") || item.ContainsKey("bookid"))
-                            {
-                                int bookId = Convert.ToInt32(item.ContainsKey("BookID") ? item["BookID"] : item["bookid"]);
-                                // tìm 1 bản thể còn available
-                                var availableCopy = _context.BookCopies
-                                    .FirstOrDefault(c => c.BookID == bookId && c.Status == "Available");
-                                if (availableCopy == null)
-                                    return $"ERROR: No available copy for BookID {bookId}";
-                                copyId = availableCopy.CopyID;
-                            }
-                            else
-                            {
-                                throw new Exception("Missing CopyID or BookID in item.");
-                            }
+                            return $"ERROR: Người dùng {userId} chưa có thẻ hợp lệ. Vui lòng tạo thẻ trước khi mượn sách.";
+                        }
 
-                            var copy = _context.BookCopies.FirstOrDefault(c => c.CopyID == copyId);
-                            if (copy == null)
-                                return $"ERROR: CopyID {copyId} NOT_FOUND";
-                            if (!string.Equals(copy.Status, "Available", StringComparison.OrdinalIgnoreCase))
-                                return $"ERROR: CopyID {copyId} NOT_AVAILABLE";
+                        // 🔹 2. Kiểm tra xem thẻ này có đang mượn sách chưa trả không
+                        //bool hasUnreturned = _context.BorrowCards
+                        //    .Any(b => b.CardID == activeCard.CardID && b.Status != "Returned" );
+
+                        //if (hasUnreturned)
+                        //{
+                        //    return $"ERROR: Thẻ {activeCard.CardID} hiện đang có sách chưa trả. Hãy trả sách hoặc tạo thẻ mới.";
+                        //}
+                        int unreturnedCount = _context.BorrowCards.Count(d => d.CardID == activeCard.CardID && d.Status != "Returned" && d.Status != "Cancelled");
+
+                        if (unreturnedCount > 5)
+                        {
+                            return $"ERROR: Thẻ {activeCard.CardID} hiện đang có {unreturnedCount} sách chưa trả. " +
+                                   "Vui lòng trả bớt sách trước khi mượn thêm.";
+                        }
+                        // 🔹 3. Thêm các sách vào BorrowCards
+                        int addedCount = 0;
+                        foreach (var item in cartItems!)
+                        {
+                            var availableCopy = _context.BookCopies
+                                .FirstOrDefault(c => c.BookID == item.BookID && c.Status == "Available");
+                            
+                            if (availableCopy == null)
+                                return $"ERROR: Không có bản sao khả dụng cho sách ";
 
                             var borrow = new BorrowCard
                             {
-                                CopyID = copyId,
-                                CardID = 1,
+                                CardID = activeCard.CardID,
+                                CopyID = availableCopy.CopyID,
                                 BorrowDate = DateTime.Now,
                                 DueDate = DateTime.Now.AddDays(14),
-                                Status = "Borrowed"
+                                Status = "Pending"
                             };
 
+
                             _context.BorrowCards.Add(borrow);
-                            copy.Status = "Borrowed";
+                            availableCopy.Status = "Borrowed";
                             addedCount++;
                         }
 
                         _context.SaveChanges();
-                        _logger?.Invoke($"✅ Đã thêm {addedCount} phiếu mượn và cập nhật trạng thái bản thể.");
+
+                        _logger?.Invoke($"✅ User {userId} (CardID {activeCard.CardID}) đã mượn {addedCount} sách.");
                         return "OK";
                     }
                     catch (Exception ex)
                     {
-                        _logger?.Invoke($"❌ Lỗi khi thêm BorrowCard: {ex.Message}");
+                        _logger?.Invoke($"❌ Lỗi khi thêm BorrowCard: {ex}");
+                        return "ERROR: " + ex.Message;
+                    }
+                }
+                // view list book was borrowed
+
+                if (request.StartsWith("GET_BORROWED:", StringComparison.OrdinalIgnoreCase))
+                {
+                    try
+                    {
+                        int userId = int.Parse(request["GET_BORROWED:".Length..]);
+                        var card = _context.Cards.FirstOrDefault(c => c.UserID == userId);
+
+                        if (card == null)
+                            return JsonSerializer.Serialize(new { status = "error", message = "User chưa có thẻ mượn" });
+
+                        var borrowedBooks = (from br in _context.BorrowCards
+                                             join bc in _context.BookCopies on br.CopyID equals bc.CopyID
+                                             join b in _context.Books on bc.BookID equals b.BookID
+                                             where br.CardID == card.CardID
+                                             orderby br.BorrowDate descending
+                                             select new
+                                             {
+                                                 b.Title,
+                                                 b.Author,
+                                                 b.ImagePath,
+                                                 br.BorrowDate,
+                                                 br.DueDate,
+                                                 br.Status
+                                             }).ToList();
+
+
+                        return JsonSerializer.Serialize(borrowedBooks, _options);
+                    }
+                    catch (Exception ex)
+                    {
+                        _logger?.Invoke($"❌ Lỗi GET_BORROWED: {ex}");
+                        return JsonSerializer.Serialize(new { status = "error", message = ex.Message });
+                    }
+                }
+                //view card by userId
+                if (request.StartsWith("GET_CARDS_BY_USER:", StringComparison.OrdinalIgnoreCase))
+                {
+                    try
+                    {
+                        int userId = int.Parse(request["GET_CARDS_BY_USER:".Length..]);
+
+                        var cards = _context.Cards
+                            .Where(c => c.UserID == userId)
+                            .Select(c => new
+                            {
+                                c.CardID,
+                                c.IssueDate,
+                                c.ExpiryDate,
+                                c.Status,
+                                BorrowedBooks = c.BorrowCards.Select(br => new
+                                {
+                                    br.BorrowID,
+                                    br.BookCopy.Book.Title,
+                                    br.BookCopy.Book.Author,
+                                    br.BookCopy.Book.ImagePath,
+                                    br.BorrowDate,
+                                    br.DueDate,
+                                    br.Status
+                                }).ToList()
+                            })
+                            .OrderByDescending(c => c.CardID)
+                            .ToList();
+
+                        return JsonSerializer.Serialize(cards, _options);
+                    }
+                    catch (Exception ex)
+                    {
+                        _logger?.Invoke($"❌ Lỗi GET_CARDS_BY_USER: {ex}");
+                        return JsonSerializer.Serialize(new { status = "error", message = ex.Message });
+                    }
+                }
+                if (request.StartsWith("ADD_CARD:", StringComparison.OrdinalIgnoreCase))
+                {
+                    try
+                    {
+                        int userId = int.Parse(request["ADD_CARD:".Length..]);
+                        
+                        // 🔹 Kiểm tra người dùng đã có thẻ Active chưa
+                        var existingActiveCard = _context.Cards
+                            .FirstOrDefault(c => c.UserID == userId && c.Status == "Active" && c.ExpiryDate > DateTime.Now);
+
+                        if (existingActiveCard != null)
+                        {
+                            return $"ERROR: Người dùng  đã có thẻ hoạt động.";
+                        }
+
+                        // 🔹 Tạo thẻ mới
+                        var newCard = new Card
+                        {
+                            UserID = userId,
+                            IssueDate = DateTime.Now,
+                            ExpiryDate = DateTime.Now.AddYears(1),
+                            Status = "Active"
+                        };
+
+                        _context.Cards.Add(newCard);
+                        _context.SaveChanges();
+
+                        _logger?.Invoke($"✅ Đã tạo thẻ mới cho UserID={userId}, CardID={newCard.CardID}");
+                        return "OK";
+                    }
+                    catch (Exception ex)
+                    {
+                        _logger?.Invoke($"❌ Lỗi khi tạo thẻ: {ex}");
                         return "ERROR: " + ex.Message;
                     }
                 }
 
+                if (request.StartsWith("DELETE_BORROW_REQUEST:", StringComparison.OrdinalIgnoreCase))
+                {
+                    try
+                    {
+                        int borrowId = int.Parse(request.Split(':')[1]);
+                        var borrow = _context.BorrowCards.FirstOrDefault(b => b.BorrowID == borrowId);
+
+                        if (borrow == null)
+                        {
+                            return "ERROR: Không tìm thấy yêu cầu mượn.";
+                        }
+
+                        if (borrow.Status != "Pending")
+                        {
+                            return "ERROR: Chỉ có thể xóa yêu cầu đang chờ duyệt (Pending).";
+                        }
+
+                        // Trả lại bản sao sách (book copy)
+                        var copy = _context.BookCopies.FirstOrDefault(c => c.CopyID == borrow.CopyID);
+                        if (copy != null)
+                        {
+                            copy.Status = "Available";
+                        }
+
+                        _context.BorrowCards.Remove(borrow);
+                        _context.SaveChanges();
+
+                        _logger?.Invoke($"🗑️ Đã xóa yêu cầu mượn BorrowID={borrowId}");
+                        return "OK";
+                    }
+                    catch (Exception ex)
+                    {
+                        _logger?.Invoke($"❌ Lỗi khi xóa yêu cầu: {ex}");
+                        return "ERROR: " + ex.Message;
+                    }
+                }
 
                 if (request.StartsWith("GET_ALL_CATEGORIES", StringComparison.OrdinalIgnoreCase))
                 {
@@ -154,6 +311,15 @@ namespace WPF_SERVER.Services
                 _logger?.Invoke($"❌ Lỗi xử lý request: {ex.Message}\n{ex.StackTrace}");
                 return $"ERROR: {ex.Message}";
             }
+
         }
     }
+    public class BorrowCartItem
+    {
+        public int BookID { get; set; }
+        public string? Title { get; set; }
+        public string? Author { get; set; }
+        public string? ImagePath { get; set; }
+    }
+
 }
