@@ -19,12 +19,12 @@ namespace MVC_Client.Services
                     await client.ConnectAsync(_serverIp, _port);
                     using (NetworkStream stream = client.GetStream())
                     {
-                        // --- Gửi dữ liệu ---
+                        // --- sent data ---
                         byte[] data = Encoding.UTF8.GetBytes(request);
                         await stream.WriteAsync(data, 0, data.Length);
                         await stream.FlushAsync();
 
-                        // --- Nhận dữ liệu ---
+                        // --- receive data ---
                         byte[] buffer = new byte[4096];
                         StringBuilder responseBuilder = new StringBuilder();
                         int bytesRead;

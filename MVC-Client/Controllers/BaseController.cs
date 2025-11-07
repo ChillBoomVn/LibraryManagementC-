@@ -10,12 +10,12 @@ namespace MVC_Client.Controllers
         protected string? AuthToken => HttpContext.Session.GetString("AuthToken");
 
         protected bool IsAuthenticated => CurrentUserId.HasValue;
-        protected bool IsUser => CurrentRoleId == 1;
-        protected bool IsLibrarian => CurrentRoleId == 2;
-        protected bool IsSecretary => CurrentRoleId == 3;
-        protected bool IsManager => CurrentRoleId == 4;
-        protected bool IsAdmin => CurrentRoleId == 5;
-        
+        protected bool IsUser => CurrentRoleId == 5;
+        protected bool IsLibrarian => CurrentRoleId == 3;
+        protected bool IsSecretary => CurrentRoleId == 4;
+        protected bool IsManager => CurrentRoleId == 2;
+        protected bool IsAdmin => CurrentRoleId == 1;
+
         // Kiểm tra đã đăng nhập hay chưa
         protected IActionResult CheckAuth()
         {

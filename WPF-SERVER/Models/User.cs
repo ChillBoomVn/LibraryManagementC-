@@ -13,7 +13,7 @@
 
         public Role? Role { get; set; }
 
-        // Quan he
+        // relation
         public ICollection<Card> Cards { get; set; } = new List<Card>();
         public ICollection<Cart> Carts { get; set; } = new List<Cart>();
     }

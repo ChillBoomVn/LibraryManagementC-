@@ -158,7 +158,7 @@ namespace WPF_SERVER.Services
                     existing.YearPublished = incoming.YearPublished;
                     existing.CategoryID = incoming.CategoryID;
                     existing.Quantity = incoming.Quantity;
-                    existing.Desctiption = incoming.Desctiption;
+                    existing.Description = incoming.Description;
                     existing.ImagePath = incoming.ImagePath;
 
                     _context.SaveChanges();

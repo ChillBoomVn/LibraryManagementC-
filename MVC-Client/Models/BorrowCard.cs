@@ -1,13 +1,13 @@
-﻿using System;
-using System.ComponentModel.DataAnnotations;
+﻿
+using MVC_Client.Models;
 using System.ComponentModel.DataAnnotations.Schema;
+using System.ComponentModel.DataAnnotations;
 
 namespace MVC_Client.Models
 {
     public class BorrowCard
     {
-        [Key]
-        public int BorrowID { get; set; }   
+        public int BorrowID { get; set; }
 
         [ForeignKey("Card")]
         public int CardID { get; set; }
@@ -25,5 +25,10 @@ namespace MVC_Client.Models
         // 🔹 Navigation Properties
         public Card Card { get; set; }
         public BookCopy BookCopy { get; set; }
+
+        public int BorrowCount {  get; set; }
+        public string BookTitle {  get; set; }
     }
 }
+
+

@@ -1,0 +1,197 @@
+﻿@model User
+
+@{
+    ViewData["Title"] = "Quản lý Profile";
+    Layout = "_AuthLayout";
+    ViewData["CssFile"] = "profile.css";
+}
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+<div class="profile-container">
+    <div class="profile-header d-flex justify-content-between align-items-center">
+    <div>
+        <h1>Xin chào, @Model.FullName</h1>
+        <p>Quản lý thông tin cá nhân và cài đặt tài khoản của bạn</p>
+    </div>
+    <div>
+        <a asp-controller="Home" asp-action="Index" class="btn" title="Quay lại trang quản lý">
+            <i class="fas fa-home"></i> Trang chủ
+        </a>
+    </div>
+</div>
+
+    <div class="profile-content">
+        <div class="sidebar">
+            <ul class="sidebar-menu">
+                <li>
+                    <a href="#" class="menu-link active" data-section="info">
+                        <i class="fas fa-user"></i>
+                        Thông tin cá nhân
+                    </a>
+                </li>
+                <li>
+                    <a href="#" class="menu-link" data-section="update">
+                        <i class="fas fa-edit"></i>
+                        Cập nhật thông tin
+                    </a>
+                </li>
+                <li>
+                    <a href="#" class="menu-link" data-section="password">
+                        <i class="fas fa-lock"></i>
+                        Đổi mật khẩu
+                    </a>
+                </li>
+            </ul>
+        </div>
+
+        <div class="main-content">
+            <!-- profile -->
+            <div id="info" class="section active">
+                <h2 class="section-title">Thông tin cá nhân</h2>
+                
+                <div class="info-card">
+                    <h3><i class="fas fa-id-card"></i> Thông tin tài khoản</h3>
+                    <div class="info-item">
+                        <span class="info-label">Họ và tên:</span>
+                        <span class="info-value">@Model.FullName</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="info-label">Email:</span>
+                        <span class="info-value">@Model.Email</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="info-label">Số điện thoại:</span>
+                        <span class="info-value">@(Model.Phone ?? "Chưa cập nhật")</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="info-label">Địa chỉ:</span>
+                        <span class="info-value">@(Model.Address ?? "Chưa cập nhật")</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="info-label">Ngày tạo tài khoản:</span>
+                        <span class="info-value">@Model.CreatedAt.ToString("dd/MM/yyyy")</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- update profile -->
+            <div id="update" class="section">
+                <h2 class="section-title">Cập nhật thông tin</h2>
+                
+                @if (TempData["SuccessMessage"] != null)
+                {
+                    <div class="alert alert-success">
+                        <i class="fas fa-check-circle"></i> @TempData["SuccessMessage"]
+                    </div>
+                }
+
+                <form asp-action="UpdateProfile" asp-controller="Users" method="post">
+                    @Html.AntiForgeryToken()
+                    <input type="hidden" asp-for="UserID" />
+                    
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label asp-for="FullName">Họ và tên <span style="color: red;">*</span></label>
+                            <input asp-for="FullName" class="form-control" required />
+                            <span asp-validation-for="FullName" class="text-danger"></span>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label asp-for="Email">Email <span style="color: red;">*</span></label>
+                            <input asp-for="Email" type="email" class="form-control" required />
+                            <span asp-validation-for="Email" class="text-danger"></span>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label asp-for="Phone">Số điện thoại</label>
+                            <input asp-for="Phone" type="tel" class="form-control" />
+                            <span asp-validation-for="Phone" class="text-danger"></span>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label asp-for="Address">Địa chỉ</label>
+                            <input asp-for="Address" class="form-control" />
+                            <span asp-validation-for="Address" class="text-danger"></span>
+                        </div>
+                    </div>
+
+                    <div style="margin-top: 30px;">
+                        <button type="submit" class="btn-primary">
+                            <i class="fas fa-save"></i> Lưu thay đổi
+                        </button>
+                        <button type="reset" class="btn-secondary">
+                            <i class="fas fa-undo"></i> Hủy
+                        </button>
+                    </div>
+                </form>
+            </div>
+
+            <!-- Change pass -->
+            <div id="password" class="section">
+                <h2 class="section-title">Đổi mật khẩu</h2>
+                
+                @if (TempData["PasswordSuccess"] != null)
+                {
+                    <div class="alert alert-success">
+                        <i class="fas fa-check-circle"></i> @TempData["PasswordSuccess"]
+                    </div>
+                }
+
+                <form asp-action="ChangePassword" asp-controller="Account" method="post">
+                    @Html.AntiForgeryToken()
+                    
+                    <div class="form-group">
+                        <label for="CurrentPassword">Mật khẩu hiện tại <span style="color: red;">*</span></label>
+                        <input type="password" id="CurrentPassword" name="CurrentPassword" class="form-control" required />
+                    </div>
+
+                    <div class="form-group">
+                        <label for="NewPassword">Mật khẩu mới <span style="color: red;">*</span></label>
+                        <input type="password" id="NewPassword" name="NewPassword" class="form-control" required />
+                    </div>
+
+                    <div class="form-group">
+                        <label for="ConfirmPassword">Xác nhận mật khẩu mới <span style="color: red;">*</span></label>
+                        <input type="password" id="ConfirmPassword" name="ConfirmPassword" class="form-control" required />
+                    </div>
+
+                    <div style="margin-top: 30px;">
+                        <button type="submit" class="btn-primary">
+                            <i class="fas fa-key"></i> Đổi mật khẩu
+                        </button>
+                        <button type="reset" class="btn-secondary">
+                            <i class="fas fa-undo"></i> Hủy
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+    const menuLinks = document.querySelectorAll('.menu-link');
+    const sections = document.querySelectorAll('.section');
+    
+    menuLinks.forEach(link => {
+        link.addEventListener('click', function (e) {
+            e.preventDefault();
+            
+            // Remove active class from all links and sections
+            menuLinks.forEach(l => l.classList.remove('active'));
+            sections.forEach(s => s.classList.remove('active'));
+            
+            // Add active class to clicked link
+            this.classList.add('active');
+            
+            // Show corresponding section
+            const sectionId = this.getAttribute('data-section');
+            document.getElementById(sectionId).classList.add('active');
+        });
+    });
+});
+</script>

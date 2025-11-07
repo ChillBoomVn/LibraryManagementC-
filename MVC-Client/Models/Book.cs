@@ -15,6 +15,7 @@
         public string Status { get; set; } = null!;
         public string? Description { get; set; }
         public string? ImagePath { get; set; }  
+
         //public ICollection<BorrowCard> BorrowCards { get; set; } = new List<BorrowCard>();
         //public ICollection<CartItem> CartItems { get; set; } = new List<CartItem>();
     }

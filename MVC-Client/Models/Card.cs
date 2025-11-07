@@ -1,4 +1,6 @@
-﻿namespace MVC_Client.Models
+﻿
+
+namespace MVC_Client.Models
 {
     public class Card
     {
@@ -10,6 +12,6 @@
 
         // Quan hệ
         public User User { get; set; } = null!;
-        public ICollection<BorrowCard> BorrowCards { get; set; } = new List<BorrowCard>();
+        public ICollection<BorrowCard> BorrowCards { get; set; }
     }
 }
