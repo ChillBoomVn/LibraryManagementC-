@@ -15,14 +15,12 @@ namespace MVC_Client.Controllers
         {
             _tcpClient = new TcpClientService();
         }
-        //GET data
         [HttpGet]
         public IActionResult Login()
         {
             return View();
         }
 
-        //POST data
         [HttpPost]
         public async Task<IActionResult> Login(LoginViewModel model)
         {
@@ -40,7 +38,7 @@ namespace MVC_Client.Controllers
                         int userId = int.Parse(parts[2]);
                         int roleId = int.Parse(parts[3]);
 
-                        // save info to Session
+
                         HttpContext.Session.SetString("AuthToken", token);
                         HttpContext.Session.SetInt32("UserId", userId);
                         HttpContext.Session.SetInt32("RoleId", roleId);
@@ -49,9 +47,9 @@ namespace MVC_Client.Controllers
                         return roleId switch
                         {
                             1 => RedirectToAction("Index", "Users"),
-                            2 => RedirectToAction("Index", "Manager"),
+                            2 => RedirectToAction("Index", "Home"),
                             3 => RedirectToAction("Index", "Librarian"),
-                            4 => RedirectToAction("Index", "Accountant"),
+                            4 => RedirectToAction("Index", "Home"),
                             5 => RedirectToAction("Index", "Home"),
                             _ => RedirectToAction("Index", "Home")        // Default
                         };
