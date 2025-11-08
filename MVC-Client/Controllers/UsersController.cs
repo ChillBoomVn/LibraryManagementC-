@@ -15,12 +15,14 @@ namespace MVC_Client.Controllers
         {
             _tcpClient = new TcpClientService();
         }
+        //GET data
         [HttpGet]
         public IActionResult Login()
         {
             return View();
         }
 
+        //POST data
         [HttpPost]
         public async Task<IActionResult> Login(LoginViewModel model)
         {
@@ -38,7 +40,7 @@ namespace MVC_Client.Controllers
                         int userId = int.Parse(parts[2]);
                         int roleId = int.Parse(parts[3]);
 
-
+                        // save info to Session
                         HttpContext.Session.SetString("AuthToken", token);
                         HttpContext.Session.SetInt32("UserId", userId);
                         HttpContext.Session.SetInt32("RoleId", roleId);

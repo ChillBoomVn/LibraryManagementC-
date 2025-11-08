@@ -6,7 +6,6 @@ using MVC_Client.Services;
 namespace MVC_Client.Controllers
 {
     public class AccountantController : BaseController
-
     {
         private readonly TcpClientService _tcpClient;
 
@@ -21,14 +20,12 @@ namespace MVC_Client.Controllers
         }
 
 
-
         public async Task<IActionResult> Fees(string? searchName, string? dateType,DateTime? startDate, DateTime? endDate, int page = 1)
         {
             int pageSize = 5;
 
             // --- Request 1: Lấy danh sách BorrowCard (phân trang) ---
             string listRequest = $"ACCOUNTANT|GET_FEES|searchName={searchName}|dateType={dateType}|startDate={startDate:yyyy-MM-dd}|endDate={endDate:yyyy-MM-dd}|page={page}|pageSize={pageSize}";
-
             string listResponse = await _tcpClient.SendRequestAsync(listRequest);
 
             if (listResponse.StartsWith("ERROR"))
@@ -57,10 +54,8 @@ namespace MVC_Client.Controllers
                 return View(new List<BorrowCard>());
             }
 
-
             // --- Request 2: Lấy dữ liệu thống kê toàn bộ ---
             string statsRequest = $"ACCOUNTANT|GET_FEES_STATS";
-
             string statsResponse = await _tcpClient.SendRequestAsync(statsRequest);
 
             if (!statsResponse.StartsWith("ERROR"))
@@ -74,6 +69,7 @@ namespace MVC_Client.Controllers
                             new JsonSerializerOptions { PropertyNameCaseInsensitive = true }
                         );
 
+                        // Tính toán thống kê
                         var borrowCountByCustomer = allData
                             .GroupBy(b => b.Card?.User?.FullName ?? "Không xác định")
                             .Select(g => new
@@ -87,7 +83,7 @@ namespace MVC_Client.Controllers
                         int overdueCount = allData.Count(b => b.Status.Equals("Overdue", StringComparison.OrdinalIgnoreCase));
                         int returnedCount = allData.Count(b => b.Status.Equals("Returned", StringComparison.OrdinalIgnoreCase));
 
-
+                        // Gửi dữ liệu sang View
                         ViewBag.CustomerNames = borrowCountByCustomer.Select(x => x.Customer).ToList();
                         ViewBag.BorrowCounts = borrowCountByCustomer.Select(x => x.BorrowCount).ToList();
                         ViewBag.BorrowedCount = borrowedCount;
@@ -105,7 +101,6 @@ namespace MVC_Client.Controllers
                 ViewBag.ErrorStats = statsResponse;
             }
 
-
             ViewData["DateType"] = dateType;
             ViewData["TotalPages"] = totalPages;
             ViewData["CurrentPage"] = page;
@@ -119,14 +114,12 @@ namespace MVC_Client.Controllers
 
 
         public async Task<IActionResult> Penalties(string? searchName, string? searchBook, string? status, string? dateType,DateTime? startDate, DateTime? endDate, int page = 1)
-
         {
 
             int pageSize = 5;
 
             string request =
                 $"ACCOUNTANT|GET_PENALTY|searchName={searchName}|searchBook={searchBook}|status={status}|dateType={dateType}|startDate={startDate:yyyy-MM-dd}|endDate={endDate:yyyy-MM-dd}|page={page}|pageSize={pageSize}";
-
 
             string response = await _tcpClient.SendRequestAsync(request);
             Console.WriteLine($"Response from server: {response}");
@@ -150,7 +143,6 @@ namespace MVC_Client.Controllers
                     ) ?? new List<BorrowCard>();
 
 
-
                     var penalties = new Dictionary<int, double>();
                     foreach (var b in data)
                     {
@@ -164,14 +156,11 @@ namespace MVC_Client.Controllers
                     }
 
                     ViewBag.Penalties = penalties;
-
                     ViewData["TotalPages"] = totalPages;
                     ViewData["CurrentPage"] = page;
                     ViewData["SearchName"] = searchName;
                     ViewData["SearchBook"] = searchBook;
-
                     ViewData["DateType"] = dateType;
-
                     ViewData["Status"] = status;
                     ViewData["StartDate"] = startDate?.ToString("yyyy-MM-dd");
                     ViewData["EndDate"] = endDate?.ToString("yyyy-MM-dd");

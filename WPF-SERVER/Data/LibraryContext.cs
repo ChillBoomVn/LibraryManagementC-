@@ -196,7 +196,6 @@ namespace WPF_SERVER.Data
 
             // Categories
             modelBuilder.Entity<Category>().HasData(
-
                 new Category { CategoryID = 1, CategoryName = "Lập trình", ImagePath = "https://tse2.mm.bing.net/th/id/OIP.m52vYhJ2jVlcpEVv2Oz8xQHaEj?pid=Api&P=0&h=180" },
                 new Category { CategoryID = 2, CategoryName = "Tiểu thuyết", ImagePath = "https://tse3.mm.bing.net/th/id/OIP.a5VhtvyWiR2sLT3GbH8kZgHaGj?pid=Api&P=0&h=180" },
                 new Category { CategoryID = 3, CategoryName = "Kinh tế", ImagePath = "https://tse2.mm.bing.net/th/id/OIP.7VWeaI11faKkRpFZf5SjbgHaHa?pid=Api&P=0&h=180" },
@@ -373,7 +372,6 @@ namespace WPF_SERVER.Data
 
             modelBuilder.Entity<BorrowCard>().HasData(
 
-
     new BorrowCard { BorrowID = 1, CardID = 1, CopyID = 231, BorrowDate = new DateTime(2024, 11, 1), DueDate = new DateTime(2024, 12, 1), ReturnDate = new DateTime(2024, 12, 10), Status = "Pending" },
     new BorrowCard { BorrowID = 2, CardID = 2, CopyID = 56, BorrowDate = new DateTime(2024, 11, 5), DueDate = new DateTime(2024, 12, 5), ReturnDate = new DateTime(2024, 12, 5), Status = "Pending" },
     new BorrowCard { BorrowID = 3, CardID = 3, CopyID = 421, BorrowDate = new DateTime(2024, 12, 1), DueDate = new DateTime(2025, 1, 1), ReturnDate = new DateTime(2025, 1, 10), Status = "Pending" },
@@ -385,7 +383,6 @@ namespace WPF_SERVER.Data
     new BorrowCard { BorrowID = 8, CardID = 8, CopyID = 455, BorrowDate = new DateTime(2025, 1, 20), DueDate = new DateTime(2025, 2, 20), ReturnDate = new DateTime(2025, 2, 15), Status = "Pending" },
     new BorrowCard { BorrowID = 9, CardID = 9, CopyID = 22, BorrowDate = new DateTime(2025, 2, 1), DueDate = new DateTime(2025, 3, 1), ReturnDate = new DateTime(2025, 3, 15), Status = "Pending" },
     new BorrowCard { BorrowID = 10, CardID = 10, CopyID = 340, BorrowDate = new DateTime(2025, 2, 15), DueDate = new DateTime(2025, 3, 15), ReturnDate = new DateTime(2025, 3, 20), Status = "Pending" },
-
 
     new BorrowCard { BorrowID = 11, CardID = 11, CopyID = 480, BorrowDate = new DateTime(2025, 2, 20), DueDate = new DateTime(2025, 3, 20), ReturnDate = new DateTime(2025, 3, 20), Status = "Returned" },
     new BorrowCard { BorrowID = 12, CardID = 12, CopyID = 129, BorrowDate = new DateTime(2025, 3, 1), DueDate = new DateTime(2025, 4, 1), ReturnDate = new DateTime(2025, 4, 10), Status = "Returned" },
@@ -426,7 +423,6 @@ namespace WPF_SERVER.Data
     new BorrowCard { BorrowID = 41, CardID = 41, CopyID = 490, BorrowDate = new DateTime(2025, 9, 15), DueDate = new DateTime(2025, 10, 15), ReturnDate = null, Status = "Overdue" },
     new BorrowCard { BorrowID = 42, CardID = 42, CopyID = 360, BorrowDate = new DateTime(2025, 10, 1), DueDate = new DateTime(2025, 11, 1), ReturnDate = null, Status = "Borrowed" },
     new BorrowCard { BorrowID = 43, CardID = 43, CopyID = 11, BorrowDate = new DateTime(2025, 10, 15), DueDate = new DateTime(2025, 11, 15), ReturnDate = null, Status = "Borrowed" },
-
     new BorrowCard { BorrowID = 44, CardID = 1, CopyID = 102, BorrowDate = new DateTime(2024, 11, 10), DueDate = new DateTime(2024, 12, 10), ReturnDate = new DateTime(2024, 12, 15), Status = "Denied" },
     new BorrowCard { BorrowID = 45, CardID = 2, CopyID = 399, BorrowDate = new DateTime(2024, 11, 20), DueDate = new DateTime(2024, 12, 20), ReturnDate = new DateTime(2024, 12, 28), Status = "Denied" },
 
@@ -435,7 +431,6 @@ namespace WPF_SERVER.Data
     new BorrowCard { BorrowID = 48, CardID = 5, CopyID = 511, BorrowDate = new DateTime(2025, 2, 10), DueDate = new DateTime(2025, 3, 10), ReturnDate = new DateTime(2025, 3, 20), Status = "Denied" },
     new BorrowCard { BorrowID = 49, CardID = 6, CopyID = 55, BorrowDate = new DateTime(2025, 3, 15), DueDate = new DateTime(2025, 4, 15), ReturnDate = new DateTime(2025, 4, 10), Status = "Denied" },
     new BorrowCard { BorrowID = 50, CardID = 7, CopyID = 320, BorrowDate = new DateTime(2025, 4, 10), DueDate = new DateTime(2025, 5, 10), ReturnDate = new DateTime(2025, 5, 18), Status = "Denied" },
-
 
     new BorrowCard { BorrowID = 51, CardID = 41, CopyID = 500, BorrowDate = new DateTime(2024, 11, 20), DueDate = new DateTime(2024, 12, 20), ReturnDate = null, Status = "Overdue" },
     new BorrowCard { BorrowID = 52, CardID = 42, CopyID = 377, BorrowDate = new DateTime(2024, 12, 28), DueDate = new DateTime(2025, 1, 28), ReturnDate = null, Status = "Overdue" },
@@ -450,10 +445,8 @@ namespace WPF_SERVER.Data
     new BorrowCard { BorrowID = 60, CardID = 13, CopyID = 555, BorrowDate = new DateTime(2025, 9, 1), DueDate = new DateTime(2025, 9, 30), ReturnDate = null, Status = "Overdue" },
 
     new BorrowCard { BorrowID = 61, CardID = 14, CopyID = 125, BorrowDate = new DateTime(2025, 10, 1), DueDate = new DateTime(2025, 10, 30), ReturnDate = null, Status = "Overdue" },
-
     new BorrowCard { BorrowID = 62, CardID = 15, CopyID = 143, BorrowDate = new DateTime(2025, 1, 25), DueDate = new DateTime(2025, 2, 25), ReturnDate = new DateTime(2025, 2, 28), Status = "Denied" },
     new BorrowCard { BorrowID = 63, CardID = 16, CopyID = 405, BorrowDate = new DateTime(2025, 4, 20), DueDate = new DateTime(2025, 5, 20), ReturnDate = new DateTime(2025, 5, 21), Status = "Denied" },
-
     new BorrowCard { BorrowID = 64, CardID = 17, CopyID = 115, BorrowDate = new DateTime(2025, 5, 25), DueDate = new DateTime(2025, 6, 25), ReturnDate = new DateTime(2025, 7, 5), Status = "Returned" },
     new BorrowCard { BorrowID = 65, CardID = 18, CopyID = 350, BorrowDate = new DateTime(2025, 6, 5), DueDate = new DateTime(2025, 7, 5), ReturnDate = new DateTime(2025, 7, 5), Status = "Returned" },
 
@@ -464,7 +457,6 @@ namespace WPF_SERVER.Data
     new BorrowCard { BorrowID = 70, CardID = 23, CopyID = 51, BorrowDate = new DateTime(2025, 9, 1), DueDate = new DateTime(2025, 10, 1), ReturnDate = new DateTime(2025, 10, 5), Status = "Returned" },
 
     new BorrowCard { BorrowID = 71, CardID = 24, CopyID = 15, BorrowDate = new DateTime(2025, 10, 10), DueDate = new DateTime(2025, 11, 10), ReturnDate = new DateTime(2025, 11, 5), Status = "Returned" },
-
     new BorrowCard { BorrowID = 72, CardID = 25, CopyID = 20, BorrowDate = new DateTime(2024, 11, 25), DueDate = new DateTime(2024, 12, 25), ReturnDate = new DateTime(2025, 1, 1), Status = "Borrowed" },
     new BorrowCard { BorrowID = 73, CardID = 26, CopyID = 576, BorrowDate = new DateTime(2024, 12, 1), DueDate = new DateTime(2024, 12, 30), ReturnDate = null, Status = "Overdue" },
     new BorrowCard { BorrowID = 74, CardID = 27, CopyID = 1, BorrowDate = new DateTime(2025, 1, 5), DueDate = new DateTime(2025, 1, 25), ReturnDate = null, Status = "Borrowed" },
@@ -473,7 +465,6 @@ namespace WPF_SERVER.Data
     new BorrowCard { BorrowID = 76, CardID = 29, CopyID = 300, BorrowDate = new DateTime(2025, 4, 10), DueDate = new DateTime(2025, 5, 10), ReturnDate = null, Status = "Borrowed" },
     new BorrowCard { BorrowID = 77, CardID = 30, CopyID = 2, BorrowDate = new DateTime(2025, 6, 15), DueDate = new DateTime(2025, 7, 15), ReturnDate = null, Status = "Borrowed" },
     new BorrowCard { BorrowID = 78, CardID = 31, CopyID = 404, BorrowDate = new DateTime(2025, 8, 10), DueDate = new DateTime(2025, 9, 10), ReturnDate = null, Status = "Borrowed" },
-
     new BorrowCard { BorrowID = 79, CardID = 32, CopyID = 3, BorrowDate = new DateTime(2025, 10, 20), DueDate = new DateTime(2025, 11, 20), ReturnDate = null, Status = "Borrowed" },
     new BorrowCard { BorrowID = 80, CardID = 33, CopyID = 575, BorrowDate = new DateTime(2025, 10, 25), DueDate = new DateTime(2025, 11, 25), ReturnDate = null, Status = "Borrowed" }
             );

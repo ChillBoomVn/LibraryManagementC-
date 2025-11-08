@@ -1,4 +1,3 @@
-
 ﻿
 using MVC_Client.Models;
 using System.ComponentModel.DataAnnotations.Schema;
@@ -27,10 +26,8 @@ namespace MVC_Client.Models
         public Card Card { get; set; }
         public BookCopy BookCopy { get; set; }
 
-
         public int BorrowCount {  get; set; }
         public string BookTitle {  get; set; }
-
     }
 }
 
