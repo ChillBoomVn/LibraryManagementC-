@@ -49,9 +49,9 @@ namespace MVC_Client.Controllers
                         return roleId switch
                         {
                             1 => RedirectToAction("Index", "Users"),
-                            2 => RedirectToAction("Index", "Home"),
+                            2 => RedirectToAction("Index", "Manager"),
                             3 => RedirectToAction("Index", "Librarian"),
-                            4 => RedirectToAction("Index", "Home"),
+                            4 => RedirectToAction("Index", "Accountant"),
                             5 => RedirectToAction("Index", "Home"),
                             _ => RedirectToAction("Index", "Home")        // Default
                         };
