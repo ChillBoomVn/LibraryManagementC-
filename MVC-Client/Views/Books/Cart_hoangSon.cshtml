@@ -19,6 +19,24 @@
 <section class="py-5" style="background-color:#f8fafc;">
     <div class="container">
         <div class="mx-auto card shadow-lg border-0 rounded-4 overflow-hidden p-4" style="max-width: 1200px; background-color:#fff;">
+            <!-- 🔔 Hiển thị thông báo -->
+            @if (TempData["Message"] != null)
+            {
+                var msg = TempData["Message"].ToString();
+                var isError = msg.Contains("❌") || msg.Contains("❗");
+                <div class="alert @(isError ? "alert-danger" : "alert-success") text-center fw-semibold rounded-pill py-2 mb-4 shadow-sm">
+                    @msg
+                </div>
+            }
+            @if (TempData["Message"]?.ToString()?.Contains("chưa có thẻ") == true)
+            {
+                <form asp-controller="Cards" asp-action="CreateCard" method="post" class="text-center mt-2">
+                    <button type="submit" class="btn btn-warning rounded-pill px-4">
+                        <i class="bi bi-credit-card"></i> Tạo thẻ mượn mới
+                    </button>
+                </form>
+            }
+
             @if (Model != null && Model.Any())
             {
                 <table class="table table-hover align-middle text-center mb-0">
@@ -36,9 +54,10 @@
                             <tr>
                                 <td>
                                     <div class="img-wrapper d-flex justify-content-center align-items-center bg-light" style="width:80px; height:110px; overflow:hidden; border-radius:4px;">
-                                        <img src="@(string.IsNullOrEmpty(item.ImagePath) ? Url.Content("~/Static/img/book/default.jpg") : Url.Content("~/" + item.ImagePath))"
-                                             alt="@item.Title"
-                                             style="max-width:100%; max-height:100%; object-fit:contain;" />
+                                       <img src="@(string.IsNullOrEmpty(item.ImagePath)? Url.Content("~/Static/img/book/default.jpg"): item.ImagePath)"
+                                     class="book-img img-fluid"
+                                     alt="@item.Title"
+                                     style="max-width:100%; max-height:100%; object-fit:contain;" />
                                     </div>
                                 </td>
 

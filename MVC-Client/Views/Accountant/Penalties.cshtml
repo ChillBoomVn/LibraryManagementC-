@@ -1,293 +1,293 @@
-﻿@* ﻿@model IEnumerable<MVC_Client.Models.BorrowCard> *@
+@model IEnumerable<MVC_Client.Models.BorrowCard>
 
-@* @{ *@
-@*     ViewData["Title"] = "Quản lý tiền phạt"; *@
-@*     Layout = "~/Views/Accountant/_AccountantLayout.cshtml"; *@
+@{
+    ViewData["Title"] = "Quản lý tiền phạt";
+    Layout = "~/Views/Accountant/_AccountantLayout.cshtml";
 
-@*     int pageSize = ViewData["PageSize"] != null ? Convert.ToInt32(ViewData["PageSize"]) : 5; *@
-@*     int currentPage = ViewData["CurrentPage"] != null ? (int)ViewData["CurrentPage"] : 1; *@
-@*     int totalPages = ViewData["TotalPages"] != null ? (int)ViewData["TotalPages"] : 1; *@
-@*     var penalties = ViewBag.Penalties as Dictionary<int, double>; *@
-@*     int index = (currentPage - 1) * pageSize + 1; *@
+    int pageSize = ViewData["PageSize"] != null ? Convert.ToInt32(ViewData["PageSize"]) : 5;
+    int currentPage = ViewData["CurrentPage"] != null ? (int)ViewData["CurrentPage"] : 1;
+    int totalPages = ViewData["TotalPages"] != null ? (int)ViewData["TotalPages"] : 1;
+    var penalties = ViewBag.Penalties as Dictionary<int, double>;
+    int index = (currentPage - 1) * pageSize + 1;
 
-@* } *@
-@* <style> *@
-@*     .fines-dashboard { *@
-@*         background: linear-gradient(135deg, #fff5f5, #ffeaea); *@
-@*         padding: 2rem; *@
-@*         border-radius: 12px; *@
-@*     } *@
+}
+<style>
+    .fines-dashboard {
+        background: linear-gradient(135deg, #fff5f5, #ffeaea);
+        padding: 2rem;
+        border-radius: 12px;
+    }
 
-@*     .header-title { *@
-@*         display: flex; *@
-@*         justify-content: space-between; *@
-@*         align-items: center; *@
-@*         margin-bottom: 2rem; *@
-@*     } *@
+    .header-title {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 2rem;
+    }
 
-@*         .header-title h2 { *@
-@*             color: #d63031; *@
-@*             font-weight: 800; *@
-@*         } *@
+        .header-title h2 {
+            color: #d63031;
+            font-weight: 800;
+        }
 
-@*     .btn-add { *@
-@*         background: linear-gradient(45deg, #e74c3c, #ff7675); *@
-@*         border: none; *@
-@*         color: white; *@
-@*         padding: 10px 20px; *@
-@*         border-radius: 8px; *@
-@*         transition: 0.2s; *@
-@*     } *@
+    .btn-add {
+        background: linear-gradient(45deg, #e74c3c, #ff7675);
+        border: none;
+        color: white;
+        padding: 10px 20px;
+        border-radius: 8px;
+        transition: 0.2s;
+    }
 
-@*         .btn-add:hover { *@
-@*             transform: translateY(-2px); *@
-@*             box-shadow: 0 4px 10px rgba(231, 76, 60, 0.4); *@
-@*         } *@
+        .btn-add:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 10px rgba(231, 76, 60, 0.4);
+        }
 
-@*     /* Card và form */ *@
-@*     .card { *@
-@*         border: none; *@
-@*         border-radius: 12px; *@
-@*         box-shadow: 0 2px 8px rgba(0,0,0,0.08); *@
-@*     } *@
+    /* Card và form */
+    .card {
+        border: none;
+        border-radius: 12px;
+        box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    }
 
-@*     .card-header { *@
-@*         background: #e74c3c; *@
-@*         color: white; *@
-@*         font-weight: 600; *@
-@*         padding: 10px 16px; *@
-@*         border-top-left-radius: 12px; *@
-@*         border-top-right-radius: 12px; *@
-@*     } *@
+    .card-header {
+        background: #e74c3c;
+        color: white;
+        font-weight: 600;
+        padding: 10px 16px;
+        border-top-left-radius: 12px;
+        border-top-right-radius: 12px;
+    }
 
-@*     .form-label { *@
-@*         font-weight: 600; *@
-@*     } *@
+    .form-label {
+        font-weight: 600;
+    }
 
-@*     /* Table */ *@
-@*     table.table { *@
-@*         border-radius: 10px; *@
-@*         overflow: hidden; *@
-@*     } *@
+    /* Table */
+    table.table {
+        border-radius: 10px;
+        overflow: hidden;
+    }
 
-@*     thead { *@
-@*         background-color: #fab1a0; *@
-@*         color: #2d3436; *@
-@*         font-weight: 600; *@
-@*     } *@
+    thead {
+        background-color: #fab1a0;
+        color: #2d3436;
+        font-weight: 600;
+    }
 
-@*     tbody tr:hover { *@
-@*         background-color: #fff0f0; *@
-@*     } *@
+    tbody tr:hover {
+        background-color: #fff0f0;
+    }
 
-@*     /* Nút hành động */ *@
-@*     .btn-sm { *@
-@*         border-radius: 6px; *@
-@*         padding: 3px 10px; *@
-@*     } *@
+    /* Nút hành động */
+    .btn-sm {
+        border-radius: 6px;
+        padding: 3px 10px;
+    }
 
-@*     .btn-edit { *@
-@*         color: #0984e3; *@
-@*         border: 1px solid #0984e3; *@
-@*     } *@
+    .btn-edit {
+        color: #0984e3;
+        border: 1px solid #0984e3;
+    }
 
-@*     .btn-delete { *@
-@*         color: #d63031; *@
-@*         border: 1px solid #d63031; *@
-@*     } *@
+    .btn-delete {
+        color: #d63031;
+        border: 1px solid #d63031;
+    }
 
-@*     .btn-edit:hover { *@
-@*         background: #0984e3; *@
-@*         color: white; *@
-@*     } *@
+    .btn-edit:hover {
+        background: #0984e3;
+        color: white;
+    }
 
-@*     .btn-delete:hover { *@
-@*         background: #d63031; *@
-@*         color: white; *@
-@*     } *@
+    .btn-delete:hover {
+        background: #d63031;
+        color: white;
+    }
 
-@* </style> *@
+</style>
 
-@* <div class="fines-dashboard"> *@
-@*     <div class="header-title"> *@
-@*         <h2>⚖️ Quản lý tiền phạt</h2> *@
-@*     </div> *@
+<div class="fines-dashboard">
+    <div class="header-title">
+        <h2>⚖️ Quản lý tiền phạt</h2>
+    </div>
 
-@*     <!-- Bộ lọc --> *@
-@*     <div class="card mb-4 shadow-sm border-0"> *@
-@*         <div class="card-body"> *@
-@*             <form method="get" class="row g-3 align-items-end"> *@
+    <!-- Bộ lọc -->
+    <div class="card mb-4 shadow-sm border-0">
+        <div class="card-body">
+            <form method="get" class="row g-3 align-items-end">
 
-@*                 <div class="col-md-3"> *@
-@*                     <label class="form-label fw-semibold">Tên khách hàng</label> *@
-@*                     <input type="text" name="searchName" class="form-control" *@
-@*                            placeholder="Nhập tên..." value="@ViewData["SearchName"]" /> *@
-@*                 </div> *@
+                <div class="col-md-3">
+                    <label class="form-label fw-semibold">Tên khách hàng</label>
+                    <input type="text" name="searchName" class="form-control"
+                           placeholder="Nhập tên..." value="@ViewData["SearchName"]" />
+                </div>
 
-@*                 <div class="col-md-3"> *@
-@*                     <label class="form-label fw-semibold">Tên sách</label> *@
-@*                     <input type="text" name="searchBook" class="form-control" *@
-@*                            placeholder="Nhập tên sách..." value="@ViewData["SearchBook"]" /> *@
-@*                 </div> *@
+                <div class="col-md-3">
+                    <label class="form-label fw-semibold">Tên sách</label>
+                    <input type="text" name="searchBook" class="form-control"
+                           placeholder="Nhập tên sách..." value="@ViewData["SearchBook"]" />
+                </div>
 
-@*                 <div class="col-md-2"> *@
-@*                     <label class="form-label fw-semibold">Loại ngày</label> *@
-@*                     <select name="dateType" class="form-select"> *@
-@*                         <option value="borrow" selected="@("borrow".Equals(ViewData["DateType"]))">Ngày mượn</option> *@
-@*                         <option value="return" selected="@("return".Equals(ViewData["DateType"]))">Ngày trả</option> *@
-@*                     </select> *@
-@*                 </div> *@
+                <div class="col-md-2">
+                    <label class="form-label fw-semibold">Loại ngày</label>
+                    <select name="dateType" class="form-select">
+                        <option value="borrow" selected="@("borrow".Equals(ViewData["DateType"]))">Ngày mượn</option>
+                        <option value="return" selected="@("return".Equals(ViewData["DateType"]))">Ngày trả</option>
+                    </select>
+                </div>
 
-@*                 <div class="col-md-2"> *@
-@*                     <label class="form-label fw-semibold">Từ ngày</label> *@
-@*                     <input type="date" name="startDate" class="form-control" *@
-@*                            value="@ViewData["StartDate"]" /> *@
-@*                 </div> *@
+                <div class="col-md-2">
+                    <label class="form-label fw-semibold">Từ ngày</label>
+                    <input type="date" name="startDate" class="form-control"
+                           value="@ViewData["StartDate"]" />
+                </div>
 
-@*                 <div class="col-md-2"> *@
-@*                     <label class="form-label fw-semibold">Đến ngày</label> *@
-@*                     <input type="date" name="endDate" class="form-control" *@
-@*                            value="@ViewData["EndDate"]" /> *@
-@*                 </div> *@
+                <div class="col-md-2">
+                    <label class="form-label fw-semibold">Đến ngày</label>
+                    <input type="date" name="endDate" class="form-control"
+                           value="@ViewData["EndDate"]" />
+                </div>
 
-@*                 <div class="col-md-2"> *@
-@*                     <label class="form-label fw-semibold">Trạng thái</label> *@
-@*                     <select name="status" class="form-select"> *@
-@*                         <option value="">-- Tất cả --</option> *@
-@*                         <option value="Borrowed" selected="@("Borrowed".Equals(ViewData["Status"]))">Đang mượn</option> *@
-@*                         <option value="Returned" selected="@("Returned".Equals(ViewData["Status"]))">Đã trả</option> *@
-@*                         <option value="Overdue" selected="@("Overdue".Equals(ViewData["Status"]))">Quá hạn</option> *@
-@*                     </select> *@
-@*                 </div> *@
+                <div class="col-md-2">
+                    <label class="form-label fw-semibold">Trạng thái</label>
+                    <select name="status" class="form-select">
+                        <option value="">-- Tất cả --</option>
+                        <option value="Borrowed" selected="@("Borrowed".Equals(ViewData["Status"]))">Đang mượn</option>
+                        <option value="Returned" selected="@("Returned".Equals(ViewData["Status"]))">Đã trả</option>
+                        <option value="Overdue" selected="@("Overdue".Equals(ViewData["Status"]))">Quá hạn</option>
+                    </select>
+                </div>
 
-@*                 <div class="col-md-3 d-flex justify-content-between align-items-end gap-2"> *@
-@*                     <button type="submit" class="btn btn-danger flex-fill"> *@
-@*                         🔍 Tìm kiếm *@
-@*                     </button> *@
-@*                     <a href="@Url.Action("Penalties", "Accountant")" class="btn btn-secondary flex-fill"> *@
-@*                         🔄 Reset *@
-@*                     </a> *@
-@*                 </div> *@
+                <div class="col-md-3 d-flex justify-content-between align-items-end gap-2">
+                    <button type="submit" class="btn btn-danger flex-fill">
+                        🔍 Tìm kiếm
+                    </button>
+                    <a href="@Url.Action("Penalties", "Accountant")" class="btn btn-secondary flex-fill">
+                        🔄 Reset
+                    </a>
+                </div>
 
-@*             </form> *@
-@*         </div> *@
-@*     </div> *@
-@*     <div class="card"> *@
-@*         <div class="card-header">Danh sách tiền phạt</div> *@
-@*         <div class="card-body p-0"> *@
-@*             <table class="table table-striped text-center mb-0"> *@
-@*                 <thead> *@
-@*                     <tr> *@
-@*                         <th>#</th> *@
-@*                         <th>Tên khách hàng</th> *@
-@*                         <th>Tên sách</th> *@
-@*                         <th>Ngày mượn</th> *@
-@*                         <th>Ngày hẹn trả</th> *@
-@*                         <th>Ngày trả</th> *@
-@*                         <th>Trạng thái</th> *@
-@*                         <th>Tiền phạt</th> *@
-@*                     </tr> *@
-@*                 </thead> *@
-@*                 <tbody> *@
-@*                     @if (Model != null && Model.Any()) *@
-@*                     { *@
+            </form>
+        </div>
+    </div>
+    <div class="card">
+        <div class="card-header">Danh sách tiền phạt</div>
+        <div class="card-body p-0">
+            <table class="table table-striped text-center mb-0">
+                <thead>
+                    <tr>
+                        <th>#</th>
+                        <th>Tên khách hàng</th>
+                        <th>Tên sách</th>
+                        <th>Ngày mượn</th>
+                        <th>Ngày hẹn trả</th>
+                        <th>Ngày trả</th>
+                        <th>Trạng thái</th>
+                        <th>Tiền phạt</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @if (Model != null && Model.Any())
+                    {
 
-@*                         var today = DateTime.Today; *@
-@*                         foreach (var p in Model) *@
-@*                         { *@
-@*                             var penalty = penalties != null && penalties.ContainsKey(p.BorrowID) *@
-@*                             ? penalties[p.BorrowID] *@
-@*                             : 0; *@
+                        var today = DateTime.Today;
+                        foreach (var p in Model)
+                        {
+                            var penalty = penalties != null && penalties.ContainsKey(p.BorrowID)
+                            ? penalties[p.BorrowID]
+                            : 0;
 
-@*                             int overdueDays = 0; *@
-@*                             if (p.Status == "Overdue") *@
-@*                             { *@
-@*                                 overdueDays = (int)(today - p.DueDate).TotalDays; *@
-@*                             } *@
+                            int overdueDays = 0;
+                            if (p.Status == "Overdue")
+                            {
+                                overdueDays = (int)(today - p.DueDate).TotalDays;
+                            }
 
-@*                             <tr> *@
-@*                                 <td>@index</td> *@
-@*                                 <td>@p.Card.User.FullName</td> *@
-@*                                 <td>@p.BookCopy.Book.Title</td> *@
-@*                                 <td>@p.BorrowDate.ToString("dd/MM/yyyy")</td> *@
-@*                                 <td>@p.DueDate.ToString("dd/MM/yyyy")</td> *@
-@*                                 <td> *@
-@*                                     @if (p.Status == "Returned") *@
-@*                                     { *@
-@*                                         @p.ReturnDate?.ToString("dd/MM/yyyy") *@
-@*                                     } *@
-@*                                     else if (p.Status == "Overdue") *@
-@*                                     { *@
-@*                                         <span class="text-danger fw-bold">QUÁ HẠN</span> *@
-@*                                     } *@
-@*                                     else *@
-@*                                     { *@
-@*                                         <span class="text-secondary fst-italic">Chưa trả</span> *@
-@*                                     } *@
-@*                                 </td> *@
-@*                                 <td> *@
-@*                                     @if (p.Status == "Returned") *@
-@*                                     { *@
-@*                                         <span class="badge bg-success">Đã trả</span> *@
-@*                                     } *@
-@*                                     else if (p.Status == "Overdue") *@
-@*                                     { *@
-@*                                         <span class="badge bg-danger">Quá hạn (@overdueDays ngày)</span> *@
-@*                                     } *@
-@*                                     else *@
-@*                                     { *@
-@*                                         <span class="badge bg-warning text-dark">Đang mượn</span> *@
-@*                                     } *@
-@*                                 </td> *@
-@*                                 <td> *@
-@*                                     @string.Format("{0:N0} đ", penalty) *@
-@*                                 </td> *@
-@*                             </tr> *@
-@*                             index++; *@
-@*                         } *@
-@*                     } *@
-@*                     else *@
-@*                     { *@
-@*                         <tr> *@
-@*                             <td colspan="8" class="text-center text-muted">Không có dữ liệu tiền phạt</td> *@
-@*                         </tr> *@
-@*                     } *@
-@*                 </tbody> *@
-@*             </table> *@
-@*         </div> *@
-@*     </div> *@
-@* </div> *@
+                            <tr>
+                                <td>@index</td>
+                                <td>@p.Card.User.FullName</td>
+                                <td>@p.BookCopy.Book.Title</td>
+                                <td>@p.BorrowDate.ToString("dd/MM/yyyy")</td>
+                                <td>@p.DueDate.ToString("dd/MM/yyyy")</td>
+                                <td>
+                                    @if (p.Status == "Returned")
+                                    {
+                                        @p.ReturnDate?.ToString("dd/MM/yyyy")
+                                    }
+                                    else if (p.Status == "Overdue")
+                                    {
+                                        <span class="text-danger fw-bold">QUÁ HẠN</span>
+                                    }
+                                    else
+                                    {
+                                        <span class="text-secondary fst-italic">Chưa trả</span>
+                                    }
+                                </td>
+                                <td>
+                                    @if (p.Status == "Returned")
+                                    {
+                                        <span class="badge bg-success">Đã trả</span>
+                                    }
+                                    else if (p.Status == "Overdue")
+                                    {
+                                        <span class="badge bg-danger">Quá hạn (@overdueDays ngày)</span>
+                                    }
+                                    else
+                                    {
+                                        <span class="badge bg-warning text-dark">Đang mượn</span>
+                                    }
+                                </td>
+                                <td>
+                                    @string.Format("{0:N0} đ", penalty)
+                                </td>
+                            </tr>
+                            index++;
+                        }
+                    }
+                    else
+                    {
+                        <tr>
+                            <td colspan="8" class="text-center text-muted">Không có dữ liệu tiền phạt</td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>
 
-@* <nav aria-label="Page navigation"> *@
-@*     <ul class="pagination justify-content-center"> *@
-@*         <li class="page-item @(currentPage <= 1 ? "disabled" : "")"> *@
-@*             <a class="page-link" href="@Url.Action("Penalties", new { *@
-@*                 searchName = ViewData["SearchName"], *@
-@*                 searchBook = ViewData["SearchBook"], *@
-@*                 status = ViewData["Status"], *@
-@*                 dateType=ViewData["DateType"], *@
-@*                 startDate = ViewData["StartDate"], *@
-@*                 endDate = ViewData["EndDate"], *@
-@*                 page = currentPage - 1 *@
-@*             })">« Trang trước</a> *@
-@*         </li> *@
+<nav aria-label="Page navigation">
+    <ul class="pagination justify-content-center">
+        <li class="page-item @(currentPage <= 1 ? "disabled" : "")">
+            <a class="page-link" href="@Url.Action("Penalties", new {
+                searchName = ViewData["SearchName"],
+                searchBook = ViewData["SearchBook"],
+                status = ViewData["Status"],
+                dateType=ViewData["DateType"],
+                startDate = ViewData["StartDate"],
+                endDate = ViewData["EndDate"],
+                page = currentPage - 1
+            })">« Trang trước</a>
+        </li>
 
-@*         <li class="page-item disabled"> *@
-@*             <span class="page-link">Trang @currentPage / @totalPages</span> *@
-@*         </li> *@
+        <li class="page-item disabled">
+            <span class="page-link">Trang @currentPage / @totalPages</span>
+        </li>
 
-@*         <li class="page-item @(currentPage >= totalPages ? "disabled" : "")"> *@
-@*             <a class="page-link" href="@Url.Action("Penalties", new { *@
-@*                 searchName = ViewData["SearchName"], *@
-@*                 searchBook = ViewData["SearchBook"], *@
-@*                 status = ViewData["Status"], *@
-@*                 dateType=ViewData["DateType"], *@
-@*                 startDate = ViewData["StartDate"], *@
-@*                 endDate = ViewData["EndDate"], *@
-@*                 page = currentPage + 1 *@
-@*             })">Trang sau »</a> *@
-@*         </li> *@
+        <li class="page-item @(currentPage >= totalPages ? "disabled" : "")">
+            <a class="page-link" href="@Url.Action("Penalties", new {
+                searchName = ViewData["SearchName"],
+                searchBook = ViewData["SearchBook"],
+                status = ViewData["Status"],
+                dateType=ViewData["DateType"],
+                startDate = ViewData["StartDate"],
+                endDate = ViewData["EndDate"],
+                page = currentPage + 1
+            })">Trang sau »</a>
+        </li>
 
-@*     </ul> *@
-@* </nav> *@
+    </ul>
+</nav>
 

@@ -23,16 +23,7 @@
 			<p>Điền thông tin để bắt đầu sử dụng hệ thống</p>
 		</div>
 
-		@* Hiển thị thông báo thành công từ TempData *@
-		@* @if (TempData["SuccessMessage"] != null)
-		{
-			<div class="alert alert-success alert-dismissible fade show" role="alert">
-				<i class="fas fa-check-circle"></i> @TempData["SuccessMessage"]
-				<button type="button" class="btn-close" data-bs-dismiss="alert"></button>
-			</div>
-		} *@
-
-		@* Hiển thị lỗi chung từ ModelState *@
+		@* Display error ModelState *@
 		@if (!ViewData.ModelState.IsValid && ViewData.ModelState[""]?.Errors.Count > 0)
 		{
 			<div class="alert alert-danger alert-dismissible fade show" role="alert">
@@ -157,7 +148,7 @@
 			}
 		}
 
-		// Tự động ẩn alert sau 5 giây
+		// Hint alert after 5s
 		setTimeout(function() {
 			var alerts = document.querySelectorAll('.alert');
 			alerts.forEach(function(alert) {

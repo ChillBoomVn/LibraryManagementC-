@@ -1,76 +1,204 @@
-﻿@*
+﻿﻿@*
   đây là file _header.cshtml and _footer.cshtml
 *@
 @{
 	var userId = Context.Session.GetInt32("UserId");
 	var email = Context.Session.GetString("Email");
 	var roleId = Context.Session.GetInt32("RoleId");
+	var userName = Context.Session.GetString("UserName") ?? "User";
+	var userAvatar = Context.Session.GetString("UserAvatar") ?? "~/Static/img/default-avatar.png";
 }
 
 <!doctype html>
 <html lang="en">
 <head>
-	<meta charset="utf-8" />
-	<meta name="viewport" content="width=device-width, initial-scale=1" />
-	<title>@ViewData["Title"] - Library</title>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>@ViewData["Title"] - Library</title>
 
-	<link rel="preconnect" href="https://fonts.googleapis.com" />
-	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 
-	<link rel="stylesheet" href="~/css/bootstrap.min.css" asp-append-version="true" />
-	<link rel="stylesheet" href="~/css/bootstrap-icons.css" asp-append-version="true" />
-	<link rel="stylesheet" href="~/css/owl.carousel.min.css" asp-append-version="true" />
-	<link rel="stylesheet" href="~/css/templatemo-pod-talk.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/css/bootstrap.min.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/css/bootstrap-icons.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/css/owl.carousel.min.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/css/templatemo-pod-talk.css" asp-append-version="true" />
 
-	@RenderSection("Styles", required: false)
+    <style>
+		.user-profile-dropdown {
+			position: relative;
+		}
+
+		.user-avatar {
+			width: 40px;
+			height: 40px;
+			border-radius: 50%;
+			object-fit: cover;
+			cursor: pointer;
+			border: 2px solid #dee2e6;
+			transition: all 0.3s ease;
+		}
+
+			.user-avatar:hover {
+				border-color: #0d6efd;
+				transform: scale(1.05);
+			}
+
+		.profile-dropdown-menu {
+			min-width: 280px;
+			padding: 0;
+			border: none;
+			box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+			margin-top: 8px;
+		}
+
+		.profile-dropdown-header {
+			padding: 15px 20px;
+			background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+			color: white;
+			border-radius: 0.375rem 0.375rem 0 0;
+		}
+
+			.profile-dropdown-header .user-avatar-large {
+				width: 50px;
+				height: 50px;
+				border-radius: 50%;
+				object-fit: cover;
+				border: 3px solid white;
+			}
+
+			.profile-dropdown-header .user-info {
+				margin-left: 12px;
+			}
+
+			.profile-dropdown-header .user-name {
+				font-weight: 600;
+				font-size: 16px;
+				margin: 0;
+			}
+
+			.profile-dropdown-header .user-email {
+				font-size: 13px;
+				opacity: 0.9;
+				margin: 0;
+			}
+
+		.profile-dropdown-body {
+			padding: 8px 0;
+		}
+
+		.profile-dropdown-item {
+			padding: 10px 20px;
+			display: flex;
+			align-items: center;
+			color: #333;
+			text-decoration: none;
+			transition: background-color 0.2s;
+		}
+
+			.profile-dropdown-item:hover {
+				background-color: #f8f9fa;
+				color: #0d6efd;
+			}
+
+			.profile-dropdown-item i {
+				width: 20px;
+				margin-right: 12px;
+				font-size: 18px;
+			}
+
+		.profile-dropdown-divider {
+			margin: 8px 0;
+			border-top: 1px solid #e9ecef;
+		}
+
+		.role-badge {
+			display: inline-block;
+			padding: 4px 10px;
+			border-radius: 12px;
+			font-size: 11px;
+			font-weight: 600;
+			margin-top: 4px;
+		}
+
+			.role-badge.admin {
+				background-color: #dc3545;
+				color: white;
+			}
+
+			.role-badge.manager {
+				background-color: #28a745;
+				color: white;
+			}
+
+			.role-badge.accountant {
+				background-color: #17a2b8;
+				color: white;
+			}
+
+			.role-badge.librarian {
+				background-color: #ffc107;
+				color: #333;
+			}
+
+			.role-badge.user {
+				background-color: #6c757d;
+				color: white;
+			}
+
+		.logout-btn {
+			color: #dc3545;
+			font-weight: 500;
+		}
+
+			.logout-btn:hover {
+				background-color: #fff5f5;
+				color: #dc3545;
+			}
+	</style>
+
+
+    @RenderSection("Styles", required: false)
 </head>
 
 <body>
-	@RenderBody()
-	<header>
-		<nav class="navbar navbar-expand-lg">
-			<div class="container">
-				<a class="navbar-brand me-lg-5 me-0" href="/">
-					<img src="~/Static/img/logo.png" class="logo-image img-fluid" alt="Ava" />
-				</a>
+    @RenderBody()
+    <header>
+        <nav class="navbar navbar-expand-lg">
 
-				<form action="#" method="get" class="custom-form search-form flex-fill me-3" role="search">
-					<div class="input-group input-group-lg">
-						<input name="search" type="search" class="form-control" id="search" placeholder="Search Book" aria-label="Search" />
-						<button type="submit" class="form-control" id="submit">
-							<i class="bi-search"></i>
-						</button>
-					</div>
-				</form>
+            <div class="container">
+                <a class="navbar-brand me-lg-5 me-0" href="/">
+                    <img src="~/Static/img/logo.png" class="logo-image img-fluid" alt="Ava" />
+                </a>
 
-				<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
-						aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
-					<span class="navbar-toggler-icon"></span>
-				</button>
+                <form action="#" method="get" class="custom-form search-form flex-fill me-3" role="search">
+                    <div class="input-group input-group-lg">
+                        <input name="search" type="search" class="form-control" id="search" placeholder="Search Book" aria-label="Search" />
+                        <button type="submit" class="form-control" id="submit">
+                            <i class="bi-search"></i>
+                        </button>
+                    </div>
+                </form>
 
-				<div class="collapse navbar-collapse" id="navbarNav">
-					<ul class="navbar-nav ms-lg-auto">
-						<li class="nav-item">
-							<a class="nav-link active" href="/">Home</a>
-						</li>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                        aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
 
-						@* <li class="nav-item">
-							<a class="nav-link" href="/Home/About">About</a>
-						</li> *@
 
-						@* Menu cho người dùng thông thường *@
-						<li class="nav-item dropdown">
-							<a class="nav-link dropdown-toggle" href="#" id="navbarLightDropdownMenuLink" role="button"
-							   data-bs-toggle="dropdown" aria-expanded="false">Pages</a>
 
-							<ul class="dropdown-menu dropdown-menu-light" aria-labelledby="navbarLightDropdownMenuLink">
-								<li><a class="dropdown-item" href="/Book/Listing">Listing Page</a></li>
-								<li><a class="dropdown-item" href="/Book/Detail">Detail Page</a></li>
-							</ul>
-						</li>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-lg-auto">
+                        <li class="nav-item">
+                            <a class="nav-link active" href="/">Home</a>
+                        </li>
 
-						@* Menu Quản lý sách - Cho Thủ thư (2), Quản lý (4) *@
-						@if (userId.HasValue && (roleId == 2 || roleId == 4))
+                        <li class="nav-item">
+                            <a class="nav-link" asp-controller="Cards" asp-action="MyCards">📚 Thẻ mượn của tôi</a>
+                        </li>
+
+
+						@if (userId.HasValue && (roleId == 2 || roleId == 3))
 						{
 							<li class="nav-item dropdown">
 								<a class="nav-link dropdown-toggle" href="#" id="bookManagementDropdown" role="button"
@@ -78,14 +206,13 @@
 									<i class="bi bi-book"></i> Quản lý sách
 								</a>
 								<ul class="dropdown-menu dropdown-menu-light" aria-labelledby="bookManagementDropdown">
-									<li><a class="dropdown-item" href="/Book/Manage">Danh sách sách</a></li>
+									<li><a class="dropdown-item" asp-controller="Librarian" asp-action="Books">Danh sách sách</a></li>
 									<li><a class="dropdown-item" href="/Category/Manage">Quản lý thể loại</a></li>
 								</ul>
 							</li>
 						}
 
-						@* Menu Quản lý mượn trả - Cho Thủ thư (2), Quản lý (4) *@
-						@if (userId.HasValue && (roleId == 2 || roleId == 4))
+						@if (userId.HasValue && (roleId == 2 || roleId == 3))
 						{
 							<li class="nav-item dropdown">
 								<a class="nav-link dropdown-toggle" href="#" id="borrowManagementDropdown" role="button"
@@ -101,8 +228,7 @@
 							</li>
 						}
 
-						@* Menu Tài chính - Cho Kế toán (3), Quản lý (4) *@
-						@if (userId.HasValue && (roleId == 3 || roleId == 4))
+						@if (userId.HasValue && (roleId == 2 || roleId == 4))
 						{
 							<li class="nav-item dropdown">
 								<a class="nav-link dropdown-toggle" href="#" id="financeDropdown" role="button"
@@ -110,12 +236,12 @@
 									<i class="bi bi-cash-stack"></i> Tài chính
 								</a>
 								<ul class="dropdown-menu dropdown-menu-light" aria-labelledby="financeDropdown">
-									@if (roleId == 3 || roleId == 4)
+									@if (roleId == 4 || roleId == 2)
 									{
 										<li><a class="dropdown-item" href="/Fine/Track">Theo dõi nộp phạt</a></li>
 										<li><a class="dropdown-item" href="/Report/Revenue">Báo cáo doanh thu</a></li>
 									}
-									@if (roleId == 2 || roleId == 4)
+									@if (roleId == 3 || roleId == 2)
 									{
 										<li><a class="dropdown-item" href="/Borrow/History">Lịch sử mượn trả</a></li>
 									}
@@ -123,8 +249,7 @@
 							</li>
 						}
 
-						@* Menu Người dùng - Cho Admin (5) *@
-						@if (userId.HasValue && (roleId == 5))
+						@if (userId.HasValue && (roleId == 1))
 						{
 							<li class="nav-item">
 								<a class="nav-link" href="/Users/List">
@@ -133,8 +258,7 @@
 							</li>
 						}
 
-						@* Menu Admin - Chỉ cho Admin (5) *@
-						@if (userId.HasValue && roleId == 5)
+						@if (userId.HasValue && roleId == 1)
 						{
 							<li class="nav-item dropdown">
 								<a class="nav-link dropdown-toggle" href="#" id="adminDropdown" role="button"
@@ -149,13 +273,11 @@
 							</li>
 						}
 
-						@if (roleId != 4 && roleId != 5)
-						{
-							<li class="nav-item">
-								<a class="nav-link" href="/Home/Contact">Contact</a>
-							</li>
-						}
-					</ul>
+                        <li class="nav-item">
+                            <a class="nav-link" href="/Books/BorrowedBooks_hoangSon">Danh Sách</a>
+                        </li>
+                    </ul>
+
 					@if (!userId.HasValue)
 					{
 						<div class="ms-4">
@@ -164,141 +286,185 @@
 					}
 					else
 					{
-						<span class="navbar-text me-3">
-							@if (roleId == 5)
-							{
-								<span class="badge bg-danger">Admin</span>
-							}
-							else if (roleId == 4)
-							{
-								<span class="badge bg-success">Quản lý</span>
-							}
-							else if (roleId == 3)
-							{
-								<span class="badge bg-info">Kế toán</span>
-							}
-							else if (roleId == 2)
-							{
-								<span class="badge bg-info">Thủ thư</span>
-							}
-							else if (roleId == 1)
-							{
-								<span class="badge bg-info">Người dùng</span>
-							}
-						</span>
-						<form asp-action="Logout" asp-controller="Users" method="post" class="d-inline">
-							<button type="submit" class="btn btn-outline-danger btn-sm">Đăng xuất</button>
-						</form>
-					}
-				</div>
-			</div>
-		</nav>
-	</header>
-	<footer class="site-footer">
-		<div class="container">
-			<div class="row">
-
-				<div class="col-lg-6 col-12 mb-5 mb-lg-0">
-					<div class="subscribe-form-wrap">
-						<h6>Subscribe. Every weekly.</h6>
-
-						<form class="custom-form subscribe-form" action="#" method="get" role="form">
-							<input type="email" name="subscribe-email" id="subscribe-email" class="form-control" placeholder="Email Address" required="">
-
-							<div class="col-lg-12 col-12">
-								<button type="submit" class="form-control" id="submit">Subscribe</button>
-							</div>
-						</form>
-					</div>
-				</div>
-
-				<div class="col-lg-3 col-md-6 col-12 mb-4 mb-md-0 mb-lg-0">
-					<h6 class="site-footer-title mb-3">Contact</h6>
-
-					<p class="mb-2"><strong class="d-inline me-2">Phone:</strong> 010-020-0340</p>
-
-					<p>
-						<strong class="d-inline me-2">Email:</strong>
-						<a href="#">inquiry@pod.co</a>
-					</p>
-				</div>
-
-				<div class="col-lg-3 col-md-6 col-12">
-					<h6 class="site-footer-title mb-3">Download Mobile</h6>
-
-					<div class="site-footer-thumb mb-4 pb-2">
-						<div class="d-flex flex-wrap">
-							<a href="#">
-								<img src="~/Static/img/app-store.png" class="me-3 mb-2 mb-lg-0 img-fluid" alt="">
+						<div class="ms-4 user-profile-dropdown dropdown">
+							<a href="#" class="d-flex align-items-center" id="userProfileDropdown" data-bs-toggle="dropdown" aria-expanded="false">
+								<img src="data:image/jpeg;base64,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" alt="User Avatar" class="user-avatar" />
 							</a>
 
-							<a href="#">
-								<img src="~/Static/img/play-store.png" class="img-fluid" alt="">
-							</a>
+							<ul class="dropdown-menu dropdown-menu-end profile-dropdown-menu" aria-labelledby="userProfileDropdown">
+								<li class="profile-dropdown-header">
+									<div class="d-flex align-items-center">
+										<img src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBw4HDw0PEBAQDw8QEA4RDg0PFhAOEA4OFhMWFhURFRMYHSghGBslGxMTITYhJykrLi4uFx8zODMsNygtLisBCgoKDg0OGBAQFi0gICEtKy0rKy0tNystLS0tKy0tLSstLS0rMi0rLS0tLS0tLS0rLTgrLS0rLS0tLS0rKysrLf/AABEIALIBGwMBIgACEQEDEQH/xAAbAAEAAgMBAQAAAAAAAAAAAAAAAQUDBAYCB//EADUQAQABAwEFBQcDAwUAAAAAAAABAgMRBAUSITFRMkFxcrETUmGBkaHhM8HRIkLCFGKCkrL/xAAYAQEBAQEBAAAAAAAAAAAAAAAAAgMBBP/EABwRAQEBAQEBAAMAAAAAAAAAAAABAhExAxIhUf/aAAwDAQACEQMRAD8A+iAPQyAHQAAAAAAAAAAAAE0UTcnERMz0iMtu1su9c7op80/w5bI7xpi3t7G96ufCmMfeTU6Gxpac1TXPSMxmZ+HBP5w4qAFuAAAAAAAAAAAACYQmAQAAAAAAAAAAAAD1atzdmKY4zM4gC3bquzEUxmZ7oW+l2RFOJuTmfdjhEfPvbei0lOlpxHGZ7VXfM/w2WOt98XMvNFum3GIiIjpHB6BChq67Rxq4jjiYzifHrHybQS8HL6jT1aecVR4T3T4SxOpv2Kb9M01RmPvE9Yc7rNNVpasTy/tnrDbOuos4wALSAAAAAAAAAAJhCYBAAAAAAAAAAAACz2Haiqa6+kREfPn6Kxc7B7NzzR6I34rPq0AYrAAAAGrtKxF63V1pjejxhtMd+M0V+Wr0dg5YB6GQAAAAAAAAAAmEJgEAAAAAAAAAAAALrYXYr837QpF5sL9Ovz/4wjfis+rIBisAAAAeL/Zr8tXo9vF/s1+Wr0ByoD0sgAAAAAAAAABMITAIAAAAAAAAAAABDodlaerT0VRVGJmrPXhiHPurtTvU0z1iJ+zP6VWXoBksAAAAeLsZpqjrE+j2A5S5bqtTu1RiYxmHlt7VnN6v4bsfaGo9E8Z0AdcAAAAAAAAEwhMAgAAAAAAAAAAAB0mz7ntLVuf9sRPjHBzay2JemmqqjPCYzEfGPwjc7FZq7AYrAAAAESlpbVvzYtzjhNUxTE+v2h2TopNXX7S5cnumqceDEDdkAOgAAAAAAAAmEJgEAAAAAAAAAAAAM+huexuUVTyzifCeH7sA5R1o0Nlaz29O7Pbpj/tHVvsLONQBwAAFLty7vVU0e7GZ8Z/HqtdReixTVVPKI+rmbtybtU1TzmcyvE/fU6ryA2QAAAAAAAAAAJhCYBAAAAAAAAAAAAAALLYVOa656U4+s/hdqvY1iq1vzVTNOd3GeGea0Yb9aTwAS6AA1Nrfo1/8f/UOddHtOiblqqKYzM7uIjxhzkxjhPPo1+fiNADRIAAAAAAAAAAmEJgEAAAAAAAAAAAANnZlv2l2jpE5n5R/OGG1ZqvTimmap+C62Xop029NWN6cYiOOITq8jsiwAYNAAAABz+17e5dmcdqInx7p9HQNLaeknVUxu43qZ4Z4Zjvj0Vm8rl8c+Ml6xXY4VUzHp9WNuzAAAAAAAAAAEwhMAgAAAAAAAAbem2dcv4nG7T71X7QtdNs23Y443qutXH6Qm7kdkU+m0VzUcqcR71XCPys9Psii3xrma56cqVkM7u1cy80URRGIiIjpHB6BDoAAAAAAACJpirhMZjpLR1Gyrd3s/wBE/Dl9G+Oy2DndRs27Y443o608fs1HWtfU6O3qO1HH3o4T9Vz6f1Ny5oWGp2TXb40Tvx05VfloVUzTOJiYnvieEtJZU8QA64AAAAJhCYBAAAAAFMb0xEc54R4gyaexVqat2mPGe6I6yvNJs6ixiZ/qq6zyjwhl0emjTUxTHP8AunrLYY631cgAhQAAAAAAAAAAAAAAAAw6jTUaiMVRnpPKY+bMA53X6CdLxjjRPf0npLUdXcoi5ExMZieEx8HM6uz/AKeuqnpynrHc2xrqLGIBaQABMITAADgAAMul/Ut+ej1gCjpwHnagAAAAAAAAAAAAAAAAAAACj23+pT5I9ZBePXNeK8BqzAAEwgB//9k=" alt="User Avatar" class="user-avatar-large" />
+										<div class="user-info">
+											<p class="user-name">@userName</p>
+											<p class="user-email">@email</p>
+											@if (roleId == 5)
+											{
+												<span class="role-badge admin">Người dùng</span>
+											}
+											else if (roleId == 4)
+											{
+												<span class="role-badge manager">Kế toán</span>
+											}
+											else if (roleId == 3)
+											{
+												<span class="role-badge accountant">Thủ thư</span>
+											}
+											else if (roleId == 2)
+											{
+												<span class="role-badge librarian">Quản lý</span>
+											}
+											else if (roleId == 1)
+											{
+												<span class="role-badge user">Admin</span>
+											}
+										</div>
+									</div>
+								</li>
+
+								<li class="profile-dropdown-body">
+									<a asp-controller="Users" asp-action="Profile" asp-route-id="@userId" class="profile-dropdown-item">
+										<i class="bi bi-person"></i>
+										<span>Hồ sơ của tôi</span>
+									</a>
+									<a href="#" class="profile-dropdown-item">
+										<i class="bi bi-gear"></i>
+										<span>Cài đặt</span>
+									</a>
+									@if (roleId == 1)
+									{
+										<a href="/Borrow/MyBooks" class="profile-dropdown-item">
+											<i class="bi bi-book"></i>
+											<span>Sách đã mượn</span>
+										</a>
+										<a href="/Card/MyCard" class="profile-dropdown-item">
+											<i class="bi bi-credit-card"></i>
+											<span>Thẻ thư viện</span>
+										</a>
+									}
+									<div class="profile-dropdown-divider"></div>
+								<li>
+									<form asp-action="Logout" asp-controller="Users" method="post" class="m-0">
+										<button type="submit" class="profile-dropdown-item logout-btn w-100 border-0 bg-transparent text-start">
+											<i class="bi bi-box-arrow-right"></i>
+											<span>Đăng xuất</span>
+										</button>
+									</form>
+								</li>
+								</li>
+							</ul>
 						</div>
-					</div>
+					}
 
-					<h6 class="site-footer-title mb-3">Social</h6>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <footer class="site-footer">
+        <div class="container">
+            <div class="row">
 
-					<ul class="social-icon">
-						<li class="social-icon-item">
-							<a href="#" class="social-icon-link bi-instagram"></a>
-						</li>
+                <div class="col-lg-6 col-12 mb-5 mb-lg-0">
+                    <div class="subscribe-form-wrap">
+                        <h6>Subscribe. Every weekly.</h6>
 
-						<li class="social-icon-item">
-							<a href="#" class="social-icon-link bi-twitter"></a>
-						</li>
+                        <form class="custom-form subscribe-form" action="#" method="get" role="form">
+                            <input type="email" name="subscribe-email" id="subscribe-email" class="form-control" placeholder="Email Address" required="">
 
-						<li class="social-icon-item">
-							<a href="#" class="social-icon-link bi-whatsapp"></a>
-						</li>
-					</ul>
-				</div>
+                            <div class="col-lg-12 col-12">
+                                <button type="submit" class="form-control" id="submit">Subscribe</button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
 
-			</div>
-		</div>
+                <div class="col-lg-3 col-md-6 col-12 mb-4 mb-md-0 mb-lg-0">
+                    <h6 class="site-footer-title mb-3">Contact</h6>
 
-		<div class="container pt-5">
-			<div class="row align-items-center">
+                    <p class="mb-2"><strong class="d-inline me-2">Phone:</strong> 010-020-0340</p>
 
-				<div class="col-lg-2 col-md-3 col-12">
-					<a class="navbar-brand" href="index.html">
-						<img src="~/Static/img/logo.png" class="logo-image img-fluid" alt="Footer">
-					</a>
-				</div>
+                    <p>
+                        <strong class="d-inline me-2">Email:</strong>
+                        <a href="#">inquiry@pod.co</a>
+                    </p>
+                </div>
 
-				<div class="col-lg-7 col-md-9 col-12">
-					<ul class="site-footer-links">
-						<li class="site-footer-link-item">
-							<a href="#" class="site-footer-link">Homepage</a>
-						</li>
+                <div class="col-lg-3 col-md-6 col-12">
+                    <h6 class="site-footer-title mb-3">Download Mobile</h6>
 
-						<li class="site-footer-link-item">
-							<a href="#" class="site-footer-link">Browse episodes</a>
-						</li>
+                    <div class="site-footer-thumb mb-4 pb-2">
+                        <div class="d-flex flex-wrap">
+                            <a href="#">
+                                <img src="~/Static/img/app-store.png" class="me-3 mb-2 mb-lg-0 img-fluid" alt="">
+                            </a>
 
-						<li class="site-footer-link-item">
-							<a href="#" class="site-footer-link">Help Center</a>
-						</li>
+                            <a href="#">
+                                <img src="~/Static/img/play-store.png" class="img-fluid" alt="">
+                            </a>
+                        </div>
+                    </div>
 
-						<li class="site-footer-link-item">
-							<a href="#" class="site-footer-link">Contact Us</a>
-						</li>
-					</ul>
-				</div>
+                    <h6 class="site-footer-title mb-3">Social</h6>
 
-				<div class="col-lg-3 col-12">
-					<p class="copyright-text mb-0">
-						Copyright © 2036 Talk Pod Company
-						<br><br>
-						Design: <a rel="nofollow" href="https://templatemo.com/page/1" target="_parent">TemplateMo</a>
-					</p>
-				</div>
-			</div>
-		</div>
+                    <ul class="social-icon">
+                        <li class="social-icon-item">
+                            <a href="#" class="social-icon-link bi-instagram"></a>
+                        </li>
 
-	</footer>
-	<!-- 👇 DÒNG QUAN TRỌNG NHẤT -->
+                        <li class="social-icon-item">
+                            <a href="#" class="social-icon-link bi-twitter"></a>
+                        </li>
+
+                        <li class="social-icon-item">
+                            <a href="#" class="social-icon-link bi-whatsapp"></a>
+                        </li>
+                    </ul>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="container pt-5">
+            <div class="row align-items-center">
+
+                <div class="col-lg-2 col-md-3 col-12">
+                    <a class="navbar-brand" href="index.html">
+                        <img src="~/Static/img/logo.png" class="logo-image img-fluid" alt="Footer">
+                    </a>
+                </div>
+
+                <div class="col-lg-7 col-md-9 col-12">
+                    <ul class="site-footer-links">
+                        <li class="site-footer-link-item">
+                            <a href="#" class="site-footer-link">Homepage</a>
+                        </li>
+
+                        <li class="site-footer-link-item">
+                            <a href="#" class="site-footer-link">Browse episodes</a>
+                        </li>
+
+                        <li class="site-footer-link-item">
+                            <a href="#" class="site-footer-link">Help Center</a>
+                        </li>
+
+                        <li class="site-footer-link-item">
+                            <a href="#" class="site-footer-link">Contact Us</a>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="col-lg-3 col-12">
+                    <p class="copyright-text mb-0">
+                        Copyright © 2036 Talk Pod Company
+                        <br><br>
+                        Design: <a rel="nofollow" href="https://templatemo.com/page/1" target="_parent">TemplateMo</a>
+                    </p>
+                </div>
+            </div>
+        </div>
+
+    </footer>
+    <!-- 👇 DÒNG QUAN TRỌNG NHẤT -->
 
 
 
@@ -306,5 +472,7 @@
 
 	<script src="~/js/bootstrap.bundle.min.js"></script>
 	@await RenderSectionAsync("Scripts", required: false)
+
+
 </body>
 </html>

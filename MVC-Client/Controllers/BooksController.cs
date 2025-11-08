@@ -18,6 +18,8 @@ namespace MVC_Client.Controllers
 
         public async Task<IActionResult> Index()
         {
+            var username = HttpContext.Session.GetString("Username");
+            ViewBag.Username = username;
             string response = await _tcpClient.SendRequestAsync("BOOK|GET_ALL_BOOKS");
             if (response.StartsWith("ERROR"))
             {
@@ -62,6 +64,10 @@ namespace MVC_Client.Controllers
         //Books/HomeListBook_hoangSon
         public async Task<IActionResult> HomeListBook_hoangSon(int? categoryId)
         {
+            // ✅ Lấy username từ Session để hiển thị lời chào
+            var username = HttpContext.Session.GetString("Username");
+            ViewBag.Username = username;
+
             // --- Lấy toàn bộ sách ---
             string responseBooks = await _tcpClient.SendRequestAsync("BOOK|GET_ALL_BOOKS");
             if (responseBooks.StartsWith("ERROR"))
@@ -76,6 +82,7 @@ namespace MVC_Client.Controllers
             }) ?? new List<Book>();
 
 
+            
             string responseCategories = await _tcpClient.SendRequestAsync("BOOK|GET_ALL_CATEGORIES");
             if (!responseCategories.StartsWith("ERROR"))
             {
@@ -99,7 +106,6 @@ namespace MVC_Client.Controllers
             return View(HomeListBook_hoangSon);
 
         }
-
 
 
         private List<BorrowCartItem> GetCart()
@@ -174,23 +180,98 @@ namespace MVC_Client.Controllers
             var cart = GetCart();
             if (cart == null || !cart.Any())
             {
-                ViewBag.Error = "Giỏ mượn sách đang trống.";
+                TempData["Message"] = "❗ Giỏ mượn sách đang trống.";
                 return RedirectToAction("Cart_hoangSon");
             }
 
-            string json = JsonSerializer.Serialize(cart);
-            string response = await _tcpClient.SendRequestAsync("ADD_BORROWCARD:" + json);
+            int? userId = HttpContext.Session.GetInt32("UserId");
+            if (userId == null)
+            {
+                TempData["Message"] = "❗ Bạn cần đăng nhập để mượn sách.";
+                return RedirectToAction("Login", "Users");
+            }
 
+            var data = new
+            {
+                UserId = userId,
+                Cart = cart
+            };
+
+            string json = JsonSerializer.Serialize(data);
+            string response = await _tcpClient.SendRequestAsync("BOOK|ADD_BORROWCARD:" + json);
+
+            // 🔹 Nếu server trả về lỗi có nội dung cụ thể
             if (response.StartsWith("ERROR"))
             {
-                ViewBag.Error = "Có lỗi khi gửi yêu cầu mượn sách.";
+                // Cắt phần "ERROR: ..." để hiển thị
+                string message = response.Length > 6 ? response[6..] : "Lỗi không xác định.";
+                TempData["Message"] = $"❌ {message}";
                 return RedirectToAction("Cart_hoangSon");
             }
 
             HttpContext.Session.Remove("BorrowCart");
-
-            TempData["Message"] = "Đã gửi yêu cầu mượn sách thành công!";
-            return RedirectToAction("HomeListBook_hoangSon");
+            TempData["Message"] = "✅ Đã gửi yêu cầu mượn sách thành công!";
+            return RedirectToAction("Cart_hoangSon");
         }
+
+
+
+
+        public async Task<IActionResult> BorrowedBooks_hoangSon()
+        {
+            // ✅ 1. Lấy thông tin user từ Session
+            int? userId = HttpContext.Session.GetInt32("UserId");
+            string username = HttpContext.Session.GetString("Username");
+            string role = HttpContext.Session.GetString("Role");
+
+            if (userId == null)
+            {
+                TempData["Error"] = "Bạn cần đăng nhập để xem sách đã mượn.";
+                return RedirectToAction("Login", "Users");
+            }
+
+            try
+            {
+                // ✅ 2. Gửi request đến server qua TCP
+                string request = $"BOOK|GET_BORROWED:{userId}";
+                string response = await _tcpClient.SendRequestAsync(request);
+
+                // ✅ 3. Kiểm tra phản hồi rỗng
+                if (string.IsNullOrWhiteSpace(response))
+                {
+                    TempData["Error"] = "Không nhận được phản hồi từ server.";
+                    return View(new List<BorrowedBookViewModel>());
+                }
+
+                // ✅ 4. Trường hợp server trả về lỗi (ví dụ: {"status":"error","message":"User not found"})
+                if (response.TrimStart().StartsWith("{"))
+                {
+                    var json = JsonSerializer.Deserialize<Dictionary<string, string>>(response);
+                    if (json != null && json.ContainsKey("status") && json["status"] == "error")
+                    {
+                        TempData["Error"] = json.ContainsKey("message") ? json["message"] : "Lỗi khi tải danh sách sách mượn.";
+                        return View(new List<BorrowedBookViewModel>());
+                    }
+                }
+
+                // ✅ 5. Deserialize danh sách sách mượn
+                var books = JsonSerializer.Deserialize<List<BorrowedBookViewModel>>(response,
+                    new JsonSerializerOptions { PropertyNameCaseInsensitive = true });
+
+                // ✅ 6. Hiển thị View
+                ViewBag.Username = username;
+                return View(books ?? new List<BorrowedBookViewModel>());
+            }
+            catch (Exception ex)
+            {
+                // ✅ 7. Bắt lỗi chung
+                TempData["Error"] = "Không thể kết nối đến server: " + ex.Message;
+                return View(new List<BorrowedBookViewModel>());
+            }
+        }
+
+
     }
+
+
 }

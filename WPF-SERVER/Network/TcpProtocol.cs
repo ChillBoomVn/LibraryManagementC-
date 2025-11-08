@@ -15,36 +15,45 @@ public static class TcpProtocol
     public static string REGISTER_REQUEST = "REGISTER";
     public static string REGISTER_SUCCESS = "REGISTER_OK";
     public static string REGISTER_FAILED = "REGISTER_FAIL";
-    public static string REGISTER_EMAIL_EXISTS = "EMAIL_EXISTS";
-    public static string REGISTER_PHONE_EXISTS = "PHONE_EXISTS";
+    public static string EMAIL_EXISTS = "EMAIL_EXISTS";
+    public static string PHONE_EXISTS = "PHONE_EXISTS";
+
+    // Profile
+    public static string GET_PROFILE = "GET_PROFILE";
+    public static string PROFILE_SUCCESS = "PROFILE_OK";
+    public static string PROFILE_FAILED = "PROFILE_FAIL";
+
+    public static string PROFILE_UPDATE = "PROFILE_UPDATE";
+    public static string PROFILE_UPDATE_SUCCESS = "PROFILE_UPDATE_OK";
+    public static string PROFILE_UPDATE_FAILED = "PROFILE_UPDATE_FAIL";
 
     // --- USER MANAGEMENT ---
-    // Lấy danh sách người dùng
+    // List users
     public const string GET_USER_LIST_REQUEST = "GET_USER_LIST";
     public const string GET_USER_LIST_SUCCESS = "GET_USER_LIST_OK";
     public const string GET_USER_LIST_FAILED = "GET_USER_LIST_FAIL";
 
-    // Lấy thông tin chi tiết người dùng
+    // detail user
     public const string GET_USER_INFO_REQUEST = "GET_USER_INFO";
     public const string GET_USER_INFO_SUCCESS = "GET_USER_INFO_OK";
     public const string GET_USER_INFO_FAILED = "GET_USER_INFO_FAIL";
 
-    // Cập nhật thông tin người dùng
+    // update user
     public const string UPDATE_USER_REQUEST = "UPDATE_USER";
     public const string UPDATE_USER_SUCCESS = "UPDATE_USER_OK";
     public const string UPDATE_USER_FAILED = "UPDATE_USER_FAIL";
 
-    // Đổi mật khẩu
+    // change pass
     public const string CHANGE_PASSWORD_REQUEST = "CHANGE_PASSWORD";
     public const string CHANGE_PASSWORD_SUCCESS = "CHANGE_PASSWORD_OK";
     public const string CHANGE_PASSWORD_FAILED = "CHANGE_PASSWORD_FAIL";
 
-    // Xóa người dùng
+    // delete pass
     public const string DELETE_USER_REQUEST = "DELETE_USER";
     public const string DELETE_USER_SUCCESS = "DELETE_USER_OK";
     public const string DELETE_USER_FAILED = "DELETE_USER_FAIL";
 
-    // Khóa / Mở khóa tài khoản
+    // lock user
     public const string LOCK_USER_REQUEST = "LOCK_USER";
     public const string LOCK_USER_SUCCESS = "LOCK_USER_OK";
     public const string LOCK_USER_FAILED = "LOCK_USER_FAIL";

@@ -31,6 +31,10 @@
                 <div class="row">
                     <div class="col-lg-12 col-12">
                         <div class="text-center mb-5 pb-2">
+                            @if (ViewBag.Username != null)
+                            {
+                                <h4 class="mt-3">👋 Xin chào, @ViewBag.Username!</h4>
+                            }
                             <h1 class="text-white">Book Interest</h1>
                             <p class="text-white">Read it everywhere. Explore your fav book.</p>
                             <a href="/Books/HomeListBook_hoangSon" class="btn custom-btn smoothscroll mt-3">Start Reading</a>

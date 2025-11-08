@@ -38,27 +38,22 @@ namespace MVC_Client.Controllers
                         int userId = int.Parse(parts[2]);
                         int roleId = int.Parse(parts[3]);
 
+
                         HttpContext.Session.SetString("AuthToken", token);
                         HttpContext.Session.SetInt32("UserId", userId);
                         HttpContext.Session.SetInt32("RoleId", roleId);
                         HttpContext.Session.SetString("Email", model.Email);
 
-                        /*return roleId switch
-                        {
-                            1 => RedirectToAction("Index", "Home"),       // User
-                            2 => RedirectToAction("Index", "Librarian"),  // Thủ thư
-                            3 => RedirectToAction("Index", "Secretary"),  // Kế toán
-                            4 => RedirectToAction("Index", "Manager"),    // Manager
-                            5 => RedirectToAction("Index", "Admin"),      // Admin
-                            _ => RedirectToAction("Index", "Home")        // Mặc định
-                        };*/
-
-                        /// TEST demo to redirect to action
                         return roleId switch
                         {
-                            5 => RedirectToAction("Index", "Users"),      // Admin
-                            _ => RedirectToAction("Index", "Home")        // Mặc định
+                            1 => RedirectToAction("Index", "Users"),
+                            2 => RedirectToAction("Index", "Manager"),
+                            3 => RedirectToAction("Index", "Librarian"),
+                            4 => RedirectToAction("Index", "Accountant"),
+                            5 => RedirectToAction("Index", "Home"),
+                            _ => RedirectToAction("Index", "Home")        // Default
                         };
+
                     }
                     else
                     {
@@ -73,17 +68,16 @@ namespace MVC_Client.Controllers
             return View(model);
         }
 
-        // Logout - Xóa session và chuyển về trang Login
+        // Logout - Delete session and return to Login page
         [HttpPost]
         public IActionResult Logout()
         {
-            // Xóa toàn bộ session
+            // delete session
             HttpContext.Session.Clear();
 
             return RedirectToAction("Login", "Users");
         }
 
-        // Hoặc có thể dùng GET nếu muốn logout qua link
         [HttpGet]
         public IActionResult LogoutGet()
         {
@@ -104,7 +98,7 @@ namespace MVC_Client.Controllers
             {
                 try
                 {
-                    // Gửi request đăng ký với đầy đủ thông tin
+                    // Sent request
                     string request = $"AUTH|REGISTER|{model.FullName}|{model.Email}|{model.Password}|{model.Phone}|{model.Address}";
                     string response = await _tcpClient.SendRequestAsync(request);
 
@@ -116,25 +110,26 @@ namespace MVC_Client.Controllers
                         int userId = int.Parse(parts[2]);
                         int roleId = int.Parse(parts[3]);
 
-                        // Lưu thông tin vào Session
+                        // save to Session
                         HttpContext.Session.SetString("AuthToken", token);
                         HttpContext.Session.SetInt32("UserId", userId);
                         HttpContext.Session.SetInt32("RoleId", roleId);
                         HttpContext.Session.SetString("Email", model.Email);
 
-                        // Thông báo đăng ký thành công
+                        // notification success
                         TempData["SuccessMessage"] = "Đăng ký tài khoản thành công!";
 
                         // Redirect theo role
                         return roleId switch
                         {
-                            5 => RedirectToAction("Index", "Admin"),      // Admin
-                            4 => RedirectToAction("Index", "Manager"),    // Quản lý
-                            3 => RedirectToAction("Index", "Accountant"), // Kế toán
-                            2 => RedirectToAction("Index", "Librarian"),  // Thủ thư
-                            1 => RedirectToAction("Index", "Home"),       // Người dùng
+                            1 => RedirectToAction("Index", "Admin"),      // Admin
+                            2 => RedirectToAction("Index", "Manager"),    // Quản lý
+                            4 => RedirectToAction("Index", "Accountant"), // Kế toán
+                            3 => RedirectToAction("Index", "Librarian"),  // Thủ thư
+                            5 => RedirectToAction("Index", "Home"),       // Người dùng
                             _ => RedirectToAction("Index", "Home")        // Mặc định
                         };
+
                     }
                     else if (response.StartsWith("REGISTER_FAIL"))
                     {
@@ -157,7 +152,6 @@ namespace MVC_Client.Controllers
                 }
                 catch (Exception ex)
                 {
-                    // Log lỗi nếu cần
                     // _logger.LogError(ex, "Lỗi khi đăng ký tài khoản");
                     ModelState.AddModelError("", "Lỗi kết nối server! Vui lòng thử lại sau.");
                 }
@@ -169,46 +163,143 @@ namespace MVC_Client.Controllers
         {
             ViewBag.RoleName = HttpContext.Session.GetInt32("RoleId") switch
             {
-                1 => "User",
-                2 => "Librarian",
-                3 => "Secretary",
-                4 => "Manager",
-                5 => "Admin",
+                5 => "User",
+                3 => "Librarian",
+                4 => "Accountant",
+                2 => "Manager",
+                1 => "Admin",
                 _ => "Unknown"
             };
             return View();
         }
 
-        // Xem hồ sơ cá nhân - Tất cả user
+        // view profile - all user
+        [HttpGet]
         public async Task<IActionResult> Profile()
         {
-            var authCheck = CheckAuth();
-            if (authCheck != null) return authCheck;
+            // GET info user từ session
+            int? userId = HttpContext.Session.GetInt32("UserId");
+            string? token = HttpContext.Session.GetString("AuthToken");
 
-            // Xem profile của chính mình
-            return View();
+            // if not login → Login page
+            if (userId == null || string.IsNullOrEmpty(token))
+            {
+                return RedirectToAction("Login", "Users");
+            }
+
+            try
+            {
+                string request = $"AUTH|GET_PROFILE|{userId}";
+                string response = await _tcpClient.SendRequestAsync(request);
+
+                if (response.StartsWith("PROFILE_OK"))
+                {
+                    var parts = response.Split('|');
+                    var user = new User
+                    {
+                        UserID = userId.Value,
+                        FullName = parts[1],
+                        Email = parts[2],
+                        Phone = parts[3],
+                        Address = parts[4],
+                    };
+                    return View(user);
+                }
+                else
+                {
+                    ViewBag.ErrorMessage = "Không thể tải thông tin người dùng.";
+                    return View("Error");
+                }
+            }
+            catch
+            {
+                ViewBag.ErrorMessage = "Lỗi kết nối đến server.";
+                return View("Error");
+            }
         }
 
-        // Quản lý tất cả user - Chỉ Admin
+        // POST: Account/UpdateProfile
+        [HttpPost]
+        [ValidateAntiForgeryToken]
+        public async Task<IActionResult> UpdateProfile(User model)
+        {
+            // GET UserId from Session
+            var userId = HttpContext.Session.GetInt32("UserId");
+
+            if (userId == null || userId != model.UserID)
+            {
+                TempData["ErrorMessage"] = "Phiên đăng nhập đã hết hạn!";
+                return RedirectToAction("Login", "Users");
+            }
+
+            // Bỏ validation cho các trường không cần
+            ModelState.Remove("Password");
+            ModelState.Remove("Cards");
+            ModelState.Remove("Carts");
+
+            if (!ModelState.IsValid)
+            {
+                TempData["ErrorMessage"] = "Dữ liệu không hợp lệ!";
+                return RedirectToAction("Profile");
+            }
+
+            try
+            {
+                // Sent request to server by TCP
+                // Format: ACCOUNT|UPDATE|UserId|FullName|Email|Phone|Address
+                string request = $"USER|PROFILE_UPDATE|{userId}|{model.FullName}|{model.Email}|{model.Phone}|{model.Address}";
+                string response = await _tcpClient.SendRequestAsync(request);
+
+
+                if (response.StartsWith("PROFILE_UPDATE_OK"))
+                {
+                    // Cập nhật lại session
+                    HttpContext.Session.SetString("FullName", model.FullName ?? "");
+                    HttpContext.Session.SetString("Email", model.Email ?? "");
+
+                    TempData["SuccessMessage"] = "Cập nhật thông tin thành công!";
+                    return RedirectToAction("Profile");
+                }
+                else if (response.StartsWith("EMAIL_EXISTS"))
+                {
+                    TempData["ErrorMessage"] = "Email này đã được sử dụng bởi tài khoản khác!";
+                    return View("Profile", model);
+                }
+                else if (response.StartsWith("PROFILE_UPDATE_FAIL"))
+                {
+                    var parts = response.Split('|');
+                    string message = parts.Length > 1 ? parts[1] : "Cập nhật thất bại!";
+                    TempData["ErrorMessage"] = message;
+                    return View("Profile", model);
+                }
+                else
+                {
+                    TempData["ErrorMessage"] = "Phản hồi không hợp lệ từ server!";
+                    return RedirectToAction("Profile");
+                }
+            }
+            catch (Exception ex)
+            {
+                TempData["ErrorMessage"] = "Không thể kết nối đến server. Vui lòng thử lại!";
+                return RedirectToAction("Profile");
+            }
+        }
+
+        [HttpPost]
+        public async Task<IActionResult> ChangePassword(string CurrentPassword, string NewPassword, string ConfirmPassword)
+        {
+            // Logic đổi mật khẩu
+            TempData["PasswordSuccess"] = "Đổi mật khẩu thành công!";
+            return RedirectToAction("Profile");
+        }
+
+        // manage user - only Admin
         public async Task<IActionResult> Index()
         {
             var roleCheck = CheckAdminRole();
             if (roleCheck != null) return roleCheck;
 
-            // Logic lấy danh sách user
-            // 1️. Lấy danh sách user
-            /*string userListResponse = await _tcpClient.SendRequestAsync("GET_ALL_USERS", null);
-            List<User> users = new();
-
-            if (!userListResponse.StartsWith("ERROR"))
-            {
-                users = JsonSerializer.Deserialize<List<User>>(userListResponse, new JsonSerializerOptions
-                {
-                    PropertyNameCaseInsensitive = true
-                });
-            }*/
-
-            string userListResponse = await _tcpClient.SendRequestAsync("GET_ALL_USERS");
+            string userListResponse = await _tcpClient.SendRequestAsync("USER|GET_ALL_USERS");
             if (string.IsNullOrWhiteSpace(userListResponse) || !userListResponse.TrimStart().StartsWith("["))
             {
                 Console.WriteLine("⚠️ Server response is not valid JSON:");
@@ -226,9 +317,12 @@ namespace MVC_Client.Controllers
             {
                 PropertyNameCaseInsensitive = true
             });
+            foreach (User u in users) {
+                Console.WriteLine(u.RoleID + u.Address);
+            }
 
             // 2️. Lấy thống kê
-            string statsResponse = await _tcpClient.SendRequestAsync("GET_USER_STATS");
+            string statsResponse = await _tcpClient.SendRequestAsync("USER|GET_USER_STATS");
             //var stats = new { TotalUsers = 0, TotalManagers = 0, TotalMembers = 0 };
 
             if (statsResponse.StartsWith("ERROR"))

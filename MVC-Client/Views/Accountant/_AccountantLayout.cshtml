@@ -23,17 +23,15 @@
 
             <div class="collapse navbar-collapse" id="navbarNav">
                 <ul class="navbar-nav me-auto">
-                    <li class="nav-item">
-                        <a class="nav-link" asp-page="/Account/Fees">Phí mượn</a>
+
+                        <a class="nav-link" asp-controller="Accountant" asp-action="Fees">Phí mượn</a>
                     </li>
                     <li class="nav-item">
-                        <a class="nav-link" asp-page="/Account/Penalties">Tiền phạt</a>
+                        <a class="nav-link" asp-controller="Accountant" asp-action="Penalties">Tiền phạt</a>
                     </li>
                     <li class="nav-item">
-                        <a class="nav-link" asp-page="/Account/Reports">Báo cáo</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" asp-page="/Account/Payments">Thanh toán</a>
+                        <a class="nav-link" asp-controller="Accountant" asp-action="Reports">Báo cáo</a>
+
                     </li>
                 </ul>
 

@@ -12,15 +12,11 @@
         public int? RoleID { get; set; }
         public DateTime CreatedAt { get; set; } = DateTime.Now;
 
-
-        public Role? Role { get; set; }
-
-        // Quan he
-        public ICollection<Card> Cards { get; set; } = new List<Card>();
-        public ICollection<Cart> Carts { get; set; } = new List<Cart>();
+        // Navigation
+        public ICollection<Card> Cards { get; set; }
+        public ICollection<Cart> Carts { get; set; }
     }
 }
-
 public class UserStats
 {
     public int TotalUsers { get; set; }

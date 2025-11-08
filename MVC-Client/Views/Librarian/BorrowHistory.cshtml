@@ -1,0 +1,96 @@
+﻿@model List<MVC_Client.Models.Librarian.BorrowRequest>
+@{
+    Layout = "_headerandfooter";
+    ViewData["Title"] = "Lịch sử Mượn Sách";
+}
+
+<section class="py-4" style="margin-top: 100px;">
+    <div class="container">
+        <h2 class="mb-3">Lịch sử mượn - trả</h2>
+
+        @if (ViewBag.Error != null)
+        {
+            <div class="alert alert-danger">@ViewBag.Error</div>
+        }
+
+        <div class="card shadow-sm">
+            <div class="card-body">
+                <div class="table-responsive">
+                    <table class="table table-hover align-middle">
+                        <thead class="table-light">
+                            <tr>
+                                <th scope="col">#</th>
+                                <th scope="col">Sách</th>
+                                <th scope="col">Ngày mượn</th>
+                                <th scope="col">Hạn trả</th>
+                                <th scope="col">Ngày trả</th>
+                                <th scope="col">Trạng thái</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            @if (Model == null || !Model.Any())
+                            {
+                                <tr>
+                                    <td colspan="6" class="text-center text-muted p-4">
+                                        Không có lịch sử mượn - trả nào.
+                                    </td>
+                                </tr>
+                            }
+                            else
+                            {
+                                @foreach (var r in Model)
+                                {
+                                    <tr>
+                                        <td>@r.BorrowID</td>
+                                        <td>
+                                            <strong class="d-block">@(r.BookCopy?.Book?.Title ?? "-")</strong>
+                                            <small class="text-muted">Barcode: @(r.BookCopy?.Barcode ?? r.CopyID.ToString())</small>
+                                        </td>
+                                        <td>@(r.BorrowDate == DateTime.MinValue ? "-" : r.BorrowDate.ToString("dd/MM/yyyy"))</td>
+                                        <td>@(r.DueDate == DateTime.MinValue ? "-" : r.DueDate.ToString("dd/MM/yyyy"))</td>
+                                        <td>@(r.ReturnDate?.ToString("dd/MM/yyyy") ?? "-")</td>
+
+                                        <td>
+                                            @if (r.Status == "Returned")
+                                            {
+                                                <span class="badge bg-secondary">Đã trả</span>
+                                            }
+                                            else if (r.Status == "Approved")
+                                            {
+                                                // Tự động kiểm tra nếu quá hạn
+                                                if (r.DueDate < DateTime.Now.Date)
+                                                {
+                                                    <span class="badge bg-danger">Quá hạn</span>
+                                                }
+                                                else
+                                                {
+                                                    <span class="badge bg-success">Đang mượn</span>
+                                                }
+                                            }
+                                            else if (r.Status == "Pending")
+                                            {
+                                                <span class="badge bg-warning text-dark">Chờ duyệt</span>
+                                            }
+                                            else if (r.Status == "Denied")
+                                            {
+                                                <span class="badge bg-danger">Đã từ chối</span>
+                                            }
+                                            else if (r.Status == "Lost")
+                                            {
+                                                <span class="badge bg-dark">Đã báo mất</span>
+                                            }
+                                            else
+                                            {
+                                                <span class="badge bg-info">@r.Status</span>
+                                            }
+                                        </td>
+                                    </tr>
+                                }
+                            }
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>

@@ -1,6 +1,5 @@
 ﻿namespace MVC_Client.Models
 {
-    // giỏ hàng của sơn 
     public class CartItem
     {
         public int CartItemID { get; set; }

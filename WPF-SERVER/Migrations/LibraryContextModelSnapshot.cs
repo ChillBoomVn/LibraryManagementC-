@@ -39,9 +39,6 @@ namespace WPF_SERVER.Migrations
                     b.Property<string>("Description")
                         .HasColumnType("nvarchar(max)");
 
-                    b.Property<string>("Desctiption")
-                        .HasColumnType("nvarchar(max)");
-
                     b.Property<string>("ImagePath")
                         .HasColumnType("nvarchar(max)");
 
@@ -71,7 +68,7 @@ namespace WPF_SERVER.Migrations
                             Author = "Nguyễn Văn An",
                             CategoryID = 1,
                             Description = "Hướng dẫn lập trình C# từ cơ bản đến nâng cao.",
-                            ImagePath = "images/csharp.jpg",
+                            ImagePath = "https://tse4.mm.bing.net/th/id/OIP.7kjCuhjvyI_uwJQq-Yx9XgAAAA?pid=Api&P=0&h=180",
                             Publisher = "NXB Trẻ",
                             Quantity = 10,
                             Title = "Lập Trình C# Cơ Bản",
@@ -83,7 +80,7 @@ namespace WPF_SERVER.Migrations
                             Author = "Trần Minh Bảo",
                             CategoryID = 1,
                             Description = "Nhập môn lập trình Java cho sinh viên CNTT.",
-                            ImagePath = "images/java.jpg",
+                            ImagePath = "https://tse1.mm.bing.net/th/id/OIP.9Uqvx0bspxKQfb2o0FqlGwHaHa?pid=Api&P=0&h=180",
                             Publisher = "NXB Giáo Dục",
                             Quantity = 12,
                             Title = "Java Cho Người Mới Bắt Đầu",
@@ -95,7 +92,7 @@ namespace WPF_SERVER.Migrations
                             Author = "Lê Thị Cúc",
                             CategoryID = 1,
                             Description = "Khám phá ngôn ngữ Python qua ví dụ thực tế.",
-                            ImagePath = "images/python.jpg",
+                            ImagePath = "https://tse1.mm.bing.net/th/id/OIP.4Jv0764-YRFHgGqZ-OBjgAHaLC?pid=Api&P=0&h=180",
                             Publisher = "NXB Lao Động",
                             Quantity = 8,
                             Title = "Python Toàn Tập",
@@ -107,7 +104,7 @@ namespace WPF_SERVER.Migrations
                             Author = "Phạm Quốc Dũng",
                             CategoryID = 1,
                             Description = "Cẩm nang thuật toán và cấu trúc dữ liệu cho lập trình viên.",
-                            ImagePath = "images/datastructure.jpg",
+                            ImagePath = "https://tse2.mm.bing.net/th/id/OIP.aoxXOQGIGLsQBkklJZDzCQHaKL?pid=Api&P=0&h=180",
                             Publisher = "NXB Bách Khoa",
                             Quantity = 6,
                             Title = "Cấu Trúc Dữ Liệu & Giải Thuật",
@@ -119,7 +116,7 @@ namespace WPF_SERVER.Migrations
                             Author = "Đỗ Văn Em",
                             CategoryID = 1,
                             Description = "Xây dựng website động bằng ASP.NET Core MVC.",
-                            ImagePath = "images/aspnet.jpg",
+                            ImagePath = "https://tse4.mm.bing.net/th/id/OIP.bq4y8rzTP0a5OqV-90iC2AHaHa?pid=Api&P=0&h=180",
                             Publisher = "NXB CNTT",
                             Quantity = 9,
                             Title = "Lập Trình Web Với ASP.NET",
@@ -131,7 +128,7 @@ namespace WPF_SERVER.Migrations
                             Author = "J.K. Rowling",
                             CategoryID = 2,
                             Description = "Tập đầu tiên trong series huyền thoại Harry Potter.",
-                            ImagePath = "images/harrypotter1.jpg",
+                            ImagePath = "https://tse2.mm.bing.net/th/id/OIP.aoxXOQGIGLsQBkklJZDzCQHaKL?pid=Api&P=0&h=180",
                             Publisher = "Bloomsbury",
                             Quantity = 10,
                             Title = "Harry Potter và Hòn Đá Phù Thủy",
@@ -143,7 +140,7 @@ namespace WPF_SERVER.Migrations
                             Author = "Dale Carnegie",
                             CategoryID = 2,
                             Description = "Cẩm nang ứng xử và nghệ thuật giao tiếp trong cuộc sống.",
-                            ImagePath = "images/dacnhantam.jpg",
+                            ImagePath = "https://tse2.mm.bing.net/th/id/OIP.aoxXOQGIGLsQBkklJZDzCQHaKL?pid=Api&P=0&h=180",
                             Publisher = "NXB Tổng Hợp",
                             Quantity = 20,
                             Title = "Đắc Nhân Tâm",
@@ -155,7 +152,7 @@ namespace WPF_SERVER.Migrations
                             Author = "Nguyễn Nhật Ánh",
                             CategoryID = 2,
                             Description = "Câu chuyện tuổi thơ trong sáng và cảm động.",
-                            ImagePath = "images/hoavang.jpg",
+                            ImagePath = "https://tse2.mm.bing.net/th/id/OIP.aoxXOQGIGLsQBkklJZDzCQHaKL?pid=Api&P=0&h=180",
                             Publisher = "NXB Trẻ",
                             Quantity = 15,
                             Title = "Tôi Thấy Hoa Vàng Trên Cỏ Xanh",
@@ -167,7 +164,7 @@ namespace WPF_SERVER.Migrations
                             Author = "Paulo Coelho",
                             CategoryID = 2,
                             Description = "Hành trình đi tìm ước mơ và ý nghĩa cuộc sống.",
-                            ImagePath = "images/nhagiakim.jpg",
+                            ImagePath = "https://tse2.mm.bing.net/th/id/OIP.aoxXOQGIGLsQBkklJZDzCQHaKL?pid=Api&P=0&h=180",
                             Publisher = "NXB Văn Học",
                             Quantity = 18,
                             Title = "Nhà Giả Kim",
@@ -179,7 +176,7 @@ namespace WPF_SERVER.Migrations
                             Author = "Arthur Conan Doyle",
                             CategoryID = 2,
                             Description = "Những vụ án trinh thám nổi tiếng của Sherlock Holmes.",
-                            ImagePath = "images/sherlock.jpg",
+                            ImagePath = "https://tse2.mm.bing.net/th/id/OIP.aoxXOQGIGLsQBkklJZDzCQHaKL?pid=Api&P=0&h=180",
                             Publisher = "NXB Văn Học",
                             Quantity = 12,
                             Title = "Sherlock Holmes Toàn Tập",
@@ -191,7 +188,7 @@ namespace WPF_SERVER.Migrations
                             Author = "Robert Kiyosaki",
                             CategoryID = 3,
                             Description = "Bài học tài chính cá nhân từ góc nhìn thực tế.",
-                            ImagePath = "images/chagiau.jpg",
+                            ImagePath = "https://tse2.mm.bing.net/th/id/OIP.aoxXOQGIGLsQBkklJZDzCQHaKL?pid=Api&P=0&h=180",
                             Publisher = "NXB Trẻ",
                             Quantity = 25,
                             Title = "Cha Giàu Cha Nghèo",
@@ -203,7 +200,7 @@ namespace WPF_SERVER.Migrations
                             Author = "T. Harv Eker",
                             CategoryID = 3,
                             Description = "Tư duy và thói quen của những người thành công.",
-                            ImagePath = "images/trieuphu.jpg",
+                            ImagePath = "https://tse2.mm.bing.net/th/id/OIP.aoxXOQGIGLsQBkklJZDzCQHaKL?pid=Api&P=0&h=180",
                             Publisher = "NXB Lao Động",
                             Quantity = 15,
                             Title = "Bí Mật Tư Duy Triệu Phú",
@@ -215,7 +212,7 @@ namespace WPF_SERVER.Migrations
                             Author = "Dan Senor",
                             CategoryID = 3,
                             Description = "Bí quyết thành công của nền kinh tế Israel.",
-                            ImagePath = "images/startupnation.jpg",
+                            ImagePath = "https://tse2.mm.bing.net/th/id/OIP.aoxXOQGIGLsQBkklJZDzCQHaKL?pid=Api&P=0&h=180",
                             Publisher = "NXB Thế Giới",
                             Quantity = 10,
                             Title = "Quốc Gia Khởi Nghiệp",
@@ -227,7 +224,7 @@ namespace WPF_SERVER.Migrations
                             Author = "Daniel Kahneman",
                             CategoryID = 3,
                             Description = "Khám phá hai hệ thống tư duy của con người.",
-                            ImagePath = "images/tuduy.jpg",
+                            ImagePath = "https://tse2.mm.bing.net/th/id/OIP.aoxXOQGIGLsQBkklJZDzCQHaKL?pid=Api&P=0&h=180",
                             Publisher = "NXB Tri Thức",
                             Quantity = 14,
                             Title = "Tư Duy Nhanh Và Chậm",
@@ -239,7 +236,7 @@ namespace WPF_SERVER.Migrations
                             Author = "W. Chan Kim",
                             CategoryID = 3,
                             Description = "Cách tạo ra thị trường mới không có đối thủ.",
-                            ImagePath = "images/blueocean.jpg",
+                            ImagePath = "https://tse2.mm.bing.net/th/id/OIP.aoxXOQGIGLsQBkklJZDzCQHaKL?pid=Api&P=0&h=180",
                             Publisher = "NXB Kinh Tế",
                             Quantity = 13,
                             Title = "Chiến Lược Đại Dương Xanh",
@@ -251,7 +248,7 @@ namespace WPF_SERVER.Migrations
                             Author = "Stephen Hawking",
                             CategoryID = 4,
                             Description = "Giải thích những bí ẩn lớn của vũ trụ.",
-                            ImagePath = "images/thoigian.jpg",
+                            ImagePath = "https://tse2.mm.bing.net/th/id/OIP.aoxXOQGIGLsQBkklJZDzCQHaKL?pid=Api&P=0&h=180",
                             Publisher = "NXB Khoa Học",
                             Quantity = 8,
                             Title = "Lược Sử Thời Gian",
@@ -263,7 +260,7 @@ namespace WPF_SERVER.Migrations
                             Author = "Stephen Hawking",
                             CategoryID = 4,
                             Description = "Khám phá không gian, thời gian và lỗ đen.",
-                            ImagePath = "images/vutru.jpg",
+                            ImagePath = "https://tse2.mm.bing.net/th/id/OIP.aoxXOQGIGLsQBkklJZDzCQHaKL?pid=Api&P=0&h=180",
                             Publisher = "NXB Khoa Học",
                             Quantity = 9,
                             Title = "Vũ Trụ Trong Vỏ Hạt Dẻ",
@@ -275,7 +272,7 @@ namespace WPF_SERVER.Migrations
                             Author = "Charles Darwin",
                             CategoryID = 4,
                             Description = "Công trình khoa học kinh điển về tiến hóa.",
-                            ImagePath = "images/darwin.jpg",
+                            ImagePath = "https://tse2.mm.bing.net/th/id/OIP.aoxXOQGIGLsQBkklJZDzCQHaKL?pid=Api&P=0&h=180",
                             Publisher = "NXB Khoa Học",
                             Quantity = 7,
                             Title = "Nguồn Gốc Các Loài",
@@ -287,7 +284,7 @@ namespace WPF_SERVER.Migrations
                             Author = "Brian Cox",
                             CategoryID = 4,
                             Description = "Khám phá thế giới lượng tử và hạt cơ bản.",
-                            ImagePath = "images/particle.jpg",
+                            ImagePath = "https://tse2.mm.bing.net/th/id/OIP.aoxXOQGIGLsQBkklJZDzCQHaKL?pid=Api&P=0&h=180",
                             Publisher = "NXB Tri Thức",
                             Quantity = 6,
                             Title = "Hạt Cơ Bản",
@@ -299,7 +296,7 @@ namespace WPF_SERVER.Migrations
                             Author = "Stuart Russell",
                             CategoryID = 4,
                             Description = "Giới thiệu về AI và tương lai của nhân loại.",
-                            ImagePath = "images/ai.jpg",
+                            ImagePath = "https://tse2.mm.bing.net/th/id/OIP.aoxXOQGIGLsQBkklJZDzCQHaKL?pid=Api&P=0&h=180",
                             Publisher = "NXB Công Nghệ",
                             Quantity = 12,
                             Title = "Trí Tuệ Nhân Tạo",
@@ -311,7 +308,7 @@ namespace WPF_SERVER.Migrations
                             Author = "Ichiro Kishimi",
                             CategoryID = 5,
                             Description = "Khám phá triết lý sống tự do và hạnh phúc.",
-                            ImagePath = "images/dambighet.jpg",
+                            ImagePath = "https://tse2.mm.bing.net/th/id/OIP.aoxXOQGIGLsQBkklJZDzCQHaKL?pid=Api&P=0&h=180",
                             Publisher = "NXB Trẻ",
                             Quantity = 15,
                             Title = "Dám Bị Ghét",
@@ -323,7 +320,7 @@ namespace WPF_SERVER.Migrations
                             Author = "Charles Duhigg",
                             CategoryID = 5,
                             Description = "Cách hình thành và thay đổi thói quen.",
-                            ImagePath = "images/habit.jpg",
+                            ImagePath = "https://tse2.mm.bing.net/th/id/OIP.aoxXOQGIGLsQBkklJZDzCQHaKL?pid=Api&P=0&h=180",
                             Publisher = "NXB Lao Động",
                             Quantity = 10,
                             Title = "Sức Mạnh Của Thói Quen",
@@ -335,7 +332,7 @@ namespace WPF_SERVER.Migrations
                             Author = "George Clason",
                             CategoryID = 5,
                             Description = "Những nguyên tắc tài chính đơn giản mà hiệu quả.",
-                            ImagePath = "images/babylon.jpg",
+                            ImagePath = "https://tse2.mm.bing.net/th/id/OIP.aoxXOQGIGLsQBkklJZDzCQHaKL?pid=Api&P=0&h=180",
                             Publisher = "NXB Kinh Tế",
                             Quantity = 11,
                             Title = "Người Giàu Có Nhất Thành Babylon",
@@ -347,7 +344,7 @@ namespace WPF_SERVER.Migrations
                             Author = "Thích Nhật Từ",
                             CategoryID = 5,
                             Description = "Sách hướng dẫn sống chậm, sống bình an.",
-                            ImagePath = "images/tinhtam.jpg",
+                            ImagePath = "https://tse2.mm.bing.net/th/id/OIP.aoxXOQGIGLsQBkklJZDzCQHaKL?pid=Api&P=0&h=180",
                             Publisher = "NXB Tôn Giáo",
                             Quantity = 13,
                             Title = "Tĩnh Tâm Giữa Cuộc Sống Hối Hả",
@@ -359,7 +356,7 @@ namespace WPF_SERVER.Migrations
                             Author = "Trác Nhã",
                             CategoryID = 5,
                             Description = "Nghệ thuật giao tiếp và ứng xử thông minh.",
-                            ImagePath = "images/kheoanno.jpg",
+                            ImagePath = "https://tse2.mm.bing.net/th/id/OIP.aoxXOQGIGLsQBkklJZDzCQHaKL?pid=Api&P=0&h=180",
                             Publisher = "NXB Trẻ",
                             Quantity = 14,
                             Title = "Khéo Ăn Nói Sẽ Có Được Thiên Hạ",
@@ -371,7 +368,7 @@ namespace WPF_SERVER.Migrations
                             Author = "Tony Buzan",
                             CategoryID = 6,
                             Description = "Cải thiện khả năng ghi nhớ và học nhanh.",
-                            ImagePath = "images/hoctap.jpg",
+                            ImagePath = "https://tse2.mm.bing.net/th/id/OIP.aoxXOQGIGLsQBkklJZDzCQHaKL?pid=Api&P=0&h=180",
                             Publisher = "NXB Giáo Dục",
                             Quantity = 10,
                             Title = "Phương Pháp Học Tập Siêu Tốc",
@@ -383,7 +380,7 @@ namespace WPF_SERVER.Migrations
                             Author = "Tony Buzan",
                             CategoryID = 6,
                             Description = "Phương pháp tư duy trực quan giúp ghi nhớ hiệu quả.",
-                            ImagePath = "images/mindmap.jpg",
+                            ImagePath = "https://tse2.mm.bing.net/th/id/OIP.aoxXOQGIGLsQBkklJZDzCQHaKL?pid=Api&P=0&h=180",
                             Publisher = "NXB Giáo Dục",
                             Quantity = 9,
                             Title = "Mind Map - Bản Đồ Tư Duy",
@@ -395,7 +392,7 @@ namespace WPF_SERVER.Migrations
                             Author = "Nguyễn Thành Nhân",
                             CategoryID = 6,
                             Description = "Bí quyết học tập hiệu quả cho học sinh.",
-                            ImagePath = "images/hocgioi.jpg",
+                            ImagePath = "https://tse2.mm.bing.net/th/id/OIP.aoxXOQGIGLsQBkklJZDzCQHaKL?pid=Api&P=0&h=180",
                             Publisher = "NXB Trẻ",
                             Quantity = 11,
                             Title = "Học Giỏi Không Khó",
@@ -407,7 +404,7 @@ namespace WPF_SERVER.Migrations
                             Author = "Raymond Murphy",
                             CategoryID = 6,
                             Description = "Ngữ pháp tiếng Anh dễ hiểu và thực tế.",
-                            ImagePath = "images/grammar.jpg",
+                            ImagePath = "https://tse2.mm.bing.net/th/id/OIP.aoxXOQGIGLsQBkklJZDzCQHaKL?pid=Api&P=0&h=180",
                             Publisher = "Cambridge",
                             Quantity = 20,
                             Title = "English Grammar in Use",
@@ -419,7 +416,7 @@ namespace WPF_SERVER.Migrations
                             Author = "Nguyễn Văn Dũng",
                             CategoryID = 6,
                             Description = "Cách tư duy phản biện và giải quyết vấn đề.",
-                            ImagePath = "images/logic.jpg",
+                            ImagePath = "https://tse2.mm.bing.net/th/id/OIP.aoxXOQGIGLsQBkklJZDzCQHaKL?pid=Api&P=0&h=180",
                             Publisher = "NXB Tri Thức",
                             Quantity = 10,
                             Title = "Tư Duy Logic",
@@ -431,7 +428,7 @@ namespace WPF_SERVER.Migrations
                             Author = "Fujiko F. Fujio",
                             CategoryID = 7,
                             Description = "Truyện tranh kinh điển của Nhật Bản về chú mèo máy.",
-                            ImagePath = "images/doraemon1.jpg",
+                            ImagePath = "https://tse2.mm.bing.net/th/id/OIP.aoxXOQGIGLsQBkklJZDzCQHaKL?pid=Api&P=0&h=180",
                             Publisher = "NXB Kim Đồng",
                             Quantity = 25,
                             Title = "Doraemon Tập 1",
@@ -443,7 +440,7 @@ namespace WPF_SERVER.Migrations
                             Author = "Lê Linh",
                             CategoryID = 7,
                             Description = "Truyện tranh Việt Nam nổi tiếng về tuổi thơ.",
-                            ImagePath = "images/thandong.jpg",
+                            ImagePath = "https://tse2.mm.bing.net/th/id/OIP.aoxXOQGIGLsQBkklJZDzCQHaKL?pid=Api&P=0&h=180",
                             Publisher = "NXB Trẻ",
                             Quantity = 18,
                             Title = "Thần Đồng Đất Việt",
@@ -455,7 +452,7 @@ namespace WPF_SERVER.Migrations
                             Author = "Tetsuko Kuroyanagi",
                             CategoryID = 7,
                             Description = "Câu chuyện cảm động về cô bé Totto-Chan.",
-                            ImagePath = "images/tottochan.jpg",
+                            ImagePath = "https://tse2.mm.bing.net/th/id/OIP.aoxXOQGIGLsQBkklJZDzCQHaKL?pid=Api&P=0&h=180",
                             Publisher = "NXB Trẻ",
                             Quantity = 10,
                             Title = "Totto-Chan Bên Cửa Sổ",
@@ -467,7 +464,7 @@ namespace WPF_SERVER.Migrations
                             Author = "Nguyễn Nhật Ánh",
                             CategoryID = 7,
                             Description = "Truyện dài hấp dẫn dành cho thiếu nhi Việt Nam.",
-                            ImagePath = "images/kinhvanhoa.jpg",
+                            ImagePath = "https://tse2.mm.bing.net/th/id/OIP.aoxXOQGIGLsQBkklJZDzCQHaKL?pid=Api&P=0&h=180",
                             Publisher = "NXB Kim Đồng",
                             Quantity = 16,
                             Title = "Kính Vạn Hoa",
@@ -479,7 +476,7 @@ namespace WPF_SERVER.Migrations
                             Author = "Nguyễn Minh Châu",
                             CategoryID = 7,
                             Description = "Truyện ngắn nổi tiếng về tình người và nhân sinh.",
-                            ImagePath = "images/chiecvthuyen.jpg",
+                            ImagePath = "https://tse2.mm.bing.net/th/id/OIP.aoxXOQGIGLsQBkklJZDzCQHaKL?pid=Api&P=0&h=180",
                             Publisher = "NXB Văn Học",
                             Quantity = 14,
                             Title = "Chiếc Thuyền Ngoài Xa",
@@ -491,7 +488,7 @@ namespace WPF_SERVER.Migrations
                             Author = "Andrew Ng",
                             CategoryID = 8,
                             Description = "Giới thiệu về học máy và các thuật toán cơ bản.",
-                            ImagePath = "images/ml.jpg",
+                            ImagePath = "https://tse2.mm.bing.net/th/id/OIP.aoxXOQGIGLsQBkklJZDzCQHaKL?pid=Api&P=0&h=180",
                             Publisher = "NXB CNTT",
                             Quantity = 12,
                             Title = "Machine Learning Cơ Bản",
@@ -503,7 +500,7 @@ namespace WPF_SERVER.Migrations
                             Author = "François Chollet",
                             CategoryID = 8,
                             Description = "Ứng dụng deep learning trong thực tế.",
-                            ImagePath = "images/deeplearning.jpg",
+                            ImagePath = "https://tse2.mm.bing.net/th/id/OIP.aoxXOQGIGLsQBkklJZDzCQHaKL?pid=Api&P=0&h=180",
                             Publisher = "O’Reilly",
                             Quantity = 10,
                             Title = "Deep Learning Với Python",
@@ -515,7 +512,7 @@ namespace WPF_SERVER.Migrations
                             Author = "Nguyễn Thanh Tùng",
                             CategoryID = 8,
                             Description = "Kiến thức nền tảng về thiết kế và truy vấn cơ sở dữ liệu.",
-                            ImagePath = "images/database.jpg",
+                            ImagePath = "https://tse2.mm.bing.net/th/id/OIP.aoxXOQGIGLsQBkklJZDzCQHaKL?pid=Api&P=0&h=180",
                             Publisher = "NXB Giáo Dục",
                             Quantity = 8,
                             Title = "Cơ Sở Dữ Liệu",
@@ -527,7 +524,7 @@ namespace WPF_SERVER.Migrations
                             Author = "Kevin Mitnick",
                             CategoryID = 8,
                             Description = "Những kỹ thuật bảo mật mạng và phòng chống hacker.",
-                            ImagePath = "images/security.jpg",
+                            ImagePath = "https://tse2.mm.bing.net/th/id/OIP.aoxXOQGIGLsQBkklJZDzCQHaKL?pid=Api&P=0&h=180",
                             Publisher = "NXB Công Nghệ",
                             Quantity = 9,
                             Title = "An Toàn Mạng",
@@ -539,7 +536,7 @@ namespace WPF_SERVER.Migrations
                             Author = "Trần Quang Hải",
                             CategoryID = 8,
                             Description = "Hướng dẫn phát triển ứng dụng di động Android.",
-                            ImagePath = "images/mobile.jpg",
+                            ImagePath = "https://tse2.mm.bing.net/th/id/OIP.aoxXOQGIGLsQBkklJZDzCQHaKL?pid=Api&P=0&h=180",
                             Publisher = "NXB CNTT",
                             Quantity = 13,
                             Title = "Phát Triển Ứng Dụng Di Động",
@@ -551,7 +548,7 @@ namespace WPF_SERVER.Migrations
                             Author = "Trần Quốc Vượng",
                             CategoryID = 9,
                             Description = "Khái quát lịch sử dân tộc Việt Nam thời kỳ đầu.",
-                            ImagePath = "images/lsvn1.jpg",
+                            ImagePath = "https://tse2.mm.bing.net/th/id/OIP.aoxXOQGIGLsQBkklJZDzCQHaKL?pid=Api&P=0&h=180",
                             Publisher = "NXB Giáo Dục",
                             Quantity = 10,
                             Title = "Lịch Sử Việt Nam Tập 1",
@@ -563,7 +560,7 @@ namespace WPF_SERVER.Migrations
                             Author = "Nguyễn Văn Cường",
                             CategoryID = 9,
                             Description = "Tổng quan về địa lý, vùng miền, khí hậu Việt Nam.",
-                            ImagePath = "images/dialy.jpg",
+                            ImagePath = "https://tse2.mm.bing.net/th/id/OIP.aoxXOQGIGLsQBkklJZDzCQHaKL?pid=Api&P=0&h=180",
                             Publisher = "NXB Giáo Dục",
                             Quantity = 8,
                             Title = "Địa Lý Việt Nam",
@@ -575,7 +572,7 @@ namespace WPF_SERVER.Migrations
                             Author = "Winston Churchill",
                             CategoryID = 9,
                             Description = "Tổng hợp diễn biến Thế chiến II qua lời kể nhân chứng.",
-                            ImagePath = "images/worldwar2.jpg",
+                            ImagePath = "https://tse2.mm.bing.net/th/id/OIP.aoxXOQGIGLsQBkklJZDzCQHaKL?pid=Api&P=0&h=180",
                             Publisher = "NXB Thế Giới",
                             Quantity = 7,
                             Title = "Thế Chiến Thứ Hai",
@@ -587,7 +584,7 @@ namespace WPF_SERVER.Migrations
                             Author = "National Geographic",
                             CategoryID = 9,
                             Description = "Bản đồ chi tiết của các quốc gia trên thế giới.",
-                            ImagePath = "images/map.jpg",
+                            ImagePath = "https://tse2.mm.bing.net/th/id/OIP.aoxXOQGIGLsQBkklJZDzCQHaKL?pid=Api&P=0&h=180",
                             Publisher = "NXB Tri Thức",
                             Quantity = 10,
                             Title = "Bản Đồ Thế Giới",
@@ -599,7 +596,7 @@ namespace WPF_SERVER.Migrations
                             Author = "Will Durant",
                             CategoryID = 9,
                             Description = "Khám phá các nền văn minh rực rỡ trong lịch sử nhân loại.",
-                            ImagePath = "images/codai.jpg",
+                            ImagePath = "https://tse2.mm.bing.net/th/id/OIP.aoxXOQGIGLsQBkklJZDzCQHaKL?pid=Api&P=0&h=180",
                             Publisher = "NXB Văn Học",
                             Quantity = 9,
                             Title = "Những Nền Văn Minh Cổ Đại",
@@ -611,7 +608,7 @@ namespace WPF_SERVER.Migrations
                             Author = "Phạm Đức Lợi",
                             CategoryID = 10,
                             Description = "Giới thiệu các kỹ thuật nhiếp ảnh và cách sử dụng ánh sáng.",
-                            ImagePath = "images/nhiepanh.jpg",
+                            ImagePath = "https://tse2.mm.bing.net/th/id/OIP.aoxXOQGIGLsQBkklJZDzCQHaKL?pid=Api&P=0&h=180",
                             Publisher = "NXB Lao Động",
                             Quantity = 9,
                             Title = "Nhiếp Ảnh Cơ Bản",
@@ -623,7 +620,7 @@ namespace WPF_SERVER.Migrations
                             Author = "Trần Mỹ Duyên",
                             CategoryID = 10,
                             Description = "Hướng dẫn thiết kế nhanh với công cụ Canva cho người mới bắt đầu.",
-                            ImagePath = "images/canva.jpg",
+                            ImagePath = "https://tse2.mm.bing.net/th/id/OIP.aoxXOQGIGLsQBkklJZDzCQHaKL?pid=Api&P=0&h=180",
                             Publisher = "NXB Thông Tin",
                             Quantity = 7,
                             Title = "Thiết Kế Đồ Họa Bằng Canva",
@@ -635,7 +632,7 @@ namespace WPF_SERVER.Migrations
                             Author = "Ngô Bảo Duy",
                             CategoryID = 10,
                             Description = "Phân tích các trào lưu nghệ thuật hiện đại và các họa sĩ nổi bật.",
-                            ImagePath = "images/mythuat.jpg",
+                            ImagePath = "https://tse2.mm.bing.net/th/id/OIP.aoxXOQGIGLsQBkklJZDzCQHaKL?pid=Api&P=0&h=180",
                             Publisher = "NXB Mỹ Thuật",
                             Quantity = 6,
                             Title = "Mỹ Thuật Hiện Đại",
@@ -647,7 +644,7 @@ namespace WPF_SERVER.Migrations
                             Author = "Hoàng Tấn Đạt",
                             CategoryID = 10,
                             Description = "Giới thiệu nguyên lý thiết kế nội thất hiện đại và ứng dụng thực tế.",
-                            ImagePath = "images/noithat.jpg",
+                            ImagePath = "https://tse2.mm.bing.net/th/id/OIP.aoxXOQGIGLsQBkklJZDzCQHaKL?pid=Api&P=0&h=180",
                             Publisher = "NXB Kiến Trúc",
                             Quantity = 5,
                             Title = "Thiết Kế Nội Thất Ứng Dụng",
@@ -659,7 +656,7 @@ namespace WPF_SERVER.Migrations
                             Author = "Trịnh Văn Lâm",
                             CategoryID = 10,
                             Description = "Khám phá sự phát triển của nghệ thuật từ cổ đại đến hiện đại.",
-                            ImagePath = "images/lichsunghethuat.jpg",
+                            ImagePath = "https://tse2.mm.bing.net/th/id/OIP.aoxXOQGIGLsQBkklJZDzCQHaKL?pid=Api&P=0&h=180",
                             Publisher = "NXB Văn Hóa",
                             Quantity = 8,
                             Title = "Lịch Sử Nghệ Thuật Thế Giới",
@@ -5933,7 +5930,7 @@ namespace WPF_SERVER.Migrations
                             CopyID = 231,
                             DueDate = new DateTime(2024, 12, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             ReturnDate = new DateTime(2024, 12, 10, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Status = "Returned"
+                            Status = "Pending"
                         },
                         new
                         {
@@ -5943,7 +5940,7 @@ namespace WPF_SERVER.Migrations
                             CopyID = 56,
                             DueDate = new DateTime(2024, 12, 5, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             ReturnDate = new DateTime(2024, 12, 5, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Status = "Returned"
+                            Status = "Pending"
                         },
                         new
                         {
@@ -5953,7 +5950,7 @@ namespace WPF_SERVER.Migrations
                             CopyID = 421,
                             DueDate = new DateTime(2025, 1, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             ReturnDate = new DateTime(2025, 1, 10, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Status = "Returned"
+                            Status = "Pending"
                         },
                         new
                         {
@@ -5963,7 +5960,7 @@ namespace WPF_SERVER.Migrations
                             CopyID = 17,
                             DueDate = new DateTime(2025, 1, 5, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             ReturnDate = new DateTime(2025, 1, 30, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Status = "Returned"
+                            Status = "Pending"
                         },
                         new
                         {
@@ -5973,7 +5970,7 @@ namespace WPF_SERVER.Migrations
                             CopyID = 509,
                             DueDate = new DateTime(2025, 1, 10, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             ReturnDate = new DateTime(2025, 1, 15, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Status = "Returned"
+                            Status = "Pending"
                         },
                         new
                         {
@@ -5983,7 +5980,7 @@ namespace WPF_SERVER.Migrations
                             CopyID = 153,
                             DueDate = new DateTime(2025, 2, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             ReturnDate = new DateTime(2025, 2, 15, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Status = "Returned"
+                            Status = "Pending"
                         },
                         new
                         {
@@ -5993,7 +5990,7 @@ namespace WPF_SERVER.Migrations
                             CopyID = 301,
                             DueDate = new DateTime(2025, 2, 10, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             ReturnDate = new DateTime(2025, 2, 28, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Status = "Returned"
+                            Status = "Pending"
                         },
                         new
                         {
@@ -6003,7 +6000,7 @@ namespace WPF_SERVER.Migrations
                             CopyID = 455,
                             DueDate = new DateTime(2025, 2, 20, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             ReturnDate = new DateTime(2025, 2, 15, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Status = "Returned"
+                            Status = "Pending"
                         },
                         new
                         {
@@ -6013,7 +6010,7 @@ namespace WPF_SERVER.Migrations
                             CopyID = 22,
                             DueDate = new DateTime(2025, 3, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             ReturnDate = new DateTime(2025, 3, 15, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Status = "Returned"
+                            Status = "Pending"
                         },
                         new
                         {
@@ -6023,7 +6020,7 @@ namespace WPF_SERVER.Migrations
                             CopyID = 340,
                             DueDate = new DateTime(2025, 3, 15, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             ReturnDate = new DateTime(2025, 3, 20, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Status = "Returned"
+                            Status = "Pending"
                         },
                         new
                         {
@@ -6338,7 +6335,7 @@ namespace WPF_SERVER.Migrations
                             CopyID = 102,
                             DueDate = new DateTime(2024, 12, 10, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             ReturnDate = new DateTime(2024, 12, 15, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Status = "Returned"
+                            Status = "Denied"
                         },
                         new
                         {
@@ -6348,7 +6345,7 @@ namespace WPF_SERVER.Migrations
                             CopyID = 399,
                             DueDate = new DateTime(2024, 12, 20, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             ReturnDate = new DateTime(2024, 12, 28, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Status = "Returned"
+                            Status = "Denied"
                         },
                         new
                         {
@@ -6358,7 +6355,7 @@ namespace WPF_SERVER.Migrations
                             CopyID = 77,
                             DueDate = new DateTime(2025, 1, 10, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             ReturnDate = new DateTime(2025, 1, 11, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Status = "Returned"
+                            Status = "Denied"
                         },
                         new
                         {
@@ -6368,7 +6365,7 @@ namespace WPF_SERVER.Migrations
                             CopyID = 250,
                             DueDate = new DateTime(2025, 1, 20, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             ReturnDate = new DateTime(2025, 1, 25, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Status = "Returned"
+                            Status = "Denied"
                         },
                         new
                         {
@@ -6378,7 +6375,7 @@ namespace WPF_SERVER.Migrations
                             CopyID = 511,
                             DueDate = new DateTime(2025, 3, 10, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             ReturnDate = new DateTime(2025, 3, 20, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Status = "Returned"
+                            Status = "Denied"
                         },
                         new
                         {
@@ -6388,7 +6385,7 @@ namespace WPF_SERVER.Migrations
                             CopyID = 55,
                             DueDate = new DateTime(2025, 4, 15, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             ReturnDate = new DateTime(2025, 4, 10, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Status = "Returned"
+                            Status = "Denied"
                         },
                         new
                         {
@@ -6398,7 +6395,7 @@ namespace WPF_SERVER.Migrations
                             CopyID = 320,
                             DueDate = new DateTime(2025, 5, 10, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             ReturnDate = new DateTime(2025, 5, 18, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Status = "Returned"
+                            Status = "Denied"
                         },
                         new
                         {
@@ -6507,7 +6504,7 @@ namespace WPF_SERVER.Migrations
                             CopyID = 143,
                             DueDate = new DateTime(2025, 2, 25, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             ReturnDate = new DateTime(2025, 2, 28, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Status = "Returned"
+                            Status = "Denied"
                         },
                         new
                         {
@@ -6517,7 +6514,7 @@ namespace WPF_SERVER.Migrations
                             CopyID = 405,
                             DueDate = new DateTime(2025, 5, 20, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             ReturnDate = new DateTime(2025, 5, 21, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Status = "Returned"
+                            Status = "Denied"
                         },
                         new
                         {
@@ -6607,7 +6604,7 @@ namespace WPF_SERVER.Migrations
                             CopyID = 20,
                             DueDate = new DateTime(2024, 12, 25, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             ReturnDate = new DateTime(2025, 1, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Status = "Returned"
+                            Status = "Borrowed"
                         },
                         new
                         {
@@ -6625,7 +6622,7 @@ namespace WPF_SERVER.Migrations
                             CardID = 27,
                             CopyID = 1,
                             DueDate = new DateTime(2025, 1, 25, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Status = "Overdue"
+                            Status = "Borrowed"
                         },
                         new
                         {
@@ -6644,7 +6641,7 @@ namespace WPF_SERVER.Migrations
                             CardID = 29,
                             CopyID = 300,
                             DueDate = new DateTime(2025, 5, 10, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Status = "Overdue"
+                            Status = "Borrowed"
                         },
                         new
                         {
@@ -6653,7 +6650,7 @@ namespace WPF_SERVER.Migrations
                             CardID = 30,
                             CopyID = 2,
                             DueDate = new DateTime(2025, 7, 15, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Status = "Overdue"
+                            Status = "Borrowed"
                         },
                         new
                         {
@@ -6662,7 +6659,7 @@ namespace WPF_SERVER.Migrations
                             CardID = 31,
                             CopyID = 404,
                             DueDate = new DateTime(2025, 9, 10, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            Status = "Overdue"
+                            Status = "Borrowed"
                         },
                         new
                         {
@@ -7515,52 +7512,62 @@ namespace WPF_SERVER.Migrations
                         new
                         {
                             CategoryID = 1,
-                            CategoryName = "Lập trình"
+                            CategoryName = "Lập trình",
+                            ImagePath = "https://tse2.mm.bing.net/th/id/OIP.m52vYhJ2jVlcpEVv2Oz8xQHaEj?pid=Api&P=0&h=180"
                         },
                         new
                         {
                             CategoryID = 2,
-                            CategoryName = "Tiểu thuyết"
+                            CategoryName = "Tiểu thuyết",
+                            ImagePath = "https://tse3.mm.bing.net/th/id/OIP.a5VhtvyWiR2sLT3GbH8kZgHaGj?pid=Api&P=0&h=180"
                         },
                         new
                         {
                             CategoryID = 3,
-                            CategoryName = "Kinh tế"
+                            CategoryName = "Kinh tế",
+                            ImagePath = "https://tse2.mm.bing.net/th/id/OIP.7VWeaI11faKkRpFZf5SjbgHaHa?pid=Api&P=0&h=180"
                         },
                         new
                         {
                             CategoryID = 4,
-                            CategoryName = "Khoa học"
+                            CategoryName = "Khoa học",
+                            ImagePath = "https://static.tapchitaichinh.vn/800x450/images/upload/phammaihanh/2015_06_23/khoa2_CAVW.jpg"
                         },
                         new
                         {
                             CategoryID = 5,
-                            CategoryName = "Tâm lý - Kỹ năng sống"
+                            CategoryName = "Tâm lý - Kỹ năng sống",
+                            ImagePath = "https://tse3.mm.bing.net/th/id/OIP.3O6w9XSt-fcn9nTWD-DfHQHaFj?pid=Api&P=0&h=180"
                         },
                         new
                         {
                             CategoryID = 6,
-                            CategoryName = "Giáo dục - Học tập"
+                            CategoryName = "Giáo dục - Học tập",
+                            ImagePath = "https://tse1.mm.bing.net/th/id/OIP.chDnW4SpLZpV7vdxW3YAZwHaEc?pid=Api&P=0&h=180"
                         },
                         new
                         {
                             CategoryID = 7,
-                            CategoryName = "Thiếu nhi"
+                            CategoryName = "Thiếu nhi",
+                            ImagePath = "https://tse3.mm.bing.net/th/id/OIP.gtuhGq8GvR-ekdtq0kn7TgHaHa?pid=Api&P=0&h=180"
                         },
                         new
                         {
                             CategoryID = 8,
-                            CategoryName = "Công nghệ thông tin"
+                            CategoryName = "Công nghệ thông tin",
+                            ImagePath = "https://tse1.mm.bing.net/th/id/OIP.CKw8fflxOcKO157ROlLJmgHaKu?pid=Api&P=0&h=180"
                         },
                         new
                         {
                             CategoryID = 9,
-                            CategoryName = "Lịch sử - Địa lý"
+                            CategoryName = "Lịch sử - Địa lý",
+                            ImagePath = "https://tse4.mm.bing.net/th/id/OIP.c4pf_buKluwvRJ9J9L7k5QHaLp?pid=Api&P=0&h=180"
                         },
                         new
                         {
                             CategoryID = 10,
-                            CategoryName = "Nghệ thuật - Thiết kế"
+                            CategoryName = "Nghệ thuật - Thiết kế",
+                            ImagePath = "https://tse4.mm.bing.net/th/id/OIP.VFj6qdz3poMtDDmVsuXrdAHaEK?pid=Api&P=0&h=180"
                         });
                 });
 
