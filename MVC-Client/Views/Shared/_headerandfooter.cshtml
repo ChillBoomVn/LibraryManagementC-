@@ -186,7 +186,6 @@
                 </button>
 
 
-
                 <div class="collapse navbar-collapse" id="navbarNav">
                     <ul class="navbar-nav ms-lg-auto">
                         <li class="nav-item">
@@ -196,7 +195,6 @@
                         <li class="nav-item">
                             <a class="nav-link" asp-controller="Cards" asp-action="MyCards">📚 Thẻ mượn của tôi</a>
                         </li>
-
 
 						@if (userId.HasValue && (roleId == 2 || roleId == 3))
 						{
@@ -470,9 +468,6 @@
 
 
 
-	<script src="~/js/bootstrap.bundle.min.js"></script>
-	@await RenderSectionAsync("Scripts", required: false)
-
-
+    <script src="~/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>

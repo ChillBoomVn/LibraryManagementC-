@@ -10,7 +10,6 @@ namespace MVC_Client.Controllers
         protected string? AuthToken => HttpContext.Session.GetString("AuthToken");
 
         protected bool IsAuthenticated => CurrentUserId.HasValue;
-
         protected bool IsUser => CurrentRoleId == 5;
         protected bool IsLibrarian => CurrentRoleId == 3;
         protected bool IsSecretary => CurrentRoleId == 4;
@@ -18,7 +17,6 @@ namespace MVC_Client.Controllers
         protected bool IsAdmin => CurrentRoleId == 1;
 
         // Kiểm tra đã đăng nhập hay chưa
-
         protected IActionResult CheckAuth()
         {
             if (!IsAuthenticated)
@@ -28,6 +26,7 @@ namespace MVC_Client.Controllers
             return null;
         }
 
+        // Kiểm tra từng Role cụ thể
         protected IActionResult CheckAdminRole()
         {
             var authCheck = CheckAuth();
@@ -76,6 +75,8 @@ namespace MVC_Client.Controllers
             return null;
         }
 
+        // Kiểm tra nhiều Role cùng 1 lúc
+        // Ví dụ 1 trang nhưng sẽ có nhiều Role vào được
         protected IActionResult CheckRoles(params int[] allowedRoleIds)
         {
             var authCheck = CheckAuth();
@@ -87,5 +88,11 @@ namespace MVC_Client.Controllers
             }
             return null;
         }
+
+        // Kiểm tra role có quyền cao hơn hoặc bằng
+        /*protected bool HasMinimumRole(int minimumRoleId)
+        {
+            return CurrentRoleId.HasValue && CurrentRoleId.Value >= minimumRoleId;
+        }*/
     }
 }
