@@ -3,12 +3,12 @@
   "WorkspaceRootPath": "C:\\Users\\admin\\prn222_g3\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|c:\\users\\admin\\prn222_g3\\mvc-client\\views\\shared\\_headerandfooter.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|solutionrelative:mvc-client\\views\\shared\\_headerandfooter.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|c:\\users\\admin\\prn222_g3\\mvc-client\\views\\accountant\\_accountantlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|solutionrelative:mvc-client\\views\\accountant\\_accountantlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|c:\\users\\admin\\prn222_g3\\mvc-client\\views\\shared\\_headerandfooter.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|solutionrelative:mvc-client\\views\\shared\\_headerandfooter.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|c:\\users\\admin\\prn222_g3\\mvc-client\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -46,7 +46,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 133,
+          "SelectedChildIndex": 132,
           "Children": [
             {
               "$type": "Bookmark",
@@ -554,10 +554,6 @@
             },
             {
               "$type": "Bookmark",
-              "Name": "ST:83:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
-            },
-            {
-              "$type": "Bookmark",
               "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
             },
             {
@@ -569,6 +565,10 @@
               "Name": "ST:84:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
             },
             {
+              "$type": "Bookmark",
+              "Name": "ST:82:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
               "$type": "Document",
               "DocumentIndex": 3,
               "Title": "Index.cshtml",
@@ -578,8 +578,7 @@
               "RelativeToolTip": "MVC-Client\\Views\\Accountant\\Index.cshtml",
               "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-11-08T02:41:04.933Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-08T02:41:04.933Z"
             },
             {
               "$type": "Document",
@@ -591,25 +590,24 @@
               "RelativeToolTip": "MVC-Client\\wwwroot\\css\\accountant.css",
               "ViewState": "AgIAAJgAAAAAAAAAAAAAALIAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
-              "WhenOpened": "2025-11-08T02:38:50.147Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-08T02:38:50.147Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 0,
               "Title": "_AccountantLayout.cshtml",
               "DocumentMoniker": "C:\\Users\\admin\\prn222_g3\\MVC-Client\\Views\\Accountant\\_AccountantLayout.cshtml",
               "RelativeDocumentMoniker": "MVC-Client\\Views\\Accountant\\_AccountantLayout.cshtml",
               "ToolTip": "C:\\Users\\admin\\prn222_g3\\MVC-Client\\Views\\Accountant\\_AccountantLayout.cshtml",
               "RelativeToolTip": "MVC-Client\\Views\\Accountant\\_AccountantLayout.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFwAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAADwAAAAAAAAAAAAAAFwAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
               "WhenOpened": "2025-11-08T02:38:01.332Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "_headerandfooter.cshtml",
               "DocumentMoniker": "C:\\Users\\admin\\prn222_g3\\MVC-Client\\Views\\Shared\\_headerandfooter.cshtml",
               "RelativeDocumentMoniker": "MVC-Client\\Views\\Shared\\_headerandfooter.cshtml",
@@ -622,7 +620,7 @@
             },
             {
               "$type": "Bookmark",
-              "Name": "ST:82:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+              "Name": "ST:83:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
             },
             {
               "$type": "Document",
@@ -634,8 +632,7 @@
               "RelativeToolTip": "MVC-Client\\Controllers\\UsersController.cs",
               "ViewState": "AgIAACMAAAAAAAAAAAAgwDMAAABAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-08T02:31:50.028Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-08T02:31:50.028Z"
             },
             {
               "$type": "Document",
@@ -647,8 +644,7 @@
               "RelativeToolTip": "MVC-Client\\Views\\Librarian\\Index.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-11-08T02:29:11.3Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-08T02:29:11.3Z"
             },
             {
               "$type": "Document",
@@ -660,8 +656,7 @@
               "RelativeToolTip": "MVC-Client\\Views\\Manager\\BookStats.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-11-08T02:29:01.03Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-08T02:29:01.03Z"
             },
             {
               "$type": "Document",
@@ -673,8 +668,7 @@
               "RelativeToolTip": "MVC-Client\\Views\\Manager\\Index.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-11-08T02:28:52.044Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-08T02:28:52.044Z"
             },
             {
               "$type": "Document",
@@ -686,8 +680,7 @@
               "RelativeToolTip": "MVC-Client\\Views\\Shared\\_AuthLayout.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-11-08T02:27:38.238Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-08T02:27:38.238Z"
             }
           ]
         },

@@ -3,16 +3,44 @@
   "WorkspaceRootPath": "C:\\Users\\admin\\prn222_g3\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|c:\\users\\admin\\prn222_g3\\mvc-client\\views\\manager\\managerlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|solutionrelative:mvc-client\\views\\manager\\managerlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|c:\\users\\admin\\prn222_g3\\mvc-client\\views\\manager\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|solutionrelative:mvc-client\\views\\manager\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|c:\\users\\admin\\prn222_g3\\mvc-client\\views\\manager\\bookstats.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|solutionrelative:mvc-client\\views\\manager\\bookstats.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|c:\\users\\admin\\prn222_g3\\mvc-client\\views\\manager\\activeusers.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|solutionrelative:mvc-client\\views\\manager\\activeusers.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|c:\\users\\admin\\prn222_g3\\mvc-client\\controllers\\managercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|solutionrelative:mvc-client\\controllers\\managercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{48C712F1-E257-F5DE-0408-7B2FC87CF822}|WPF-SERVER\\WPF-SERVER.csproj|c:\\users\\admin\\prn222_g3\\wpf-server\\services\\implementations\\managerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{48C712F1-E257-F5DE-0408-7B2FC87CF822}|WPF-SERVER\\WPF-SERVER.csproj|solutionrelative:wpf-server\\services\\implementations\\managerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{48C712F1-E257-F5DE-0408-7B2FC87CF822}|WPF-SERVER\\WPF-SERVER.csproj|c:\\users\\admin\\prn222_g3\\wpf-server\\services\\implementations\\accountantservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{48C712F1-E257-F5DE-0408-7B2FC87CF822}|WPF-SERVER\\WPF-SERVER.csproj|solutionrelative:wpf-server\\services\\implementations\\accountantservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|c:\\users\\admin\\prn222_g3\\mvc-client\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|solutionrelative:mvc-client\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|c:\\users\\admin\\prn222_g3\\mvc-client\\views\\accountant\\_accountantlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|solutionrelative:mvc-client\\views\\accountant\\_accountantlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|c:\\users\\admin\\prn222_g3\\mvc-client\\views\\shared\\_headerandfooter.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|solutionrelative:mvc-client\\views\\shared\\_headerandfooter.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|c:\\users\\admin\\prn222_g3\\mvc-client\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|solutionrelative:mvc-client\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|c:\\users\\admin\\prn222_g3\\mvc-client\\views\\accountant\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
@@ -27,14 +55,6 @@
       "RelativeMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|solutionrelative:mvc-client\\views\\librarian\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|c:\\users\\admin\\prn222_g3\\mvc-client\\views\\manager\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|solutionrelative:mvc-client\\views\\manager\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|c:\\users\\admin\\prn222_g3\\mvc-client\\views\\manager\\bookstats.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|solutionrelative:mvc-client\\views\\manager\\bookstats.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|c:\\users\\admin\\prn222_g3\\mvc-client\\views\\shared\\_authlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{42D1D852-D0C2-4594-B5F2-BEA776DD08E9}|MVC-Client\\MVC-Client.csproj|solutionrelative:mvc-client\\views\\shared\\_authlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     }
@@ -46,7 +66,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 132,
+          "SelectedChildIndex": 126,
           "Children": [
             {
               "$type": "Bookmark",
@@ -553,24 +573,111 @@
               "Name": "ST:81:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
             },
             {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ManagerLayout.cshtml",
+              "DocumentMoniker": "C:\\Users\\admin\\prn222_g3\\MVC-Client\\Views\\Manager\\ManagerLayout.cshtml",
+              "RelativeDocumentMoniker": "MVC-Client\\Views\\Manager\\ManagerLayout.cshtml",
+              "ToolTip": "C:\\Users\\admin\\prn222_g3\\MVC-Client\\Views\\Manager\\ManagerLayout.cshtml",
+              "RelativeToolTip": "MVC-Client\\Views\\Manager\\ManagerLayout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-08T02:55:24.935Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ActiveUsers.cshtml",
+              "DocumentMoniker": "C:\\Users\\admin\\prn222_g3\\MVC-Client\\Views\\Manager\\ActiveUsers.cshtml",
+              "RelativeDocumentMoniker": "MVC-Client\\Views\\Manager\\ActiveUsers.cshtml",
+              "ToolTip": "C:\\Users\\admin\\prn222_g3\\MVC-Client\\Views\\Manager\\ActiveUsers.cshtml",
+              "RelativeToolTip": "MVC-Client\\Views\\Manager\\ActiveUsers.cshtml",
+              "ViewState": "AgIAACoAAAAAAAAAAAAQwFYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-08T02:55:19.587Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ManagerController.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\prn222_g3\\MVC-Client\\Controllers\\ManagerController.cs",
+              "RelativeDocumentMoniker": "MVC-Client\\Controllers\\ManagerController.cs",
+              "ToolTip": "C:\\Users\\admin\\prn222_g3\\MVC-Client\\Controllers\\ManagerController.cs",
+              "RelativeToolTip": "MVC-Client\\Controllers\\ManagerController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-08T02:55:13.205Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ManagerService.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\prn222_g3\\WPF-SERVER\\Services\\Implementations\\ManagerService.cs",
+              "RelativeDocumentMoniker": "WPF-SERVER\\Services\\Implementations\\ManagerService.cs",
+              "ToolTip": "C:\\Users\\admin\\prn222_g3\\WPF-SERVER\\Services\\Implementations\\ManagerService.cs",
+              "RelativeToolTip": "WPF-SERVER\\Services\\Implementations\\ManagerService.cs",
+              "ViewState": "AgIAAGgAAAAAAAAAAAAAAIcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-08T02:54:40.368Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AccountantService.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\prn222_g3\\WPF-SERVER\\Services\\Implementations\\AccountantService.cs",
+              "RelativeDocumentMoniker": "WPF-SERVER\\Services\\Implementations\\AccountantService.cs",
+              "ToolTip": "C:\\Users\\admin\\prn222_g3\\WPF-SERVER\\Services\\Implementations\\AccountantService.cs",
+              "RelativeToolTip": "WPF-SERVER\\Services\\Implementations\\AccountantService.cs",
+              "ViewState": "AgIAAFAAAAAAAAAAAAAgwD4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-08T02:54:31.648Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Bookmark",
-              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+              "Name": "ST:83:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
             },
             {
-              "$type": "Bookmark",
-              "Name": "ST:84:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "BookStats.cshtml",
+              "DocumentMoniker": "C:\\Users\\admin\\prn222_g3\\MVC-Client\\Views\\Manager\\BookStats.cshtml",
+              "RelativeDocumentMoniker": "MVC-Client\\Views\\Manager\\BookStats.cshtml",
+              "ToolTip": "C:\\Users\\admin\\prn222_g3\\MVC-Client\\Views\\Manager\\BookStats.cshtml",
+              "RelativeToolTip": "MVC-Client\\Views\\Manager\\BookStats.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-08T02:29:01.03Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\admin\\prn222_g3\\MVC-Client\\Views\\Manager\\Index.cshtml",
+              "RelativeDocumentMoniker": "MVC-Client\\Views\\Manager\\Index.cshtml",
+              "ToolTip": "C:\\Users\\admin\\prn222_g3\\MVC-Client\\Views\\Manager\\Index.cshtml",
+              "RelativeToolTip": "MVC-Client\\Views\\Manager\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-08T02:28:52.044Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Bookmark",
               "Name": "ST:82:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
             },
             {
+              "$type": "Bookmark",
+              "Name": "ST:84:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 10,
               "Title": "Index.cshtml",
               "DocumentMoniker": "C:\\Users\\admin\\prn222_g3\\MVC-Client\\Views\\Accountant\\Index.cshtml",
               "RelativeDocumentMoniker": "MVC-Client\\Views\\Accountant\\Index.cshtml",
@@ -582,7 +689,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 11,
               "Title": "accountant.css",
               "DocumentMoniker": "C:\\Users\\admin\\prn222_g3\\MVC-Client\\wwwroot\\css\\accountant.css",
               "RelativeDocumentMoniker": "MVC-Client\\wwwroot\\css\\accountant.css",
@@ -594,7 +701,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 8,
               "Title": "_AccountantLayout.cshtml",
               "DocumentMoniker": "C:\\Users\\admin\\prn222_g3\\MVC-Client\\Views\\Accountant\\_AccountantLayout.cshtml",
               "RelativeDocumentMoniker": "MVC-Client\\Views\\Accountant\\_AccountantLayout.cshtml",
@@ -607,7 +714,28 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 7,
+              "Title": "UsersController.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\prn222_g3\\MVC-Client\\Controllers\\UsersController.cs",
+              "RelativeDocumentMoniker": "MVC-Client\\Controllers\\UsersController.cs",
+              "ToolTip": "C:\\Users\\admin\\prn222_g3\\MVC-Client\\Controllers\\UsersController.cs",
+              "RelativeToolTip": "MVC-Client\\Controllers\\UsersController.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAAwDYAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-08T02:31:50.028Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
               "Title": "_headerandfooter.cshtml",
               "DocumentMoniker": "C:\\Users\\admin\\prn222_g3\\MVC-Client\\Views\\Shared\\_headerandfooter.cshtml",
               "RelativeDocumentMoniker": "MVC-Client\\Views\\Shared\\_headerandfooter.cshtml",
@@ -615,28 +743,11 @@
               "RelativeToolTip": "MVC-Client\\Views\\Shared\\_headerandfooter.cshtml",
               "ViewState": "AgIAANsAAAAAAAAAAAAAwPEAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-11-08T02:19:15.147Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:83:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+              "WhenOpened": "2025-11-08T02:19:15.147Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "UsersController.cs",
-              "DocumentMoniker": "C:\\Users\\admin\\prn222_g3\\MVC-Client\\Controllers\\UsersController.cs",
-              "RelativeDocumentMoniker": "MVC-Client\\Controllers\\UsersController.cs",
-              "ToolTip": "C:\\Users\\admin\\prn222_g3\\MVC-Client\\Controllers\\UsersController.cs",
-              "RelativeToolTip": "MVC-Client\\Controllers\\UsersController.cs",
-              "ViewState": "AgIAACMAAAAAAAAAAAAgwDMAAABAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-08T02:31:50.028Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 12,
               "Title": "Index.cshtml",
               "DocumentMoniker": "C:\\Users\\admin\\prn222_g3\\MVC-Client\\Views\\Librarian\\Index.cshtml",
               "RelativeDocumentMoniker": "MVC-Client\\Views\\Librarian\\Index.cshtml",
@@ -648,31 +759,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "BookStats.cshtml",
-              "DocumentMoniker": "C:\\Users\\admin\\prn222_g3\\MVC-Client\\Views\\Manager\\BookStats.cshtml",
-              "RelativeDocumentMoniker": "MVC-Client\\Views\\Manager\\BookStats.cshtml",
-              "ToolTip": "C:\\Users\\admin\\prn222_g3\\MVC-Client\\Views\\Manager\\BookStats.cshtml",
-              "RelativeToolTip": "MVC-Client\\Views\\Manager\\BookStats.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-11-08T02:29:01.03Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "Index.cshtml",
-              "DocumentMoniker": "C:\\Users\\admin\\prn222_g3\\MVC-Client\\Views\\Manager\\Index.cshtml",
-              "RelativeDocumentMoniker": "MVC-Client\\Views\\Manager\\Index.cshtml",
-              "ToolTip": "C:\\Users\\admin\\prn222_g3\\MVC-Client\\Views\\Manager\\Index.cshtml",
-              "RelativeToolTip": "MVC-Client\\Views\\Manager\\Index.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-11-08T02:28:52.044Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 13,
               "Title": "_AuthLayout.cshtml",
               "DocumentMoniker": "C:\\Users\\admin\\prn222_g3\\MVC-Client\\Views\\Shared\\_AuthLayout.cshtml",
               "RelativeDocumentMoniker": "MVC-Client\\Views\\Shared\\_AuthLayout.cshtml",
