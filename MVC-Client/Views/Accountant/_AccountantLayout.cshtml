@@ -1,4 +1,13 @@
-﻿@* Accountant layout *@
+@using Microsoft.AspNetCore.Http
+
+@{
+    var userId = Context.Session.GetInt32("UserId");
+    var email = Context.Session.GetString("Email");
+    var roleId = Context.Session.GetInt32("RoleId");
+    var userAvatar = Context.Session.GetString("UserAvatar") ?? "~/Static/img/default-avatar.png";
+    bool isLoggedIn = userId != null;
+}
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -33,11 +42,48 @@
                         <a class="nav-link" asp-controller="Accountant" asp-action="Reports">Báo cáo</a>
                     </li>
                 </ul>
+                @if (!isLoggedIn)
+                {
+                    <div class="ms-4">
+                        <a asp-controller="Users" asp-action="Login" class="btn custom-btn custom-border-btn smoothscroll">
+                            Get started
+                        </a>
+                    </div>
+                }
+                else
+                {
+                    <div class="ms-4 user-profile-dropdown dropdown">
+                        <a href="#" class="d-flex align-items-center" id="userProfileDropdown"
+                           data-bs-toggle="dropdown" aria-expanded="false">
+                            <img src="https://i.pinimg.com/736x/97/3c/fc/973cfcca079333c9657855db38bdc79f.jpg" alt="User Avatar" class="user-avatar" />
+                            <span class="ms-2 text-white fw-bold user-fullname">@email</span>
+                        </a>
 
-                <div class="navbar-user">
-                    <i class="bi bi-person-circle"></i>
-                    <a class="nav-link text-white" asp-page="/Logout">Đăng xuất</a>
-                </div>
+                        <ul class="dropdown-menu dropdown-menu-end profile-dropdown-menu"
+                            aria-labelledby="userProfileDropdown">
+
+                            <li class="profile-dropdown-item px-3 py-2">
+                                <i class="bi bi-person"></i>
+                                <span class="ms-2 fw-bold user-fullname">@email</span>
+                            </li>
+
+                            <div class="profile-dropdown-divider"></div>
+
+                            <li>
+                                <form asp-action="Logout" asp-controller="Users" method="post" class="m-0">
+                                    <button type="submit"
+                                            class="profile-dropdown-item logout-btn w-100 border-0 bg-transparent text-start">
+                                        <i class="bi bi-box-arrow-right"></i>
+                                        <span>Đăng xuất</span>
+                                    </button>
+                                </form>
+                            </li>
+
+                        </ul>
+                    </div>
+                }
+
+
             </div>
         </div>
     </nav>
