@@ -10,8 +10,11 @@
         public int? CategoryID { get; set; }
         public int Quantity { get; set; } = 0;
 
+
         public string? Description { get; set; }
+
         public string? ImagePath { get; set; }  // Lưu đường dẫn (vd: "Static/img/book/DNT.jpg")
+        
 
         // Quan he
         public Category? Category { get; set; }

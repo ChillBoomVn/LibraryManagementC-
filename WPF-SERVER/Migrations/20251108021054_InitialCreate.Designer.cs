@@ -12,7 +12,7 @@ using WPF_SERVER.Data;
 namespace WPF_SERVER.Migrations
 {
     [DbContext(typeof(LibraryContext))]
-    [Migration("20251107170036_InitialCreate")]
+    [Migration("20251108021054_InitialCreate")]
     partial class InitialCreate
     {
         /// <inheritdoc />

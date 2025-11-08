@@ -18,7 +18,6 @@ namespace MVC_Client.Controllers
 
         public async Task<IActionResult> Index()
         {
-            // Lấy danh sách sách
             string bookResponse = await _tcpClientService.SendRequestAsync("BOOK|GET_ALL_BOOKS");
             List<Book> books = new();
 
@@ -34,7 +33,6 @@ namespace MVC_Client.Controllers
                 ViewBag.Error = bookResponse;
             }
 
-            // ✅ Lấy thêm danh sách category
             string categoryResponse = await _tcpClientService.SendRequestAsync("BOOK|GET_ALL_CATEGORIES");
             List<Category> categories = new();
 
@@ -46,7 +44,6 @@ namespace MVC_Client.Controllers
                 }) ?? new List<Category>();
             }
 
-            // Gửi category sang View qua ViewBag
             ViewBag.Categories = categories;
 
             return View(books);

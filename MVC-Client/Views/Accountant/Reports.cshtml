@@ -1,4 +1,5 @@
-﻿@using System.Text.Json
+
+@using System.Text.Json
 @using MVC_Client.Models.Phong
 @model List<BorrowCard>
 @{
@@ -91,6 +92,7 @@
                         🔄 Reset
                     </a>
                 </div>
+
             </form>
         </div>
     </div>
@@ -137,9 +139,11 @@
                         @ViewBag.TotalOverdue
                     </h3>
                 </div>
+
             </div>
         </div>
     </div>
+
 
     <div class="row g-4 mb-4">
         <div class="col-md-6">
@@ -160,6 +164,7 @@
                 </div>
                 <div class="card-body">
                     <canvas id="revenueChart" height="250"></canvas>
+
                 </div>
             </div>
         </div>
@@ -280,22 +285,22 @@
                 datasets: [{
                     data: [borrowed, returned, overdue],
                     backgroundColor: ['#36A2EB', '#4CAF50', '#FFCE56']
+
                 }]
             },
             options: {
                 plugins: {
+
                     title: {
                         display: true,
                         text: 'Tỷ lệ trạng thái mượn'
+
                     }
                 }
             }
         });
 
-        // --- Biểu đồ doanh thu theo tháng ---
-        // Lấy dữ liệu từ ViewBag
         const monthlyRevenue = @Html.Raw(JsonSerializer.Serialize(ViewBag.MonthlyRevenue ?? new List<object>()));
-        // Note: Đảm bảo tên thuộc tính (Month/month, Revenue/revenue) khớp với JSON
         const labels = monthlyRevenue.map(m => 'T' + (m.Month ?? m.month));
         const data = monthlyRevenue.map(m => m.Revenue ?? m.revenue);
 
@@ -319,3 +324,4 @@
         });
     </script>
 }
+
