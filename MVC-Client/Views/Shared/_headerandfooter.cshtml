@@ -186,6 +186,7 @@
                 </button>
 
 
+
                 <div class="collapse navbar-collapse" id="navbarNav">
                     <ul class="navbar-nav ms-lg-auto">
                         <li class="nav-item">
@@ -195,6 +196,7 @@
                         <li class="nav-item">
                             <a class="nav-link" asp-controller="Cards" asp-action="MyCards">📚 Thẻ mượn của tôi</a>
                         </li>
+
 
 						@if (userId.HasValue && (roleId == 2 || roleId == 3))
 						{
@@ -236,13 +238,28 @@
 								<ul class="dropdown-menu dropdown-menu-light" aria-labelledby="financeDropdown">
 									@if (roleId == 4 || roleId == 2)
 									{
-										<li><a class="dropdown-item" href="/Fine/Track">Theo dõi nộp phạt</a></li>
-										<li><a class="dropdown-item" href="/Report/Revenue">Báo cáo doanh thu</a></li>
+										<li><a class="dropdown-item" href="/Accountant/Index">Báo cáo</a></li>
+
 									}
 									@if (roleId == 3 || roleId == 2)
 									{
 										<li><a class="dropdown-item" href="/Borrow/History">Lịch sử mượn trả</a></li>
 									}
+								</ul>
+							</li>
+						}
+						@if (userId.HasValue && (roleId == 2))
+						{
+							<li class="nav-item dropdown">
+								<a class="nav-link dropdown-toggle" href="#" id="financeDropdown" role="button"
+								   data-bs-toggle="dropdown" aria-expanded="false">
+									<i class="bi bi-cash-stack"></i> Quản lý
+								</a>
+								<ul class="dropdown-menu dropdown-menu-light" aria-labelledby="financeDropdown">
+									
+									<li><a class="dropdown-item" href="/Manager/BookStats">Thống kê sách chi tiết</a></li>
+									<li><a class="dropdown-item" href="/Manager/ActiveUsers">Người dùng tích cực </a></li>
+									
 								</ul>
 							</li>
 						}
@@ -468,6 +485,9 @@
 
 
 
-    <script src="~/js/bootstrap.bundle.min.js"></script>
+	<script src="~/js/bootstrap.bundle.min.js"></script>
+	@await RenderSectionAsync("Scripts", required: false)
+
+
 </body>
 </html>
