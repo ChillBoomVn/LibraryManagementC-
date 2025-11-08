@@ -45,6 +45,7 @@ namespace WPF_SERVER.Services.Implementations
 
 
 
+        // ------------------- Xử lý GET_FEES -------------------
         private string HandleGetFees(Dictionary<string, string?> parameters)
         {
             try
@@ -61,6 +62,7 @@ namespace WPF_SERVER.Services.Implementations
                     .Include(b => b.BookCopy).ThenInclude(bc => bc.Book)
                     .AsQueryable();
 
+                // Bộ lọc
                 if (!string.IsNullOrEmpty(searchName))
                     query = query.Where(b => b.Card.User.FullName.Contains(searchName));
                 if (startDate.HasValue || endDate.HasValue)
