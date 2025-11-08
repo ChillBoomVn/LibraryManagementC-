@@ -1,145 +1,86 @@
-﻿@* Views/Manager/ActiveUsers.cshtml *@
-@model IEnumerable<dynamic>
-
+﻿@model List<object>
 @{
     ViewData["Title"] = "Người dùng tích cực";
-    Layout = "~/Views/Manager/_ManagerLayout.cshtml";
-
-    int pageSize = ViewData["PageSize"] != null ? Convert.ToInt32(ViewData["PageSize"]) : 5;
-    int currentPage = ViewData["CurrentPage"] != null ? Convert.ToInt32(ViewData["CurrentPage"]) : 1;
-    int totalPages = ViewData["TotalPages"] != null ? Convert.ToInt32(ViewData["TotalPages"]) : 1;
-    int index = (currentPage - 1) * pageSize + 1;
+    Layout = "~/Views/Manager/ManagerLayout.cshtml";
+    var searchName = ViewData["SearchName"]?.ToString();
+    var start = ViewData["StartDate"]?.ToString();
+    var end = ViewData["EndDate"]?.ToString();
+    var top = ViewData["Top"]?.ToString() ?? "10";
 }
 
-<div class="container">
-    <h2 class="text-primary fw-bold mb-4">
-        📊 Người dùng tích cực
+<div class="container mt-5">
+    <h2 class="fw-bold text-primary mb-4">
+        <i class="bi bi-people-fill me-2"></i>Top người dùng tích cực
     </h2>
 
-    <div class="card shadow-sm border-0 mb-4">
+    <form method="get" class="row g-3 mb-4 bg-light p-3 rounded-3 shadow-sm">
+        <div class="col-md-3">
+            <label class="fw-semibold">Tên</label>
+            <input type="text" name="searchName" value="@searchName"
+                   class="form-control" placeholder="Tìm theo tên..." />
+        </div>
+        <div class="col-md-2">
+            <label class="fw-semibold">Từ ngày</label>
+            <input type="date" name="startDate" value="@start" class="form-control" />
+        </div>
+        <div class="col-md-2">
+            <label class="fw-semibold">Đến ngày</label>
+            <input type="date" name="endDate" value="@end" class="form-control" />
+        </div>
+        <div class="col-md-2">
+            <label class="fw-semibold">Top</label>
+            <input type="number" name="top" value="@top" min="1" max="50"
+                   class="form-control" />
+        </div>
+        <div class="col-md-2 d-flex align-items-end">
+            <button type="submit" class="btn btn-primary w-100">
+                <i class="bi bi-funnel me-1"></i> Lọc
+            </button>
+        </div>
+    </form>
+
+    <div class="card shadow-sm rounded-4 border-0">
         <div class="card-body">
-            <form method="get" class="row g-3 align-items-end">
-                <div class="col-md-3">
-                    <label class="form-label fw-semibold">Tên người dùng</label>
-                    <input name="searchName" type="text" class="form-control" placeholder="Nhập tên..." value="@ViewData["SearchName"]" />
-                </div>
-                <div class="col-md-3">
-                    <label class="form-label fw-semibold">Từ ngày</label>
-                    <input name="startDate" type="date" class="form-control" value="@ViewData["StartDate"]" />
-                </div>
-                <div class="col-md-3">
-                    <label class="form-label fw-semibold">Đến ngày</label>
-                    <input name="endDate" type="date" class="form-control" value="@ViewData["EndDate"]" />
-                </div>
-                <div class="col-md-3">
-                    <button type="submit" class="btn btn-primary w-100">
-                        🔍 Lọc thống kê
-                    </button>
-                </div>
-            </form>
-        </div>
-    </div>
-
-    <!-- Biểu đồ -->
-    <div class="row mb-4">
-        <div class="col-md-12">
-            <div class="card border-0 shadow-sm">
-                <div class="card-body">
-                    <canvas id="activeChart" height="150"></canvas>
-                </div>
-            </div>
-        </div>
-    </div>
-
-    <!-- Bảng dữ liệu -->
-    <div class="card border-0 shadow-sm overflow-auto">
-        <table class="table table-hover table-striped mb-0">
-            <thead class="bg-light sticky-top">
-                <tr>
-                    <th>STT</th>
-                    <th>Tên</th>
-                    <th>Số lần mượn</th>
-                    <th>Lần mượn cuối</th>
-                </tr>
-            </thead>
-            <tbody>
-                @if (Model != null && Model.Any())
-                {
-                    foreach (var item in Model)
-                    {
-                        <tr>
-                            <td>@index</td>
-                            <td>@item.FullName</td>
-                            <td>@item.BorrowCount</td>
-                            <td>@((item.LastBorrow as DateTime?)?.ToString("dd/MM/yyyy"))</td>
-                        </tr>
-                        index++;
-                    }
-                }
-                else
-                {
+            <table class="table table-hover align-middle">
+                <thead class="table-primary">
                     <tr>
-                        <td colspan="4" class="text-center text-muted">Không có dữ liệu</td>
+                        <th>#</th>
+                        <th>Họ tên</th>
+                        <th>Lượt mượn</th>
+                        <th>Trả đúng hạn</th>
+                        <th>Lần mượn cuối</th>
                     </tr>
-                }
-            </tbody>
-        </table>
+                </thead>
+                <tbody>
+                    @if (Model != null && Model.Any())
+                    {
+                        int index = ((int)(ViewData["CurrentPage"] ?? 1) - 1) * 10;
+                        foreach (dynamic user in Model)
+                        {
+                            <tr>
+                                <td class="fw-bold">@(++index)</td>
+                                <td>@user.FullName</td>
+                                <td><span class="badge bg-info text-dark">@user.BorrowCount</span></td>
+                                <td><span class="badge bg-success">✔</span></td>
+                                <td>@(user.LastBorrowDate?.ToString("dd/MM/yyyy") ?? "-")</td>
+                            </tr>
+                        }
+                    }
+                    else
+                    {
+                        <tr><td colspan="5" class="text-center py-3">Không có dữ liệu</td></tr>
+                    }
+                </tbody>
+            </table>
+        </div>
     </div>
-
-    <!-- Phân trang -->
-    <nav aria-label="Page navigation" class="mt-4">
-        <ul class="pagination justify-content-center">
-            <li class="page-item @(currentPage == 1 ? "disabled" : "")">
-                <a class="page-link" href="?page=@(currentPage - 1)">Trước</a>
-            </li>
-            @for (int i = 1; i <= totalPages; i++)
-            {
-                <li class="page-item @(i == currentPage ? "active" : "")">
-                    <a class="page-link" href="?page=@i">@i</a>
-                </li>
-            }
-            <li class="page-item @(currentPage == totalPages ? "disabled" : "")">
-                <a class="page-link" href="?page=@(currentPage + 1)">Sau</a>
-            </li>
-        </ul>
-    </nav>
 </div>
 
-@section Scripts {
-    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
-    <script>
-        // Lấy dữ liệu từ ViewBag
-        const fullNames = @Html.Raw(System.Text.Json.JsonSerializer.Serialize(ViewBag.FullNames ?? new List<string>()));
-        const borrowCounts = @Html.Raw(System.Text.Json.JsonSerializer.Serialize(ViewBag.BorrowCounts ?? new List<int>()));
-
-        const ctx = document.getElementById('activeChart');
-        if (ctx) {
-            new Chart(ctx, {
-                type: 'bar',
-                data: {
-                    labels: fullNames,
-                    datasets: [{
-                        label: 'Số lần mượn',
-                        data: borrowCounts,
-                        backgroundColor: '#36A2EB',
-                        borderColor: '#1E88E5',
-                        borderWidth: 1
-                    }]
-                },
-                options: {
-                    responsive: true,
-                    plugins: {
-                        legend: { display: false },
-                        title: {
-                            display: true,
-                            text: 'Số lần mượn theo người dùng'
-                        }
-                    },
-                    scales: {
-                        y: { beginAtZero: true }
-                    }
-                }
-            });
+@section Styles {
+    <style>
+        .table-hover tbody tr:hover {
+            background-color: #f7faff;
+            transition: 0.2s;
         }
-    </script>
+    </style>
 }

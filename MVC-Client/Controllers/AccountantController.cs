@@ -22,8 +22,6 @@ namespace MVC_Client.Controllers
         public async Task<IActionResult> Fees(string? searchName, DateTime? startDate, DateTime? endDate, int page = 1)
         {
             int pageSize = 5;
-
-            // --- Request 1: Lấy danh sách BorrowCard (phân trang) ---
             string listRequest = $"ACCOUNTANT|GET_FEES|searchName={searchName}|startDate={startDate:yyyy-MM-dd}|endDate={endDate:yyyy-MM-dd}|page={page}|pageSize={pageSize}";
             string listResponse = await _tcpClient.SendRequestAsync(listRequest);
 
@@ -53,7 +51,6 @@ namespace MVC_Client.Controllers
                 return View(new List<BorrowCard>());
             }
 
-            // --- Request 2: Lấy dữ liệu thống kê toàn bộ ---
             string statsRequest = $"ACCOUNTANT|GET_FEES_STATS|searchName={searchName}|startDate={startDate:yyyy-MM-dd}|endDate={endDate:yyyy-MM-dd}";
             string statsResponse = await _tcpClient.SendRequestAsync(statsRequest);
 
@@ -68,7 +65,6 @@ namespace MVC_Client.Controllers
                             new JsonSerializerOptions { PropertyNameCaseInsensitive = true }
                         );
 
-                        // Tính toán thống kê
                         var borrowCountByCustomer = allData
                             .GroupBy(b => b.Card?.User?.FullName ?? "Không xác định")
                             .Select(g => new
@@ -82,7 +78,6 @@ namespace MVC_Client.Controllers
                         int overdueCount = allData.Count(b => b.Status.Equals("Overdue", StringComparison.OrdinalIgnoreCase));
                         int returnedCount = allData.Count(b => b.Status.Equals("Returned", StringComparison.OrdinalIgnoreCase));
 
-                        // Gửi dữ liệu sang View
                         ViewBag.CustomerNames = borrowCountByCustomer.Select(x => x.Customer).ToList();
                         ViewBag.BorrowCounts = borrowCountByCustomer.Select(x => x.BorrowCount).ToList();
                         ViewBag.BorrowedCount = borrowedCount;
@@ -100,7 +95,6 @@ namespace MVC_Client.Controllers
                 ViewBag.ErrorStats = statsResponse;
             }
 
-            // --- Thông tin phân trang ---
             ViewData["TotalPages"] = totalPages;
             ViewData["CurrentPage"] = page;
             ViewData["SearchName"] = searchName;

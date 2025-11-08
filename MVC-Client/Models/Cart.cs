@@ -1,10 +1,7 @@
 ﻿namespace MVC_Client.Models
 {
-<<<<<<< HEAD
-=======
 
     // giỏ hàng của sơn 
->>>>>>> origin/main
     public class Cart
     {
         public int CartID { get; set; }

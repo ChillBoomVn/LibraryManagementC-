@@ -76,7 +76,6 @@ namespace MVC_Client.Controllers
             }) ?? new List<Book>();
 
 
-            // --- Lấy danh sách thể loại ---
             string responseCategories = await _tcpClient.SendRequestAsync("BOOK|GET_ALL_CATEGORIES");
             if (!responseCategories.StartsWith("ERROR"))
             {
@@ -92,24 +91,15 @@ namespace MVC_Client.Controllers
                 ViewBag.Categories = new List<Category>();
             }
 
-            // --- Lọc theo CategoryID nếu có ---
             if (categoryId.HasValue)
             {
                 HomeListBook_hoangSon = HomeListBook_hoangSon.Where(b => b.CategoryID == categoryId.Value).ToList();
             }
 
-            // --- Trả về view ---
             return View(HomeListBook_hoangSon);
-            // --- Trả về view ---
-            //return View("HomeListBook_hoangSon", books);
 
         }
 
-
-
-
-
-        ///////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
 
 
         private List<BorrowCartItem> GetCart()
@@ -125,7 +115,6 @@ namespace MVC_Client.Controllers
             var json = JsonSerializer.Serialize(cart);
             HttpContext.Session.SetString("BorrowCart", json);
         }
-        //Action thêm sách vào giỏ
         [HttpPost]
         public async Task<IActionResult> AddToCart(int id)
         {
@@ -155,15 +144,13 @@ namespace MVC_Client.Controllers
 
             SaveCart(cart);
 
-            // Sau khi thêm → chuyển đến giỏ
             return RedirectToAction("Cart_hoangSon");
         }
         public IActionResult Cart_hoangSon()
         {
-            var cart = GetCart();         // lấy List<BorrowCartItem> từ Session
-                                          // debug: bạn có thể ghi log để kiểm tra model
+            var cart = GetCart();         
             System.Diagnostics.Debug.WriteLine($"Cart count: {cart?.Count ?? 0}");
-            return View(cart);            // MUST: trả View với model đúng kiểu
+            return View(cart);            
         }
 
 
@@ -180,7 +167,6 @@ namespace MVC_Client.Controllers
             return RedirectToAction("Cart_hoangSon");
         }
 
-        //Gửi danh sách lên Server (xác nhận mượn)
 
         [HttpPost]
         public async Task<IActionResult> ConfirmBorrow()
@@ -201,7 +187,6 @@ namespace MVC_Client.Controllers
                 return RedirectToAction("Cart_hoangSon");
             }
 
-            // ✅ Xóa giỏ sau khi mượn thành công
             HttpContext.Session.Remove("BorrowCart");
 
             TempData["Message"] = "Đã gửi yêu cầu mượn sách thành công!";
