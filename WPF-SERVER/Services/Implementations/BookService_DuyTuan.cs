@@ -27,7 +27,78 @@ namespace WPF_SERVER.Services
             {
                 ReferenceHandler = ReferenceHandler.IgnoreCycles,
                 WriteIndented = true,
-                PropertyNamingPolicy = JsonNamingPolicy.CamelCase
+                PropertyNamingPolicy = JsonNamingPolicy.CamelCase,
+                DefaultIgnoreCondition = JsonIgnoreCondition.WhenWritingNull,
+                MaxDepth = 128
+            };
+        }
+
+        private object MapBorrowCard(BorrowCard borrow)
+        {
+            var card = borrow.Card;
+            var user = card?.User;
+            var bookCopy = borrow.BookCopy;
+            var book = bookCopy?.Book;
+            var category = book?.Category;
+
+            var bookDto = book == null ? null : new
+            {
+                book.BookID,
+                book.Title,
+                book.Author,
+                book.Publisher,
+                book.YearPublished,
+                book.CategoryID,
+                book.Quantity,
+                book.Description,
+                book.ImagePath,
+                Category = category == null ? null : new
+                {
+                    category.CategoryID,
+                    category.CategoryName,
+                    category.ImagePath
+                }
+            };
+
+            return new
+            {
+                borrow.BorrowID,
+                borrow.CardID,
+                CopyID = borrow.CopyID == 0 ? (int?)null : borrow.CopyID,
+                BookID = bookDto?.BookID,
+                borrow.BorrowDate,
+                borrow.DueDate,
+                borrow.ReturnDate,
+                borrow.Status,
+                Card = card == null ? null : new
+                {
+                    card.CardID,
+                    card.UserID,
+                    IssueDate = card.IssueDate,
+                    ExpiryDate = card.ExpiryDate,
+                    card.Status,
+                    User = user == null ? null : new
+                    {
+                        user.UserID,
+                        user.FullName,
+                        user.Email,
+                        user.Phone,
+                        user.Address,
+                        user.RoleID,
+                        user.CreatedAt
+                    }
+                },
+                BookCopy = bookCopy == null ? null : new
+                {
+                    bookCopy.CopyID,
+                    bookCopy.BookID,
+                    bookCopy.Barcode,
+                    bookCopy.Status,
+                    bookCopy.Location,
+                    bookCopy.CreatedAt,
+                    Book = bookDto
+                },
+                Book = bookCopy == null ? bookDto : null
             };
         }
 
@@ -376,7 +447,7 @@ namespace WPF_SERVER.Services
                 // -------------------------
                 // BORROW FLOW (request -> approve/deny -> return)
                 // - ADD_BORROWCARD: client submits cart (BookID or CopyID)
-                //   Server will create BorrowCard with Status = "Requested"
+                //   Server will create BorrowCard with Status = "Pending"
                 //   and reserve a copy by setting BookCopy.Status = "Reserved"
                 // - GET_BORROW_REQUESTS: list all requests (changed to return all statuses)
                 // - APPROVE_BORROW:<BorrowID> : set Status="Borrowed", BorrowDate=Now, DueDate=Now+14, BookCopy.Status="Borrowed"
@@ -414,7 +485,7 @@ namespace WPF_SERVER.Services
                                     CardID = 1,
                                     BorrowDate = DateTime.MinValue, // not yet borrowed
                                     DueDate = DateTime.MinValue,
-                                    Status = "Requested"
+                                    Status = "Pending"
                                 };
                                 _context.BorrowCards.Add(borrow);
                             }
@@ -435,7 +506,7 @@ namespace WPF_SERVER.Services
                                     CardID = 1,
                                     BorrowDate = DateTime.MinValue,
                                     DueDate = DateTime.MinValue,
-                                    Status = "Requested"
+                                    Status = "Pending"
                                 };
                                 _context.BorrowCards.Add(borrow);
                             }
@@ -448,7 +519,7 @@ namespace WPF_SERVER.Services
                         }
 
                         _context.SaveChanges();
-                        _logger?.Invoke($"✅ Đã tạo {addedCount} yêu cầu mượn (Reserved copy) và lưu BorrowCard với trạng thái Requested.");
+                        _logger?.Invoke($"✅ Đã tạo {addedCount} yêu cầu mượn (Reserved copy) và lưu BorrowCard với trạng thái Pending.");
                         return "OK";
                     }
                     catch (Exception ex)
@@ -468,6 +539,7 @@ namespace WPF_SERVER.Services
                             .AsNoTracking()
                             .Include(b => b.BookCopy)
                                 .ThenInclude(c => c.Book)
+                                    .ThenInclude(b => b.Category)
                             .Include(b => b.Card)
                                 .ThenInclude(c => c.User)
                             .OrderByDescending(b => b.BorrowID)
@@ -476,20 +548,39 @@ namespace WPF_SERVER.Services
                         _logger?.Invoke($"📋 Trả về {reqs.Count} yêu cầu mượn từ bảng BorrowCards");
 
                         // Ghi chú: Model BorrowCard không còn lưu BookID, chỉ lưu CopyID và liên kết qua BookCopy -> Book
-                        var nullCopyCount = reqs.Count(b => b.CopyID == null || b.CopyID == 0);
+                        var nullCopyCount = reqs.Count(b => b.CopyID == 0);
                         if (nullCopyCount > 0)
                         {
-                            _logger?.Invoke($"  ⚠️ Tìm thấy {nullCopyCount} record có CopyID trống");
+                            _logger?.Invoke($"  ⚠️ Tìm thấy {nullCopyCount} record có CopyID = 0");
                         }
 
-                        return JsonSerializer.Serialize(reqs, _options);
+                        var dtoList = reqs.Select(MapBorrowCard).ToList();
+                        return JsonSerializer.Serialize(dtoList, _options);
                     }
                     catch (Exception ex)
                     {
                         _logger?.Invoke($"❌ Lỗi khi lấy BorrowCards: {ex.Message}");
-                        var simpleReqs = _context.BorrowCards.AsNoTracking().ToList();
-                        _logger?.Invoke($"📋 Fallback: Trả về {simpleReqs.Count} yêu cầu");
-                        return JsonSerializer.Serialize(simpleReqs, _options);
+                        try
+                        {
+                            // Fallback: thử lại với include đầy đủ
+                            var simpleReqs = _context.BorrowCards
+                                .AsNoTracking()
+                                .Include(b => b.BookCopy)
+                                    .ThenInclude(c => c.Book)
+                                        .ThenInclude(b => b.Category)
+                                .Include(b => b.Card)
+                                    .ThenInclude(c => c.User)
+                                .OrderByDescending(b => b.BorrowID)
+                                .ToList();
+                            _logger?.Invoke($"📋 Fallback: Trả về {simpleReqs.Count} yêu cầu");
+                            var fallbackDto = simpleReqs.Select(MapBorrowCard).ToList();
+                            return JsonSerializer.Serialize(fallbackDto, _options);
+                        }
+                        catch (Exception fallbackEx)
+                        {
+                            _logger?.Invoke($"❌ Fallback cũng lỗi: {fallbackEx.Message}");
+                            return JsonSerializer.Serialize(new List<object>(), _options);
+                        }
                     }
                 }
 
@@ -507,8 +598,8 @@ namespace WPF_SERVER.Services
 
                     var borrow = _context.BorrowCards.Include(b => b.BookCopy).FirstOrDefault(b => b.BorrowID == borrowId);
                     if (borrow == null) return "NOT_FOUND";
-                    if (!string.Equals(borrow.Status, "Requested", StringComparison.OrdinalIgnoreCase))
-                        return $"ERROR: BorrowID {borrowId} not in Requested state";
+                    if (!string.Equals(borrow.Status, "Pending", StringComparison.OrdinalIgnoreCase))
+                        return $"ERROR: BorrowID {borrowId} not in Pending state";
 
                     // Determine copyId to use
                     int? copyIdToUse = (int?)borrow.CopyID ?? providedCopyId;
@@ -548,8 +639,8 @@ namespace WPF_SERVER.Services
 
                     var borrow = _context.BorrowCards.Include(b => b.BookCopy).FirstOrDefault(b => b.BorrowID == borrowId);
                     if (borrow == null) return "NOT_FOUND";
-                    if (!string.Equals(borrow.Status, "Requested", StringComparison.OrdinalIgnoreCase))
-                        return $"ERROR: BorrowID {borrowId} not in Requested state";
+                    if (!string.Equals(borrow.Status, "Pending", StringComparison.OrdinalIgnoreCase))
+                        return $"ERROR: BorrowID {borrowId} not in Pending state";
 
                     // release reserved copy (if it was reserved)
                     var copy = borrow.BookCopy ?? _context.BookCopies.FirstOrDefault(c => c.CopyID == borrow.CopyID);
@@ -594,13 +685,16 @@ namespace WPF_SERVER.Services
                 if (request.StartsWith("GET_BORROW_HISTORY_ALL", StringComparison.OrdinalIgnoreCase))
                 {
                     var list = _context.BorrowCards
+                        .AsNoTracking()
                         .Include(b => b.BookCopy)
                             .ThenInclude(c => c.Book)
+                                .ThenInclude(b => b.Category)
                         .Include(b => b.Card)
                             .ThenInclude(c => c.User)
                         .OrderByDescending(b => b.BorrowDate)
                         .ToList();
-                    return JsonSerializer.Serialize(list, _options);
+                    var dtoList = list.Select(MapBorrowCard).ToList();
+                    return JsonSerializer.Serialize(dtoList, _options);
                 }
 
                 // Mark a borrow as Overdue when DueDate has passed and current status is Borrowed
@@ -669,7 +763,7 @@ namespace WPF_SERVER.Services
 
                     var book = _context.Books.FirstOrDefault(b => b.BookID == bookId);
                     if (book == null) return "NOT_FOUND";
-                   // book.Status = status;
+                    // book.Status = status;
                     // optional: also update copies statuses if status indicates global change
                     // do not force change if it's per-copy; but when library marks book as 'Removed' we update copies
                     if (status.Equals("Removed", StringComparison.OrdinalIgnoreCase) ||
