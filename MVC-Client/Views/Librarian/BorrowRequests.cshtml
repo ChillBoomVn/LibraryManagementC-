@@ -69,7 +69,7 @@
                                         </td>
                                         <td>
                                             @* Logic trạng thái (giữ nguyên) *@
-                                            @if (r.Status == "Requested")
+                                            @if (r.Status == "Pending")
                                             {
                                                 <span class="badge bg-warning text-dark">Chờ duyệt</span>
                                             }
@@ -92,7 +92,7 @@
                                         </td>
                                         <td class="text-end" style="min-width: 200px;">
                                             @* Logic nút hành động (giữ nguyên) *@
-                                            @if (r.Status == "Requested")
+                                            @if (r.Status == "Pending")
                                             {
                                                 <button type="button"
                                                         class="btn btn-sm btn-success"

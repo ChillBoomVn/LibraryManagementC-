@@ -207,7 +207,7 @@
 								</a>
 								<ul class="dropdown-menu dropdown-menu-light" aria-labelledby="bookManagementDropdown">
 									<li><a class="dropdown-item" asp-controller="Librarian" asp-action="Books">Danh sách sách</a></li>
-									<li><a class="dropdown-item" href="/Category/Manage">Quản lý thể loại</a></li>
+									<li><a class="dropdown-item" asp-controller="Librarian" asp-action="Categories">Quản lý thể loại</a></li>
 								</ul>
 							</li>
 						}
@@ -220,10 +220,10 @@
 									<i class="bi bi-journal-check"></i> Mượn trả sách
 								</a>
 								<ul class="dropdown-menu dropdown-menu-light" aria-labelledby="borrowManagementDropdown">
-									<li><a class="dropdown-item" href="/Borrow/PendingRequests">Duyệt yêu cầu mượn</a></li>
-									<li><a class="dropdown-item" href="/Borrow/History">Lịch sử mượn trả</a></li>
+									<li><a class="dropdown-item" asp-controller="Librarian" asp-action="BorrowRequests">Duyệt yêu cầu mượn</a></li>
+									<li><a class="dropdown-item" asp-controller="Librarian" asp-action="BorrowHistory">Lịch sử mượn trả</a></li>
 									<li><hr class="dropdown-divider"></li>
-									<li><a class="dropdown-item" href="/Card/PendingRequests">Duyệt yêu cầu tạo thẻ</a></li>
+									<li><a class="dropdown-item" asp-controller="Librarian" asp-action="Cards">Duyệt yêu cầu tạo thẻ</a></li>
 								</ul>
 							</li>
 						}
