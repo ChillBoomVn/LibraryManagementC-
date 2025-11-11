@@ -8,7 +8,7 @@ namespace WPF_SERVER.Data
         public LibraryContext CreateDbContext(string[] args)
         {
             var optionsBuilder = new DbContextOptionsBuilder<LibraryContext>();
-            optionsBuilder.UseSqlServer("Server=MSI;uid=sa;pwd=123456; database=PRN222_LibraryManagement_ProjectTeam;TrustServerCertificate=true;");
+            optionsBuilder.UseSqlServer("server=localhost;database=PRN222_LibraryManagement_ProjectTeam;Integrated Security=SSPI;TrustServerCertificate=true");
             return new LibraryContext(optionsBuilder.Options);
         }
     }

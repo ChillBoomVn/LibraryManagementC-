@@ -21,7 +21,7 @@ namespace MVC_Client.Controllers
         {
             if (!IsAuthenticated)
             {
-                return RedirectToAction("Login", "Account");
+                return RedirectToAction("Login", "Users");
             }
             return null;
         }
@@ -34,7 +34,7 @@ namespace MVC_Client.Controllers
 
             if (!IsAdmin)
             {
-                return RedirectToAction("AccessDenied", "Account");
+                return RedirectToAction("AccessDenied", "Users");
             }
             return null;
         }
@@ -46,7 +46,7 @@ namespace MVC_Client.Controllers
 
             if (!IsManager)
             {
-                return RedirectToAction("AccessDenied", "Account");
+                return RedirectToAction("AccessDenied", "Users");
             }
             return null;
         }
@@ -58,7 +58,7 @@ namespace MVC_Client.Controllers
 
             if (!IsSecretary)
             {
-                return RedirectToAction("AccessDenied", "Account");
+                return RedirectToAction("AccessDenied", "Users");
             }
             return null;
         }
@@ -70,7 +70,7 @@ namespace MVC_Client.Controllers
 
             if (!IsLibrarian)
             {
-                return RedirectToAction("AccessDenied", "Account");
+                return RedirectToAction("AccessDenied", "Users");
             }
             return null;
         }
@@ -84,7 +84,7 @@ namespace MVC_Client.Controllers
 
             if (!CurrentRoleId.HasValue || !allowedRoleIds.Contains(CurrentRoleId.Value))
             {
-                return RedirectToAction("AccessDenied", "Account");
+                return RedirectToAction("AccessDenied", "Users");
             }
             return null;
         }

@@ -4,6 +4,11 @@ namespace MVC_Client.Models.ViewModels
 {
     public class RegisterViewModel
     {
+        public RegisterViewModel()
+        {
+            RoleId = 5;
+            Terms = true;
+        }
         [Required(ErrorMessage = "Vui lòng nhập họ và tên")]
         [StringLength(100, ErrorMessage = "Họ và tên không được vượt quá 100 ký tự")]
         [Display(Name = "Họ và tên")]
@@ -36,6 +41,10 @@ namespace MVC_Client.Models.ViewModels
         [Compare("Password", ErrorMessage = "Mật khẩu xác nhận không khớp")]
         [Display(Name = "Xác nhận mật khẩu")]
         public string ConfirmPassword { get; set; } = null!;
+
+        [Required(ErrorMessage = "Vui lòng chọn vai trò")]
+        [Display(Name = "Vai trò")]
+        public int RoleId { get; set; }
 
         [Required(ErrorMessage = "Bạn phải đồng ý với điều khoản dịch vụ")]
         [Range(typeof(bool), "true", "true", ErrorMessage = "Bạn phải đồng ý với điều khoản dịch vụ")]

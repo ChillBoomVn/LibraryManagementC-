@@ -82,7 +82,7 @@ namespace MVC_Client.Controllers
         public IActionResult LogoutGet()
         {
             HttpContext.Session.Clear();
-            return RedirectToAction("Login", "Account");
+            return RedirectToAction("Login", "Users");
         }
 
         public IActionResult Register()
@@ -294,84 +294,217 @@ namespace MVC_Client.Controllers
         }
 
         // manage user - only Admin
-        public async Task<IActionResult> Index()
+        public async Task<IActionResult> Index(int page = 1, int pageSize = 10, string search = "", int? roleFilter = null, string sort = "newest")
         {
+            // Kiểm tra quyền Admin
             var roleCheck = CheckAdminRole();
             if (roleCheck != null) return roleCheck;
 
+            // 1️⃣ Lấy danh sách users từ server
             string userListResponse = await _tcpClient.SendRequestAsync("USER|GET_ALL_USERS");
+
             if (string.IsNullOrWhiteSpace(userListResponse) || !userListResponse.TrimStart().StartsWith("["))
             {
                 Console.WriteLine("⚠️ Server response is not valid JSON:");
                 Console.WriteLine(userListResponse);
                 ViewBag.Error = "Server returned invalid data.";
-                return View(new List<User>());
+                return View(new PagedResult<User>(new List<User>(), 0, page, pageSize));
             }
+
             if (userListResponse.StartsWith("ERROR"))
             {
                 ViewBag.Error = userListResponse;
-                return View(new List<User>());
+                return View(new PagedResult<User>(new List<User>(), 0, page, pageSize));
             }
 
             var users = JsonSerializer.Deserialize<List<User>>(userListResponse, new JsonSerializerOptions
             {
                 PropertyNameCaseInsensitive = true
             });
-            foreach (User u in users) {
-                Console.WriteLine(u.RoleID + u.Address);
+
+            if (users == null)
+            {
+                ViewBag.Error = "Failed to parse user data.";
+                return View(new PagedResult<User>(new List<User>(), 0, page, pageSize));
             }
 
-            // 2️. Lấy thống kê
+            // 2️⃣ Lấy thống kê
             string statsResponse = await _tcpClient.SendRequestAsync("USER|GET_USER_STATS");
-            //var stats = new { TotalUsers = 0, TotalManagers = 0, TotalMembers = 0 };
 
             if (statsResponse.StartsWith("ERROR"))
             {
-                ViewBag.Error = userListResponse;
-                return View(new List<User>());
+                ViewBag.Error = statsResponse;
+                // Vẫn tiếp tục hiển thị users nhưng không có stats
+            }
+            else
+            {
+                var stats = JsonSerializer.Deserialize<UserStats>(statsResponse, new JsonSerializerOptions
+                {
+                    PropertyNameCaseInsensitive = true
+                });
+
+                ViewBag.TotalUsers = stats?.TotalUsers ?? users.Count;
+                ViewBag.TotalManagers = stats?.TotalManagers ?? 0;
+                ViewBag.TotalMembers = stats?.TotalMembers ?? 0;
             }
 
-            var stats = JsonSerializer.Deserialize<UserStats>(statsResponse, new JsonSerializerOptions
+            var filteredUsers = users;
+
+            // filter search
+            if (!string.IsNullOrEmpty(search))
             {
-                PropertyNameCaseInsensitive = true
-            });
+                search = search.ToLower();
+                filteredUsers = filteredUsers.Where(u =>
+                    (u.FullName?.ToLower().Contains(search) ?? false) ||
+                    (u.Email?.ToLower().Contains(search) ?? false) ||
+                    (u.Phone?.Contains(search) ?? false)
+                ).ToList();
+            }
 
-            // 3️⃣ Gửi dữ liệu ra View
-            ViewBag.TotalUsers = stats?.TotalUsers ?? 0;
-            ViewBag.TotalManagers = stats?.TotalManagers ?? 0;
-            ViewBag.TotalMembers = stats?.TotalMembers ?? 0;
-            return View(users);
-            //return View();
+            // Filter role
+            if (roleFilter.HasValue)
+            {
+                filteredUsers = filteredUsers.Where(u => u.RoleID == roleFilter.Value).ToList();
+            }
+
+            // Sort
+            filteredUsers = sort switch
+            {
+                "oldest" => filteredUsers.OrderBy(u => u.UserID).ToList(),
+                "name" => filteredUsers.OrderBy(u => u.FullName).ToList(),
+                _ => filteredUsers.OrderByDescending(u => u.UserID).ToList() // newest
+            };
+
+            // Paging
+            var pagedResult = PagedResult<User>.CreateFromList(filteredUsers, page, pageSize);
+
+            // save filter
+            ViewBag.CurrentSearch = search;
+            ViewBag.CurrentRoleFilter = roleFilter;
+            ViewBag.CurrentSort = sort;
+            ViewBag.PageSize = pageSize;
+
+            return View(pagedResult);
         }
 
-        // Tạo user mới - Chỉ Admin
-        public IActionResult Create()
+        // GET: Users/GetUserDetail
+        [HttpGet]
+        public async Task<IActionResult> GetUserDetail(int id)
         {
-            var roleCheck = CheckAdminRole();
-            if (roleCheck != null) return roleCheck;
+            try
+            {
+                string response = await _tcpClient.SendRequestAsync($"USER|GET_USER_BY_ID|{id}");
 
-            return View();
+                if (response.StartsWith("ERROR"))
+                {
+                    return Json(new { success = false, message = response });
+                }
+
+                var user = JsonSerializer.Deserialize<User>(response, new JsonSerializerOptions
+                {
+                    PropertyNameCaseInsensitive = true
+                });
+
+                return Json(new { success = true, user = user });
+            }
+            catch (Exception ex)
+            {
+                return Json(new { success = false, message = ex.Message });
+            }
         }
 
-        /*[HttpPost]
-        public async Task<IActionResult> Create(UserViewModel model)
-        {
-            var roleCheck = CheckAdminRole();
-            if (roleCheck != null) return roleCheck;
-
-            // Logic tạo user
-            return RedirectToAction(nameof(Index));
-        }*/
-
-        // Xóa user - Chỉ Admin
+        // POST: Users/AddUser
         [HttpPost]
-        public async Task<IActionResult> Delete(int id)
+        public async Task<IActionResult> AddUser(RegisterViewModel model)
         {
-            var roleCheck = CheckAdminRole();
-            if (roleCheck != null) return roleCheck;
+            if (!ModelState.IsValid)
+            {
+                // Gán lỗi để hiển thị trong modal
+                TempData["ErrorMessage"] = "Dữ liệu không hợp lệ!";
+                return RedirectToAction("Index");
+            }
 
-            // Logic xóa user
-            return RedirectToAction(nameof(Index));
+            try
+            {
+                // Mặc định role = 5 (Khách hàng)
+                model.RoleId = 5;
+
+                var userData = JsonSerializer.Serialize(new
+                {
+                    model.FullName,
+                    model.Email,
+                    model.Phone,
+                    model.Password,
+                    model.Address,
+                    model.RoleId
+                });
+
+                string response = await _tcpClient.SendRequestAsync($"USER|ADD_USER|{userData}");
+
+                if (response.StartsWith("ERROR"))
+                {
+                    TempData["ErrorMessage"] = response;
+                    return RedirectToAction("Index");
+                }
+
+                TempData["SuccessMessage"] = "Thêm người dùng thành công!";
+                return RedirectToAction("Index");
+            }
+            catch (Exception ex)
+            {
+                TempData["ErrorMessage"] = $"Có lỗi xảy ra: {ex.Message}";
+                return RedirectToAction("Index");
+            }
+        }
+
+
+
+        // POST: Users/UpdateUserRole
+        [HttpPost]
+        public async Task<IActionResult> UpdateUserRole([FromBody] UpdateRoleRequest request)
+        {
+            try
+            {
+                string response = await _tcpClient.SendRequestAsync($"USER|UPDATE_ROLE|{request.UserId}|{request.RoleId}");
+
+                if (response.StartsWith("ERROR"))
+                {
+                    return Json(new { success = false, message = response });
+                }
+
+                return Json(new { success = true, message = "Cập nhật vai trò thành công" });
+            }
+            catch (Exception ex)
+            {
+                return Json(new { success = false, message = ex.Message });
+            }
+        }
+
+        // POST: Users/DeleteUser
+        [HttpPost]
+        public async Task<IActionResult> DeleteUser(int id)
+        {
+            try
+            {
+                string response = await _tcpClient.SendRequestAsync($"USER|DELETE_USER|{id}");
+
+                if (response.StartsWith("ERROR"))
+                {
+                    return Json(new { success = false, message = response });
+                }
+
+                return Json(new { success = true, message = "Xóa người dùng thành công" });
+            }
+            catch (Exception ex)
+            {
+                return Json(new { success = false, message = ex.Message });
+            }
+        }
+
+        public class UpdateRoleRequest
+        {
+            public int UserId { get; set; }
+            public int RoleId { get; set; }
         }
     }
 }
