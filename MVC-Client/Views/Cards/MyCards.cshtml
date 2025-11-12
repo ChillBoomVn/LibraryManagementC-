@@ -76,16 +76,8 @@
 
                                             </td>
                                             <td>
-                                                @if (b.Status == "Borrowed")
-                                                {
-                                                    <form asp-action="RequestExtension" method="post" class="d-inline">
-                                                        <input type="hidden" name="borrowId" value="@b.BorrowId" />
-                                                        <button type="submit" class="btn btn-warning btn-sm rounded-pill">
-                                                            🔁 Gia hạn
-                                                        </button>
-                                                    </form>
-                                                }
-                                                else if (b.Status == "Pending")
+                                                
+                                                @if (b.Status == "Pending")
                                                 {
                                                     <form asp-action="DeleteBorrowRequest" method="post" class="d-inline"
                                                           onsubmit="return confirm('Bạn có chắc muốn hủy yêu cầu mượn sách này không?');">

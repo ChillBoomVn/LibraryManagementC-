@@ -1,8 +1,11 @@
 ﻿@model MVC_Client.Models.Librarian.StatsViewModel
 @{
-    Layout = "_headerandfooter";
+    Layout = "_headerandfooterbyTuan";
     ViewData["Title"] = "Librarian Dashboard";
 }
+
+<section class="hero-section d-flex align-items-center justify-content-center">
+</section>
 
 <section class="py-4" style="margin-top: 100px;">
     <div class="container">
@@ -57,3 +60,19 @@
 
     </div>
 </section>
+
+
+<style>
+    /* hero-section giống ở trang Index */
+    .hero-section {
+        background: linear-gradient(to right, #0066cc, #00b4d8);
+        color: #fff;
+        padding: 100px 0 20px 0;
+        text-align: center;
+    }
+
+        .hero-section h1 {
+            font-weight: 700;
+            font-size: 48px;
+        }
+</style>

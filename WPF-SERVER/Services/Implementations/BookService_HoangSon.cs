@@ -132,7 +132,7 @@
 
 
                                 _context.BorrowCards.Add(borrow);
-                                availableCopy.Status = "Borrowed";
+                                availableCopy.Status = "Available";
                                 addedCount++;
                             }
 

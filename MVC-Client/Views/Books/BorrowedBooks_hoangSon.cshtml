@@ -33,7 +33,11 @@
                         {
                             <tr>
                                 <td>
-                                    <img src="@(string.IsNullOrEmpty(b.ImagePath) ? Url.Content("~/Static/img/book/default.jpg") : Url.Content("~/" + b.ImagePath))"
+                                    <img src="@(string.IsNullOrEmpty(b.ImagePath)
+                                                                                                                                           ? Url.Content("~/Static/img/book/default.jpg")
+                                                                                                                                           : (b.ImagePath.StartsWith("https")
+                                                                                                                                              ? b.ImagePath
+                                                                                                                                              : Url.Content("~/" + b.ImagePath)))"
                                          style="width:80px; height:110px; object-fit:cover; border-radius:6px;" />
                                 </td>
                                 <td>@b.Title</td>
