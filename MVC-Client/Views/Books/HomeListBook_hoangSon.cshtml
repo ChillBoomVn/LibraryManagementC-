@@ -64,8 +64,8 @@ ViewData["Title"] = "Danh sách Sách";
         </div>
 
         <!-- 📚 DANH SÁCH SÁCH -->
+        <!-- 📚 DANH SÁCH SÁCH -->
         <div class="row">
-
             @if (Model != null && Model.Any())
             {
                 @foreach (var book in Model)
@@ -74,13 +74,11 @@ ViewData["Title"] = "Danh sách Sách";
                         <div class="card shadow-sm border-0 h-100 hover-scale">
                             <a href="@Url.Action("Detail_hoangSon", "Books", new { id = book.BookID })">
                                 <img src="@(string.IsNullOrEmpty(book.ImagePath)
-
-                                         ? Url.Content("~/Static/img/book/default.jpg")
-                                         : book.ImagePath)"
+                                                                          ? Url.Content("~/Static/img/book/default.jpg")
+                                                                          : book.ImagePath)"
                              class="book-img img-fluid"
                              alt="@book.Title" />
-
-                            </a>
+                    </a>
 
                             <div class="card-body text-center">
                                 <h5 class="card-title fw-semibold text-dark mb-2">@book.Title</h5>
@@ -104,6 +102,32 @@ ViewData["Title"] = "Danh sách Sách";
                 </div>
             }
         </div>
+
+        <!-- 🔹 PHÂN TRANG -->
+        @if (ViewBag.TotalPages > 1)
+        {
+            <div class="d-flex justify-content-center mt-4">
+                <nav>
+                    <ul class="pagination">
+                        <li class="page-item @(ViewBag.CurrentPage == 1 ? "disabled" : "")">
+                            <a class="page-link" href="@Url.Action("HomeListBook_hoangSon", new { categoryId = ViewBag.CategoryId, page = ViewBag.CurrentPage - 1 })">«</a>
+                        </li>
+
+                        @for (int i = 1; i <= (int)ViewBag.TotalPages; i++)
+                        {
+                            <li class="page-item @(i == ViewBag.CurrentPage ? "active" : "")">
+                                <a class="page-link" href="@Url.Action("HomeListBook_hoangSon", new { categoryId = ViewBag.CategoryId, page = i })">@i</a>
+                            </li>
+                        }
+
+                        <li class="page-item @(ViewBag.CurrentPage == ViewBag.TotalPages ? "disabled" : "")">
+                            <a class="page-link" href="@Url.Action("HomeListBook_hoangSon", new { categoryId = ViewBag.CategoryId, page = ViewBag.CurrentPage + 1 })">»</a>
+                        </li>
+                    </ul>
+                </nav>
+            </div>
+        }
+
     </div>
 </section>
 

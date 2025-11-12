@@ -6,7 +6,7 @@
 
 <section class="hero-section text-center text-white d-flex align-items-center justify-content-center">
     <div>
-        <h1 class="fw-bold mb-2">💳 Thẻ mượn của bạn</h1>
+        <h1 class="fw-bold mb-2"> Thẻ mượn của bạn</h1>
         <p class="text-light">Theo dõi các thẻ và sách đang mượn</p>
     </div>
   
@@ -59,7 +59,11 @@
                                     {
                                         <tr>
                                             <td>
-                                                <img src="@(string.IsNullOrEmpty(b.ImagePath) ? Url.Content("~/Static/img/book/default.jpg") : Url.Content("~/" + b.ImagePath))"
+                                                <img src ="@(string.IsNullOrEmpty(b.ImagePath)
+                                                                                                  ? Url.Content("~/Static/img/book/default.jpg")
+                                                                                                  : (b.ImagePath.StartsWith("https")
+                                                                                                     ? b.ImagePath
+                                                                                                     : Url.Content("~/" + b.ImagePath)))"
                                                      style="width:70px; height:100px; object-fit:cover; border-radius:6px;" />
                                             </td>
                                             <td>@b.Title</td>

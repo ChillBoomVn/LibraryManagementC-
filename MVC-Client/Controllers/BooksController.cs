@@ -62,9 +62,8 @@ namespace MVC_Client.Controllers
 
 
         //Books/HomeListBook_hoangSon
-        public async Task<IActionResult> HomeListBook_hoangSon(int? categoryId)
+        public async Task<IActionResult> HomeListBook_hoangSon(int? categoryId, int page = 1, int pageSize = 6)
         {
-            // ✅ Lấy username từ Session để hiển thị lời chào
             var username = HttpContext.Session.GetString("Username");
             ViewBag.Username = username;
 
@@ -89,7 +88,6 @@ namespace MVC_Client.Controllers
                 {
                     PropertyNameCaseInsensitive = true
                 });
-
                 ViewBag.Categories = categories;
             }
             else
@@ -97,14 +95,34 @@ namespace MVC_Client.Controllers
                 ViewBag.Categories = new List<Category>();
             }
 
-            // --- Lọc theo CategoryID nếu có ---
+            // --- Lọc theo thể loại ---
             if (categoryId.HasValue)
             {
-                HomeListBook_hoangSon = HomeListBook_hoangSon.Where(b => b.CategoryID == categoryId.Value).ToList();
+                HomeListBook_hoangSon = HomeListBook_hoangSon
+                    .Where(b => b.CategoryID == categoryId.Value)
+                    .ToList();
             }
 
-            return View(HomeListBook_hoangSon);
+            // --- Tính toán phân trang ---
+            int totalItems = HomeListBook_hoangSon.Count;
+            int totalPages = (int)Math.Ceiling(totalItems / (double)pageSize);
+
+            // Giới hạn trang hợp lệ
+            page = Math.Max(1, Math.Min(page, totalPages));
+
+            var pagedBooks = HomeListBook_hoangSon
+                .Skip((page - 1) * pageSize)
+                .Take(pageSize)
+                .ToList();
+
+            // --- Gửi thông tin cho View ---
+            ViewBag.CurrentPage = page;
+            ViewBag.TotalPages = totalPages;
+            ViewBag.CategoryId = categoryId;
+
+            return View(pagedBooks);
         }
+    
 
 
 
@@ -223,6 +241,47 @@ namespace MVC_Client.Controllers
             HttpContext.Session.Remove("BorrowCart");
             TempData["Message"] = "✅ Đã gửi yêu cầu mượn sách thành công!";
             return RedirectToAction("Cart_hoangSon");
+        }
+
+
+
+        [HttpGet]
+        public async Task<IActionResult> Search(string search)
+        {
+            var username = HttpContext.Session.GetString("Username");
+            ViewBag.Username = username;
+
+            if (string.IsNullOrWhiteSpace(search))
+            {
+                return RedirectToAction("HomeListBook_hoangSon");
+            }
+
+            string response = await _tcpClient.SendRequestAsync($"BOOK|SEARCH_BOOK:{search}");
+
+            if (response.StartsWith("ERROR"))
+            {
+                ViewBag.Error = response;
+                return View("HomeListBook_hoangSon", new List<Book>());
+            }
+
+            var books = JsonSerializer.Deserialize<List<Book>>(response, new JsonSerializerOptions
+            {
+                PropertyNameCaseInsensitive = true
+            }) ?? new List<Book>();
+
+            // Lấy categories để hiển thị dropdown
+            string responseCategories = await _tcpClient.SendRequestAsync("BOOK|GET_ALL_CATEGORIES");
+            if (!responseCategories.StartsWith("ERROR"))
+            {
+                var categories = JsonSerializer.Deserialize<List<Category>>(responseCategories, new JsonSerializerOptions
+                {
+                    PropertyNameCaseInsensitive = true
+                });
+                ViewBag.Categories = categories;
+            }
+
+            ViewBag.SearchKeyword = search;
+            return View("HomeListBook_hoangSon", books);
         }
 
 
