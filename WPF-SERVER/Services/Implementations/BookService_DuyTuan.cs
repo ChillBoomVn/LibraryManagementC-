@@ -276,8 +276,22 @@ namespace WPF_SERVER.Services
                 if (request.StartsWith("DELETE_BOOK:", StringComparison.OrdinalIgnoreCase))
                 {
                     int id = int.Parse(request.Split(':')[1]);
-                    var book = _context.Books.FirstOrDefault(b => b.BookID == id);
+                    var book = _context.Books
+                        .Include(b => b.BookCopies)
+                        .ThenInclude(bc => bc.BorrowCards)
+                        .FirstOrDefault(b => b.BookID == id);
                     if (book == null) return "NOT_FOUND";
+                    
+                    // Kiểm tra xem có BookCopy nào đang được mượn không (ReturnDate == null)
+                    bool hasActiveBorrows = book.BookCopies
+                        .Any(bc => bc.BorrowCards.Any(borrow => borrow.ReturnDate == null));
+                    
+                    if (hasActiveBorrows)
+                    {
+                        _logger?.Invoke($"❌ Không thể xóa sách ID={id}: Sách đang được mượn");
+                        return "ERROR: Không thể xóa sách này vì sách đang được mượn. Vui lòng đợi người dùng trả sách trước khi xóa.";
+                    }
+                    
                     _context.Books.Remove(book);
                     _context.SaveChanges();
                     _logger?.Invoke($"🗑️ Xóa sách ID={id}");

@@ -4718,11 +4718,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "D:\\PRN222\\PRN222_PROJECT_FINAL\\prn222_g3\\WPF-SERVER\\WPF-SERVER.csproj",
+      "projectUniqueName": "C:\\PRN222\\WPF-SERVER\\WPF-SERVER.csproj",
       "projectName": "WPF-SERVER",
-      "projectPath": "D:\\PRN222\\PRN222_PROJECT_FINAL\\prn222_g3\\WPF-SERVER\\WPF-SERVER.csproj",
+      "projectPath": "C:\\PRN222\\WPF-SERVER\\WPF-SERVER.csproj",
       "packagesPath": "C:\\Users\\admin\\.nuget\\packages\\",
-      "outputPath": "D:\\PRN222\\PRN222_PROJECT_FINAL\\prn222_g3\\WPF-SERVER\\obj\\",
+      "outputPath": "C:\\PRN222\\WPF-SERVER\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -4801,7 +4801,7 @@
             "privateAssets": "none"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.306/PortableRuntimeIdentifierGraph.json"
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.307/PortableRuntimeIdentifierGraph.json"
       }
     }
   }
