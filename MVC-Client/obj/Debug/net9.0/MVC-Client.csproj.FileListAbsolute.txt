@@ -7,6 +7,9 @@ D:\PRN222\PRN222_PROJECT_FINAL\prn222_g3\MVC-Client\bin\Debug\net9.0\MVC-Client.
 D:\PRN222\PRN222_PROJECT_FINAL\prn222_g3\MVC-Client\bin\Debug\net9.0\MVC-Client.runtimeconfig.json
 D:\PRN222\PRN222_PROJECT_FINAL\prn222_g3\MVC-Client\bin\Debug\net9.0\MVC-Client.dll
 D:\PRN222\PRN222_PROJECT_FINAL\prn222_g3\MVC-Client\bin\Debug\net9.0\MVC-Client.pdb
+D:\PRN222\PRN222_PROJECT_FINAL\prn222_g3\MVC-Client\bin\Debug\net9.0\Newtonsoft.Json.dll
+D:\PRN222\PRN222_PROJECT_FINAL\prn222_g3\MVC-Client\bin\Debug\net9.0\System.Net.WebSockets.WebSocketProtocol.dll
+D:\PRN222\PRN222_PROJECT_FINAL\prn222_g3\MVC-Client\obj\Debug\net9.0\MVC-Client.csproj.AssemblyReference.cache
 D:\PRN222\PRN222_PROJECT_FINAL\prn222_g3\MVC-Client\obj\Debug\net9.0\rpswa.dswa.cache.json
 D:\PRN222\PRN222_PROJECT_FINAL\prn222_g3\MVC-Client\obj\Debug\net9.0\MVC-Client.GeneratedMSBuildEditorConfig.editorconfig
 D:\PRN222\PRN222_PROJECT_FINAL\prn222_g3\MVC-Client\obj\Debug\net9.0\MVC-Client.AssemblyInfoInputs.cache
@@ -108,12 +111,9 @@ D:\PRN222\PRN222_PROJECT_FINAL\prn222_g3\MVC-Client\obj\Debug\net9.0\staticwebas
 D:\PRN222\PRN222_PROJECT_FINAL\prn222_g3\MVC-Client\obj\Debug\net9.0\staticwebassets.development.json
 D:\PRN222\PRN222_PROJECT_FINAL\prn222_g3\MVC-Client\obj\Debug\net9.0\staticwebassets.build.endpoints.json
 D:\PRN222\PRN222_PROJECT_FINAL\prn222_g3\MVC-Client\obj\Debug\net9.0\staticwebassets.upToDateCheck.txt
+D:\PRN222\PRN222_PROJECT_FINAL\prn222_g3\MVC-Client\obj\Debug\net9.0\MVC-Client.csproj.Up2Date
 D:\PRN222\PRN222_PROJECT_FINAL\prn222_g3\MVC-Client\obj\Debug\net9.0\MVC-Client.dll
 D:\PRN222\PRN222_PROJECT_FINAL\prn222_g3\MVC-Client\obj\Debug\net9.0\refint\MVC-Client.dll
 D:\PRN222\PRN222_PROJECT_FINAL\prn222_g3\MVC-Client\obj\Debug\net9.0\MVC-Client.pdb
 D:\PRN222\PRN222_PROJECT_FINAL\prn222_g3\MVC-Client\obj\Debug\net9.0\MVC-Client.genruntimeconfig.cache
 D:\PRN222\PRN222_PROJECT_FINAL\prn222_g3\MVC-Client\obj\Debug\net9.0\ref\MVC-Client.dll
-D:\PRN222\PRN222_PROJECT_FINAL\prn222_g3\MVC-Client\bin\Debug\net9.0\Newtonsoft.Json.dll
-D:\PRN222\PRN222_PROJECT_FINAL\prn222_g3\MVC-Client\bin\Debug\net9.0\System.Net.WebSockets.WebSocketProtocol.dll
-D:\PRN222\PRN222_PROJECT_FINAL\prn222_g3\MVC-Client\obj\Debug\net9.0\MVC-Client.csproj.AssemblyReference.cache
-D:\PRN222\PRN222_PROJECT_FINAL\prn222_g3\MVC-Client\obj\Debug\net9.0\MVC-Client.csproj.Up2Date

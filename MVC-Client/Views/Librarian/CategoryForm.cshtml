@@ -49,6 +49,14 @@
                                 <span asp-validation-for="CategoryName" class="text-danger small"></span>
                             </div>
 
+                            <div class="mb-3">
+                                <label asp-for="ImagePath" class="form-label">Đường dẫn ảnh</label>
+                                <input class="form-control" asp-for="ImagePath" placeholder="Nhập đường dẫn ảnh (ví dụ: Static/img/category/category.jpg)..." />
+
+                                <span asp-validation-for="ImagePath" class="text-danger small"></span>
+                                <small class="form-text text-muted">Đường dẫn ảnh cho thể loại (tùy chọn)</small>
+                            </div>
+
                         </div> <div class="card-footer text-end">
                             <a asp-action="Categories" class="btn btn-secondary">
                                 <i class="bi bi-x-circle"></i> Hủy
