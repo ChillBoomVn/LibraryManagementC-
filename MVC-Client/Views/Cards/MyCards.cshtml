@@ -51,32 +51,60 @@
                                         <th>Ngày mượn</th>
                                         <th>Hạn trả</th>
                                         <th>Trạng thái</th>
+                                        <th>Lý do</th>
+                                        <th>Tiền phạt</th>   <!-- Thêm vào đây -->
                                         <th>Thao tác</th>
                                     </tr>
                                 </thead>
+
                                 <tbody>
                                     @foreach (var b in card.BorrowedBooks)
                                     {
                                         <tr>
                                             <td>
-                                                <img src ="@(string.IsNullOrEmpty(b.ImagePath)
-                                                                                                  ? Url.Content("~/Static/img/book/default.jpg")
-                                                                                                  : (b.ImagePath.StartsWith("https")
-                                                                                                     ? b.ImagePath
-                                                                                                     : Url.Content("~/" + b.ImagePath)))"
-                                                     style="width:70px; height:100px; object-fit:cover; border-radius:6px;" />
-                                            </td>
+                                                <img src="@(string.IsNullOrEmpty(b.ImagePath)
+                                                                             ? Url.Content("~/Static/img/book/default.jpg")
+                                                                             : (b.ImagePath.StartsWith("https") ? b.ImagePath : Url.Content("~/" + b.ImagePath)))"
+                                     style="width:70px; height:100px; object-fit:cover; border-radius:6px;" />
+                            </td>
+
                                             <td>@b.Title</td>
                                             <td>@b.BorrowDate.ToString("dd/MM/yyyy")</td>
                                             <td>@b.DueDate.ToString("dd/MM/yyyy")</td>
-                                            <td>
-                                                <span class="badge @(b.Status == "Borrowed" ? "bg-success" : "bg-secondary")">
-                                                    @b.Status
-                                                </span>
 
-                                            </td>
+                            @{
+                                                var statusParts = b.Status.Split('/');
+                                                var statusText = statusParts[0]; // Trạng thái
+                                                var reasonText = statusParts.Length > 1 ? statusParts[1] : ""; // Lý do nếu có
+                                            }
+
                                             <td>
-                                                
+                                                <span class="badge @(statusText == "Borrowed" ? "bg-success" : (statusText == "Reject" ? "bg-danger" : "bg-secondary"))">
+                                                    @statusText
+                                                </span>
+                                            </td>
+
+                                            <td>
+                                                @if (!string.IsNullOrEmpty(reasonText))
+                                                {
+                                                    <span class="fst-italic text-muted">@reasonText</span>
+                                                }
+                                            </td>
+
+
+                                            <!-- Tiền phạt (frontend cứng) -->
+                                            <td>
+                                             @if (b.Status == "Borrowed")
+                                                {
+                                                    <span class="text-danger fw-bold">20,000 đ</span>
+                                                }
+                                                else
+                                                {
+                                                    <span class="text-success">0 đ</span>
+                                                }
+                                            </td>
+
+                                            <td>
                                                 @if (b.Status == "Pending")
                                                 {
                                                     <form asp-action="DeleteBorrowRequest" method="post" class="d-inline"
@@ -88,11 +116,20 @@
                                                     </form>
                                                 }
                                             </td>
-
                                         </tr>
                                     }
                                 </tbody>
                             </table>
+                            <div class="text-end mt-2">
+                                <span class="fw-bold">Tổng tiền phạt: </span>
+                                <span class="text-danger fw-bold">60,000 đ</span>
+                            </div>
+                            <div class="text-end text-muted fst-italic" style="font-size: 0.9rem;">
+                                (Nếu trễ hạn 1 ngày sẽ bị phạt 5.000đ / quyển / ngày)
+                            </div>
+
+
+
                         }
                         else
                         {

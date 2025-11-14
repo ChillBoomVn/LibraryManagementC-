@@ -10,7 +10,7 @@ builder.Services.AddSession(options =>
     options.Cookie.HttpOnly = true;
     options.Cookie.IsEssential = true;
 });
-
+builder.Services.AddSignalR();
 // ================================
 // ✅ 1️⃣ Thêm cache & session service
 builder.Services.AddDistributedMemoryCache(); // cần thiết cho session
