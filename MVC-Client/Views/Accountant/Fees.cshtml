@@ -1,7 +1,7 @@
 ﻿@model IEnumerable<MVC_Client.Models.BorrowCard>
 
 @{
-	ViewData["Title"] = "Theo dõi phí mượn sách";
+	ViewData["Title"] = "Theo dõi mượn sách";
 	Layout = "~/Views/Accountant/_AccountantLayout.cshtml";
 
 	int pageSize = ViewData["PageSize"] != null ? Convert.ToInt32(ViewData["PageSize"]) : 5;
@@ -125,7 +125,7 @@
 									{
 										<span class="text-danger fw-bold">QUÁ HẠN</span>
 									}
-									else 
+									else
 									{
 										<span class="text-secondary fst-italic">Chưa trả</span>
 									}
@@ -139,7 +139,7 @@
 									{
 										<span class="badge bg-danger">Quá hạn</span>
 									}
-									else 
+									else
 									{
 										<span class="badge bg-warning text-dark">Đang mượn</span>
 									}

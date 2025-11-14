@@ -12,7 +12,7 @@ public class CardWithBooksViewModel
     public List<BorrowedBookViewModel> BorrowedBooks { get; set; } = new();
 }
 
-    public class BorrowedBookViewModel
+public class BorrowedBookViewModel
 {
     [JsonPropertyName("BorrowID")]
     public int BorrowId { get; set; }
@@ -22,7 +22,10 @@ public class CardWithBooksViewModel
     public string? ImagePath { get; set; }
     public DateTime BorrowDate { get; set; }
     public DateTime DueDate { get; set; }
+    public DateTime? ReturnDate { get; set; }
     public string Status { get; set; } = string.Empty;
+    public decimal Fine { get; set; } = 0;
+
 }
 
 

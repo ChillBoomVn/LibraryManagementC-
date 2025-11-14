@@ -1,10 +1,13 @@
 ﻿using System;
 using System.Linq;
+using System.Net.Mail;
+using System.Net;
 using System.Text.Json;
 using Microsoft.EntityFrameworkCore;
 using WPF_SERVER.Data;
 using WPF_SERVER.Models;
-
+using System.Net;
+using System.Net.Mail;
 namespace WPF_SERVER.Services.Implementations
 {
     internal class AccountantService
@@ -33,6 +36,8 @@ namespace WPF_SERVER.Services.Implementations
                     "GET_FEES_STATS" => HandleGetFeesStats(parameters),
                     "GET_PENALTY" => HandleGetPenalty(parameters),
                     "GET_REPORTS" => HandleGetReport(parameters),
+                    "SEND_MAIL" => HandleSendMail(parameters),
+
                     _ => JsonSerializer.Serialize(new { status = "error", message = "Unknown command" })
                 };
             }
@@ -214,7 +219,11 @@ namespace WPF_SERVER.Services.Implementations
                             Card = new
                             {
                                 b.Card.CardID,
-                                User = new { b.Card.User.FullName }
+                                User = new
+                                {
+                                    b.Card.User.FullName,
+                                    b.Card.User.Email
+                                }
                             },
                             BookCopy = new
                             {
@@ -250,7 +259,6 @@ namespace WPF_SERVER.Services.Implementations
                 int year = DateTime.Now.Year;
                 int? month = null;
 
-                // --- Đọc tham số year và month ---
                 if (parameters.TryGetValue("year", out var yearValue) && int.TryParse(yearValue, out var y))
                     year = y;
 
@@ -260,7 +268,6 @@ namespace WPF_SERVER.Services.Implementations
                 double penaltyPerDay = 5000.0;
                 DateTime today = DateTime.Today;
 
-                // --- Lọc BorrowCards theo DueDate ---
                 var query = _context.BorrowCards
                     .Include(b => b.BookCopy).ThenInclude(bc => bc.Book)
                     .Include(b => b.Card).ThenInclude(c => c.User)
@@ -272,7 +279,6 @@ namespace WPF_SERVER.Services.Implementations
 
                 var borrowCards = query.ToList();
 
-                // --- 1️⃣ Tính tổng quan ---
                 int totalBorrowed = borrowCards.Count(b => b.Status.Equals("Borrowed", StringComparison.OrdinalIgnoreCase));
                 int totalReturned = borrowCards.Count(b => b.Status.Equals("Returned", StringComparison.OrdinalIgnoreCase));
                 int totalOverdue = borrowCards.Count(b => b.Status.Equals("Overdue", StringComparison.OrdinalIgnoreCase));
@@ -285,7 +291,6 @@ namespace WPF_SERVER.Services.Implementations
                     return overdueDays * penaltyPerDay;
                 });
 
-                // --- 2️⃣ Doanh thu tiền phạt theo tháng (dựa trên DueDate) ---
                 var perCardMonthRevenue = borrowCards
                     .Select(b =>
                     {
@@ -314,7 +319,6 @@ namespace WPF_SERVER.Services.Implementations
                     })
                     .ToList();
 
-                // --- 3️⃣ Top 5 sách được mượn nhiều nhất (theo DueDate) ---
                 var topBooks = borrowCards
                     .Where(b => b.BookCopy != null && b.BookCopy.Book != null)
                     .GroupBy(b => new { b.BookCopy.Book.BookID, b.BookCopy.Book.Title })
@@ -328,7 +332,6 @@ namespace WPF_SERVER.Services.Implementations
                     .Take(5)
                     .ToList();
 
-                // --- 4️⃣ Top 5 người nợ tiền phạt cao nhất ---
                 var topDebtors = borrowCards
                     .Select(b =>
                     {
@@ -355,7 +358,6 @@ namespace WPF_SERVER.Services.Implementations
                     .Take(5)
                     .ToList();
 
-                // --- 5️⃣ Dữ liệu chi tiết (theo DueDate) ---
                 var detailedData = borrowCards.Select(b => new
                 {
                     b.BorrowID,
@@ -377,7 +379,6 @@ namespace WPF_SERVER.Services.Implementations
                     }
                 });
 
-                // --- 6️⃣ Trả JSON ---
                 var result = new
                 {
                     status = "success",
@@ -412,6 +413,47 @@ namespace WPF_SERVER.Services.Implementations
             }
         }
 
+        //Them ngay 13/11
+        private string HandleSendMail(Dictionary<string, string?> parameters)
+        {
+            try
+            {
+                if (!parameters.ContainsKey("to") || !parameters.ContainsKey("subject") || !parameters.ContainsKey("body"))
+                    return JsonSerializer.Serialize(new { status = "error", message = "Missing parameters" });
+
+                string to = parameters["to"] ?? "";
+                string subject = parameters["subject"] ?? "";
+                string body = parameters["body"] ?? "";
+
+                SendEmail(to, subject, body);
+                return JsonSerializer.Serialize(new { status = "success", message = "Mail sent successfully" });
+            }
+            catch (Exception ex)
+            {
+                return JsonSerializer.Serialize(new { status = "error", message = ex.Message });
+            }
+        }
+
+
+        private void SendEmail(string to, string subject, string body)
+        {
+            string fromEmail = "hongphongbs7b@gmail.com";
+            string fromPassword = "uihs qqwt gnvk ugqw";
+
+            SmtpClient smtp = new SmtpClient("smtp.gmail.com")
+            {
+                Port = 587,
+                Credentials = new NetworkCredential(fromEmail, fromPassword),
+                EnableSsl = true
+            };
+
+            MailMessage message = new MailMessage(fromEmail, to, subject, body)
+            {
+                IsBodyHtml = false
+            };
+
+            smtp.Send(message);
+        }
 
 
 

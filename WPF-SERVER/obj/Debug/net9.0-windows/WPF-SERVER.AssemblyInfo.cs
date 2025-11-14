@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("WPF-SERVER")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+cddb1cd9782bf6785b3912bfb13746f1e6f8f59f")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+bc032744fb54c01d581ddb0883ae54c7b1a38452")]
 [assembly: System.Reflection.AssemblyProductAttribute("WPF-SERVER")]
 [assembly: System.Reflection.AssemblyTitleAttribute("WPF-SERVER")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

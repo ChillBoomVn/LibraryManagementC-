@@ -8,7 +8,7 @@
 
 <style>
     body {
-        background-color: #f0f2f5; /* Nền nhẹ nhàng hơn */
+        background-color: #f0f2f5; 
     }
 
     .hover-scale {
@@ -17,11 +17,11 @@
 
         .hover-scale:hover {
             transform: translateY(-5px);
-            box-shadow: 0px 8px 25px rgba(0, 0, 0, 0.15); /* Shadow nổi bật hơn */
+            box-shadow: 0px 8px 25px rgba(0, 0, 0, 0.15); 
         }
 
     .card {
-        border-radius: 12px; /* Bo tròn góc */
+        border-radius: 12px; 
     }
 
     .card-header {
@@ -184,7 +184,7 @@
                         <tbody>
                             @{
                                 int rank = 1;
-                                List<BorrowCard> topBooksList = ViewBag.TopBooks; // Giữ theo kiểu bạn khai báo
+                                List<BorrowCard> topBooksList = ViewBag.TopBooks; 
                                 if (topBooksList != null)
                                 {
                                     foreach (var book in topBooksList)
@@ -228,7 +228,6 @@
                         <tbody>
                             @{
                                 int userRank = 1;
-                                // SỬA: Ép kiểu thành List<TopDebtorReport>
                                 List<TopDebtorReport> topDebtorsList = ViewBag.TopDebtors as List<TopDebtorReport>;
 
                                 if (topDebtorsList != null && topDebtorsList.Any())
@@ -267,12 +266,10 @@
 @section Scripts {
     <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
     <script>
-        // Lấy dữ liệu từ ViewBag (đưa xuống JS)
         const borrowed = @ViewBag.TotalBorrowed ?? 0;
         const returned = @ViewBag.TotalReturned ?? 0;
         const overdue = @ViewBag.TotalOverdue ?? 0;
 
-        // --- Biểu đồ trạng thái ---
         new Chart(document.getElementById('statusChart'), {
             type: 'doughnut',
             data: {
@@ -292,10 +289,7 @@
             }
         });
 
-        // --- Biểu đồ doanh thu theo tháng ---
-        // Lấy dữ liệu từ ViewBag
         const monthlyRevenue = @Html.Raw(JsonSerializer.Serialize(ViewBag.MonthlyRevenue ?? new List<object>()));
-        // Note: Đảm bảo tên thuộc tính (Month/month, Revenue/revenue) khớp với JSON
         const labels = monthlyRevenue.map(m => 'T' + (m.Month ?? m.month));
         const data = monthlyRevenue.map(m => m.Revenue ?? m.revenue);
 

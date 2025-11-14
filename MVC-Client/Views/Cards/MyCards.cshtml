@@ -9,7 +9,7 @@
         <h1 class="fw-bold mb-2"> Thẻ mượn của bạn</h1>
         <p class="text-light">Theo dõi các thẻ và sách đang mượn</p>
     </div>
-  
+
 
 </section>
 
@@ -52,7 +52,7 @@
                                         <th>Hạn trả</th>
                                         <th>Trạng thái</th>
                                         <th>Lý do</th>
-                                        <th>Tiền phạt</th>   <!-- Thêm vào đây -->
+                                        <th>Tiền phạt</th>
                                         <th>Thao tác</th>
                                     </tr>
                                 </thead>
@@ -63,8 +63,8 @@
                                         <tr>
                                             <td>
                                                 <img src="@(string.IsNullOrEmpty(b.ImagePath)
-                                                                             ? Url.Content("~/Static/img/book/default.jpg")
-                                                                             : (b.ImagePath.StartsWith("https") ? b.ImagePath : Url.Content("~/" + b.ImagePath)))"
+                                                                                                                                  ? Url.Content("~/Static/img/book/default.jpg")
+                                                                                                                                  : (b.ImagePath.StartsWith("https") ? b.ImagePath : Url.Content("~/" + b.ImagePath)))"
                                      style="width:70px; height:100px; object-fit:cover; border-radius:6px;" />
                             </td>
 
@@ -92,17 +92,17 @@
                                             </td>
 
 
-                                            <!-- Tiền phạt (frontend cứng) -->
                                             <td>
-                                             @if (b.Status == "Borrowed")
+                                                @if (b.Status.Equals("Overdue", StringComparison.OrdinalIgnoreCase))
                                                 {
-                                                    <span class="text-danger fw-bold">20,000 đ</span>
+                                                    <span class="text-danger fw-bold">@b.Fine.ToString("N0") đ</span>
                                                 }
                                                 else
                                                 {
                                                     <span class="text-success">0 đ</span>
                                                 }
                                             </td>
+
 
                                             <td>
                                                 @if (b.Status == "Pending")
@@ -118,19 +118,21 @@
                                             </td>
                                         </tr>
                                     }
-                                </tbody>
-                            </table>
-                            <div class="text-end mt-2">
-                                <span class="fw-bold">Tổng tiền phạt: </span>
-                                <span class="text-danger fw-bold">60,000 đ</span>
-                            </div>
+                            </tbody>
+                        </table>
+                        <div class="text-end mt-2">
+                            <span class="fw-bold">Tổng tiền phạt: </span>
+                            <span class="text-danger fw-bold">
+                                @((ViewBag.FinesByCard != null && ViewBag.FinesByCard.ContainsKey(card.CardID))
+                                                        ? ((decimal)ViewBag.FinesByCard[card.CardID]).ToString("N0") + " đ"
+                                                        : "0 đ")
+                    </span>
+                </div>
+
                             <div class="text-end text-muted fst-italic" style="font-size: 0.9rem;">
                                 (Nếu trễ hạn 1 ngày sẽ bị phạt 5.000đ / quyển / ngày)
                             </div>
-
-
-
-                        }
+                                }
                         else
                         {
                             <p class="text-muted fst-italic">Không có sách nào đang mượn.</p>

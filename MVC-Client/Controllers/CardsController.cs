@@ -3,6 +3,7 @@ using MVC_Client.Models;
 using MVC_Client.Models.ViewModels;
 using MVC_Client.Services;
 using System.Text.Json;
+using static System.Runtime.InteropServices.JavaScript.JSType;
 
 namespace MVC_Client.Controllers
 {
@@ -44,6 +45,39 @@ namespace MVC_Client.Controllers
 
             var cards = JsonSerializer.Deserialize<List<CardWithBooksViewModel>>(response,
                 new JsonSerializerOptions { PropertyNameCaseInsensitive = true });
+
+            var finePerDay = 5000; // 5000 VND / ngày
+            var finesByCard = new Dictionary<int, decimal>();
+
+            if (cards != null)
+            {
+                foreach (var card in cards)
+                {
+                    decimal cardFine = 0;
+
+                    foreach (var book in card.BorrowedBooks)
+                    {
+                        // Nếu sách quá hạn
+                        if (book.Status.Equals("Overdue", StringComparison.OrdinalIgnoreCase))
+                        {
+                            var daysOverdue = (DateTime.Now - book.DueDate).Days;
+                            if (daysOverdue > 0)
+                            {
+                                book.Fine = daysOverdue * finePerDay; // tiền phạt cho từng sách
+                                cardFine += book.Fine; // cộng dồn tổng tiền phạt thẻ
+                            }
+                        }
+                    }
+
+                    // Lưu tổng tiền phạt thẻ vào dictionary
+                    finesByCard[card.CardID] = cardFine;
+                }
+            }
+
+            // Đưa tổng tiền phạt thẻ vào ViewBag
+            ViewBag.FinesByCard = finesByCard;
+
+
 
             return View(cards ?? new List<CardWithBooksViewModel>());
         }

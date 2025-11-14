@@ -105,7 +105,6 @@
         background: #d63031;
         color: white;
     }
-
 </style>
 
 <div class="fines-dashboard">
@@ -240,8 +239,20 @@
                                     }
                                 </td>
                                 <td>
-                                    @string.Format("{0:N0} đ", penalty)
+                                    <div class="d-flex flex-column align-items-center gap-1">
+                                        <span>@string.Format("{0:N0} đ", penalty)</span>
+
+                                        @if (p.Status == "Overdue")
+                                        {
+                                            <button type="button"
+                                                    class="btn btn-sm btn-outline-danger mt-1"
+                                                    onclick="sendMail('@p.Card.User.Email', '@p.Card.User.FullName', '@p.BookCopy.Book.Title', '@penalty')">
+                                                ✉️ Gửi mail nhắc nợ
+                                            </button>
+                                        }
+                                    </div>
                                 </td>
+
                             </tr>
                             index++;
                         }
@@ -291,3 +302,26 @@
     </ul>
 </nav>
 
+@section Scripts {
+    <script>
+        async function sendMail(to, name, bookTitle, penalty) {
+            const subject = `Thư nhắc trả sách quá hạn - Thư viện`;
+            const body = `Xin chào ${name},\n\n` +
+                         `Hệ thống ghi nhận rằng bạn đã mượn sách "${bookTitle}" và hiện đang quá hạn trả.\n` +
+                         `Số tiền phạt tạm tính: ${penalty} đ.\n\n` +
+                         `Vui lòng liên hệ thủ thư để hoàn tất thủ tục trả sách và thanh toán tiền phạt.\n\n` +
+                         `Trân trọng,\nThư viện.`;
+
+            try {
+                const response = await fetch('/Accountant/SendMail?to=' + encodeURIComponent(to)
+                    + '&subject=' + encodeURIComponent(subject)
+                    + '&body=' + encodeURIComponent(body));
+
+                const result = await response.text();
+                alert(result);
+            } catch (error) {
+                alert("Lỗi khi gửi mail: " + error);
+            }
+        }
+    </script>
+}

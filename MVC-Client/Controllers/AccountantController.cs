@@ -20,7 +20,7 @@ namespace MVC_Client.Controllers
         }
 
 
-        public async Task<IActionResult> Fees(string? searchName, string? dateType,DateTime? startDate, DateTime? endDate, int page = 1)
+        public async Task<IActionResult> Fees(string? searchName, string? dateType, DateTime? startDate, DateTime? endDate, int page = 1)
         {
             int pageSize = 5;
 
@@ -113,7 +113,7 @@ namespace MVC_Client.Controllers
         }
 
 
-        public async Task<IActionResult> Penalties(string? searchName, string? searchBook, string? status, string? dateType,DateTime? startDate, DateTime? endDate, int page = 1)
+        public async Task<IActionResult> Penalties(string? searchName, string? searchBook, string? status, string? dateType, DateTime? startDate, DateTime? endDate, int page = 1)
         {
 
             int pageSize = 5;
@@ -154,6 +154,8 @@ namespace MVC_Client.Controllers
                         double penalty = overdueDays * 5000;
                         penalties[b.BorrowID] = penalty;
                     }
+
+
 
                     ViewBag.Penalties = penalties;
                     ViewData["TotalPages"] = totalPages;
@@ -196,7 +198,7 @@ namespace MVC_Client.Controllers
 
                 using (JsonDocument doc = JsonDocument.Parse(response))
                 {
-                  
+
                     // --- 4️⃣ Đọc dữ liệu ---
                     var summary = doc.RootElement.GetProperty("summary");
                     var monthlyRevenue = JsonSerializer.Deserialize<List<Dictionary<string, object>>>(
@@ -224,7 +226,7 @@ namespace MVC_Client.Controllers
                     ViewBag.TotalReturned = summary.GetProperty("totalReturned").GetInt32();
                     ViewBag.TotalOverdue = summary.GetProperty("totalOverdue").GetInt32();
                     ViewBag.TotalFine = summary.GetProperty("totalFine").GetDecimal();
-                    ViewBag.GrandTotal=summary.GetProperty("grandTotal").GetInt32();
+                    ViewBag.GrandTotal = summary.GetProperty("grandTotal").GetInt32();
                     ViewBag.MonthlyRevenue = monthlyRevenue;
                     ViewBag.TopBooks = topBooks;
                     ViewBag.TopDebtors = topDebtors;
@@ -242,7 +244,29 @@ namespace MVC_Client.Controllers
             }
         }
 
-      
+        public async Task<IActionResult> SendMail(string to, string subject, string body)
+        {
+            string request = $"ACCOUNTANT|SEND_MAIL|to={to}|subject={subject}|body={body}";
+            string response = await _tcpClient.SendRequestAsync(request);
+
+            try
+            {
+                var json = JsonSerializer.Deserialize<JsonElement>(response);
+                string status = json.GetProperty("status").GetString();
+                string message = json.GetProperty("message").GetString();
+
+                if (status == "success")
+                    return Content("Email đã được gửi thành công!");
+                else
+                    return Content($"Lỗi: {message}");
+            }
+            catch
+            {
+                return Content($"Phản hồi không hợp lệ: {response}");
+            }
+        }
+
+
     }
-  
+
 }
