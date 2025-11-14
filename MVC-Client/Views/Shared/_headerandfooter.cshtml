@@ -198,6 +198,10 @@
 								<a class="nav-link" asp-controller="Cards" asp-action="MyCards"> Thẻ mượn của tôi</a>
 							</li>
 
+						<li class="nav-item">
+							<a class="nav-link" asp-controller="Books" asp-action="Cart_hoangSon">🛒 Giỏ sách </a>
+						</li>
+
 
 							@if (userId.HasValue && (roleId == 2 || roleId == 3))
 							{

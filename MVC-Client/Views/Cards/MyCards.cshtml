@@ -17,7 +17,7 @@
     <div class="container">
         <div class="card shadow-lg border-0 rounded-4 overflow-hidden p-4 bg-white">
             <a asp-action="Create" class="btn btn-primary rounded-pill px-4">
-                ➕ Tạo thẻ mượn mới
+                ➕ Tạo hoặc Gia Hạn Thẻ
             </a>
 
             @if (TempData["Message"] != null)
@@ -147,7 +147,7 @@
                     <p class="text-muted">Bạn chưa có thẻ mượn nào.</p>
                     <form asp-action="CreateCard" method="post">
                         <button class="btn btn-primary rounded-pill px-4">
-                            ➕ Tạo thẻ mượn mới
+                            ➕ Gia hạn thẻ Hoặc Tạo Thẻ
                         </button>
                     </form>
                 </div>
